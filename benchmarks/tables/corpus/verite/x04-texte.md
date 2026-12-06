@@ -1,0 +1,1 @@
+Note commerciale Albâtre Immobilier, projet de grille 2027 (non validé). Le comité propose de relever l'offre Start à 191,57 € HT par mois et d'aligner l'offre Premium sur 116,71 € HT. Les tarifs TTC suivront la TVA à 20 %. Aucune modification n'est prévue pour 2026 en cours d'année.

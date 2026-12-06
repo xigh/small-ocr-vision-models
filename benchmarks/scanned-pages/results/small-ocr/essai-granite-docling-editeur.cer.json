@@ -1,0 +1,38 @@
+[
+ {
+  "page": "article-31-p1",
+  "kind": "normal",
+  "budget": "granite-docling",
+  "s": 9.37,
+  "n_out": 220,
+  "tronque": false,
+  "cer_brut": 0.0249,
+  "cer_norm": 0.0,
+  "len_ref": 562,
+  "len_hyp": 562
+ },
+ {
+  "page": "dur-tableau-article-29",
+  "kind": "tableau",
+  "budget": "granite-docling",
+  "s": 45.84,
+  "n_out": 971,
+  "tronque": false,
+  "cer_brut": 0.3378,
+  "cer_norm": 0.0147,
+  "len_ref": 2443,
+  "len_hyp": 2430
+ },
+ {
+  "page": "dur-manuscrite-article-31",
+  "kind": "manuscrite",
+  "budget": "granite-docling",
+  "s": 8.35,
+  "n_out": 221,
+  "tronque": false,
+  "cer_brut": 0.0338,
+  "cer_norm": 0.0,
+  "len_ref": 562,
+  "len_hyp": 562
+ }
+]

@@ -1,0 +1,1 @@
+Compte rendu de la réunion d'équipe du service technique de Ivoire Dentaire. Pour la semaine suivante, Yasmine prendra l'astreinte de nuit du lundi au mercredi et Manon celle du jeudi au dimanche. Thomas demande à échanger sa permanence du matin. Les créneaux d'après-midi restent inchangés.

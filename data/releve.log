@@ -1,0 +1,44 @@
+2026-11-25 21:14:37 search-ocr réseau 1000 modèles {"search": "ocr"}
+2026-11-25 21:14:38 search-ocr-trending réseau 1000 modèles {"search": "ocr", "sort": "trendingScore"}
+2026-11-25 21:14:39 filter-ocr réseau 1000 modèles {"filter": "ocr"}
+2026-11-25 21:14:40 filter-document réseau 42 modèles {"filter": "document"}
+2026-11-25 21:14:41 itt-ocr réseau 1000 modèles {"search": "ocr", "pipeline_tag": "image-text-to-text"}
+2026-11-25 21:14:42 itt-doc réseau 421 modèles {"search": "doc", "pipeline_tag": "image-text-to-text"}
+2026-11-25 21:14:43 itt-pdf réseau 10 modèles {"search": "pdf", "pipeline_tag": "image-text-to-text"}
+2026-11-25 21:14:44 itt-parse réseau 93 modèles {"search": "pars", "pipeline_tag": "image-text-to-text"}
+2026-11-25 21:14:45 itt-markdown réseau 15 modèles {"search": "markdown", "pipeline_tag": "image-text-to-text"}
+2026-11-25 21:14:46 itt-trending réseau 1000 modèles {"pipeline_tag": "image-text-to-text", "sort": "trendingScore"}
+2026-11-25 21:14:48 itt-downloads réseau 1000 modèles {"pipeline_tag": "image-text-to-text"}
+2026-11-25 21:14:49 name-PaddleOCR-VL réseau 202 modèles {"search": "PaddleOCR-VL"}
+2026-11-25 21:14:50 name-LightOnOCR réseau 228 modèles {"search": "LightOnOCR"}
+2026-11-25 21:14:51 name-olmOCR réseau 137 modèles {"search": "olmOCR"}
+2026-11-25 21:14:52 name-dots.ocr réseau 77 modèles {"search": "dots.ocr"}
+2026-11-25 21:14:52 name-dots.mocr réseau 40 modèles {"search": "dots.mocr"}
+2026-11-25 21:14:53 name-granite-docling réseau 52 modèles {"search": "granite-docling"}
+2026-11-25 21:14:54 name-SmolDocling réseau 24 modèles {"search": "SmolDocling"}
+2026-11-25 21:14:55 name-MinerU réseau 77 modèles {"search": "MinerU"}
+2026-11-25 21:14:55 name-Nanonets-OCR réseau 73 modèles {"search": "Nanonets-OCR"}
+2026-11-25 21:14:56 name-DeepSeek-OCR réseau 311 modèles {"search": "DeepSeek-OCR"}
+2026-11-25 21:14:57 name-chandra réseau 349 modèles {"search": "chandra"}
+2026-11-25 21:14:58 name-GOT-OCR réseau 69 modèles {"search": "GOT-OCR"}
+2026-11-25 21:14:59 name-HunyuanOCR réseau 33 modèles {"search": "HunyuanOCR"}
+2026-11-25 21:15:00 name-Dolphin réseau 1000 modèles {"search": "Dolphin"}
+2026-11-25 21:15:01 name-MonkeyOCR réseau 40 modèles {"search": "MonkeyOCR"}
+2026-11-25 21:15:02 name-Infinity-Parser réseau 16 modèles {"search": "Infinity-Parser"}
+2026-11-25 21:15:03 name-Florence-2 réseau 920 modèles {"search": "Florence-2"}
+2026-11-25 21:15:03 name-Kosmos-2.5 réseau 7 modèles {"search": "Kosmos-2.5"}
+2026-11-25 21:15:04 name-nougat réseau 109 modèles {"search": "nougat"}
+2026-11-25 21:15:04 name-olmocr cache 137 modèles {"search": "olmocr"}
+2026-11-25 21:15:05 name-points-reader réseau 1 modèles {"search": "points-reader"}
+2026-11-25 21:15:06 name-typhoon-ocr réseau 74 modèles {"search": "typhoon-ocr"}
+2026-11-25 21:15:06 name-RolmOCR réseau 17 modèles {"search": "RolmOCR"}
+2026-11-25 21:15:07 name-docling réseau 147 modèles {"search": "docling"}
+2026-11-25 21:15:09 name-gemma-4-E2B réseau 1000 modèles {"search": "gemma-4-E2B"}
+2026-11-25 21:15:11 name-gemma-4-E4B réseau 1000 modèles {"search": "gemma-4-E4B"}
+2026-11-25 21:15:11 name-Qianfan-OCR réseau 27 modèles {"search": "Qianfan-OCR"}
+2026-11-25 21:15:13 name-GLM-OCR réseau 158 modèles {"search": "GLM-OCR"}
+2026-11-25 21:15:14 name-PP-DocBee réseau 6 modèles {"search": "PP-DocBee"}
+2026-11-25 21:15:15 name-Logics-Parsing réseau 14 modèles {"search": "Logics-Parsing"}
+2026-11-25 21:15:16 name-MonkeyDoc réseau 0 modèles {"search": "MonkeyDoc"}
+2026-11-25 21:15:17 name-docstrange réseau 8 modèles {"search": "docstrange"}
+2026-11-25 21:15:17 name-allenai_olmOCR-2 réseau 4 modèles {"search": "allenai/olmOCR-2"}

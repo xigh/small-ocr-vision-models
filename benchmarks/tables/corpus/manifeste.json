@@ -1,0 +1,1698 @@
+{
+ "docs": [
+  {
+   "doc": "d01-tarif",
+   "file": "docs/d01-tarif.pptx",
+   "container": "pptx",
+   "tables": [
+    "d01-tarif",
+    "d01-tarif-natif"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d02-planning",
+   "file": "docs/d02-planning.pptx",
+   "container": "pptx",
+   "tables": [
+    "d02-planning",
+    "d02-planning-natif"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d03-budget",
+   "file": "docs/d03-budget.pptx",
+   "container": "pptx",
+   "tables": [
+    "d03-budget",
+    "d03-budget-natif"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d04-resultats",
+   "file": "docs/d04-resultats.pptx",
+   "container": "pptx",
+   "tables": [
+    "d04-resultats"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d05-dense",
+   "file": "docs/d05-dense.pptx",
+   "container": "pptx",
+   "tables": [
+    "d05-dense"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d06-fusion",
+   "file": "docs/d06-fusion.pptx",
+   "container": "pptx",
+   "tables": [
+    "d06-fusion"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d07-tarif",
+   "file": "docs/d07-tarif.pptx",
+   "container": "pptx",
+   "tables": [
+    "d07-tarif"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d08-planning",
+   "file": "docs/d08-planning.pptx",
+   "container": "pptx",
+   "tables": [
+    "d08-planning"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d09-budget",
+   "file": "docs/d09-budget.xlsx",
+   "container": "xlsx",
+   "tables": [
+    "d09-budget",
+    "d09-budget-natif"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d10-resultats",
+   "file": "docs/d10-resultats.xlsx",
+   "container": "xlsx",
+   "tables": [
+    "d10-resultats",
+    "d10-resultats-natif"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d11-dense",
+   "file": "docs/d11-dense.xlsx",
+   "container": "xlsx",
+   "tables": [
+    "d11-dense",
+    "d11-dense-natif"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d12-fusion",
+   "file": "docs/d12-fusion.xlsx",
+   "container": "xlsx",
+   "tables": [
+    "d12-fusion"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d13-tarif",
+   "file": "docs/d13-tarif.xlsx",
+   "container": "xlsx",
+   "tables": [
+    "d13-tarif"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d14-planning",
+   "file": "docs/d14-planning.xlsx",
+   "container": "xlsx",
+   "tables": [
+    "d14-planning"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d15-budget",
+   "file": "docs/d15-budget.xlsx",
+   "container": "xlsx",
+   "tables": [
+    "d15-budget"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d16-resultats",
+   "file": "docs/d16-resultats.xlsx",
+   "container": "xlsx",
+   "tables": [
+    "d16-resultats"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d17-dense",
+   "file": "docs/d17-dense.docx",
+   "container": "docx",
+   "tables": [
+    "d17-dense"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d18-fusion",
+   "file": "docs/d18-fusion.docx",
+   "container": "docx",
+   "tables": [
+    "d18-fusion"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d19-tarif",
+   "file": "docs/d19-tarif.docx",
+   "container": "docx",
+   "tables": [
+    "d19-tarif"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d20-planning",
+   "file": "docs/d20-planning.docx",
+   "container": "docx",
+   "tables": [
+    "d20-planning"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d21-budget",
+   "file": "docs/d21-budget.docx",
+   "container": "docx",
+   "tables": [
+    "d21-budget"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d22-resultats",
+   "file": "docs/d22-resultats.docx",
+   "container": "docx",
+   "tables": [
+    "d22-resultats"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d23-dense",
+   "file": "docs/d23-dense.docx",
+   "container": "docx",
+   "tables": [
+    "d23-dense"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d24-fusion",
+   "file": "docs/d24-fusion.docx",
+   "container": "docx",
+   "tables": [
+    "d24-fusion"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d25-tarif",
+   "file": "docs/d25-tarif.pdf",
+   "container": "pdf",
+   "tables": [
+    "d25-tarif"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d26-planning",
+   "file": "docs/d26-planning.pdf",
+   "container": "pdf",
+   "tables": [
+    "d26-planning"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d27-budget",
+   "file": "docs/d27-budget.pdf",
+   "container": "pdf",
+   "tables": [
+    "d27-budget"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d28-resultats",
+   "file": "docs/d28-resultats.pdf",
+   "container": "pdf",
+   "tables": [
+    "d28-resultats"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d29-dense",
+   "file": "docs/d29-dense.pdf",
+   "container": "pdf",
+   "tables": [
+    "d29-dense"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d30-fusion",
+   "file": "docs/d30-fusion.pdf",
+   "container": "pdf",
+   "tables": [
+    "d30-fusion"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d31-tarif",
+   "file": "docs/d31-tarif.pdf",
+   "container": "pdf",
+   "tables": [
+    "d31-tarif"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d32-planning",
+   "file": "docs/d32-planning.pdf",
+   "container": "pdf",
+   "tables": [
+    "d32-planning"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d33-budget",
+   "file": "docs/d33-budget.png",
+   "container": "png",
+   "tables": [
+    "d33-budget"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d34-resultats",
+   "file": "docs/d34-resultats.png",
+   "container": "png",
+   "tables": [
+    "d34-resultats"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d35-dense",
+   "file": "docs/d35-dense.jpg",
+   "container": "jpg",
+   "tables": [
+    "d35-dense"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d36-fusion",
+   "file": "docs/d36-fusion.jpg",
+   "container": "jpg",
+   "tables": [
+    "d36-fusion"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d37-tarif",
+   "file": "docs/d37-tarif.heic",
+   "container": "heic",
+   "tables": [
+    "d37-tarif"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d38-planning",
+   "file": "docs/d38-planning.heic",
+   "container": "heic",
+   "tables": [
+    "d38-planning"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d39-budget",
+   "file": "docs/d39-budget.webp",
+   "container": "webp",
+   "tables": [
+    "d39-budget"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d40-resultats",
+   "file": "docs/d40-resultats.webp",
+   "container": "webp",
+   "tables": [
+    "d40-resultats"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d41-dense",
+   "file": "docs/d41-dense.gif",
+   "container": "gif",
+   "tables": [
+    "d41-dense"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "d42-fusion",
+   "file": "docs/d42-fusion.gif",
+   "container": "gif",
+   "tables": [
+    "d42-fusion"
+   ],
+   "distracteur": false
+  },
+  {
+   "doc": "x01-texte",
+   "file": "docs/x01-texte.docx",
+   "container": "docx",
+   "tables": [],
+   "distracteur": true,
+   "texte": "Procédure d'inventaire de Orpin Éditions. Le comptage du 1er octobre 2026 donnait 23 pièces DM-831 et un prix d'achat de 199,54 € HT avant renégociation. Les écarts supérieurs à 5 % doivent être justifiés par l'entrepôt de Agen."
+  },
+  {
+   "doc": "x02-texte",
+   "file": "docs/x02-texte.md",
+   "container": "md",
+   "tables": [],
+   "distracteur": true,
+   "texte": "Conditions générales de vente Jade Télécom pour la saison 2025 : les tarifs de hébergement étaient de 34,59 € en basse saison. Les groupes bénéficiaient d'une remise de 12 %."
+  },
+  {
+   "doc": "x03-texte",
+   "file": "docs/x03-texte.txt",
+   "container": "txt",
+   "tables": [],
+   "distracteur": true,
+   "texte": "Conditions générales de vente Nacre Bijoux pour la saison 2025 : les tarifs de hébergement étaient de 80,29 € en basse saison. Les groupes bénéficiaient d'une remise de 13 %."
+  },
+  {
+   "doc": "x04-texte",
+   "file": "docs/x04-texte.docx",
+   "container": "docx",
+   "tables": [],
+   "distracteur": true,
+   "texte": "Note commerciale Albâtre Immobilier, projet de grille 2027 (non validé). Le comité propose de relever l'offre Start à 191,57 € HT par mois et d'aligner l'offre Premium sur 116,71 € HT. Les tarifs TTC suivront la TVA à 20 %. Aucune modification n'est prévue pour 2026 en cours d'année."
+  },
+  {
+   "doc": "x05-texte",
+   "file": "docs/x05-texte.md",
+   "container": "md",
+   "tables": [],
+   "distracteur": true,
+   "texte": "Lettre aux actionnaires de Pélican Formation : l'exercice 2024 avait vu l'agence de Metz réaliser 99,1 k€ de chiffre d'affaires, et celle de Nîmes 811,3 k€. La satisfaction moyenne était de 5,7 sur 10."
+  },
+  {
+   "doc": "x06-texte",
+   "file": "docs/x06-texte.txt",
+   "container": "txt",
+   "tables": [],
+   "distracteur": true,
+   "texte": "Note commerciale Fonderie Gaudin, projet de grille 2027 (non validé). Le comité propose de relever l'offre Entreprise à 34,25 € HT par mois et d'aligner l'offre Expert sur 141,84 € HT. Les tarifs TTC suivront la TVA à 20 %. Aucune modification n'est prévue pour 2026 en cours d'année."
+  },
+  {
+   "doc": "x07-texte",
+   "file": "docs/x07-texte.docx",
+   "container": "docx",
+   "tables": [],
+   "distracteur": true,
+   "texte": "Procédure d'inventaire de Tilleul Crèches. Le comptage du 1er octobre 2026 donnait 399 pièces TM-832 et un prix d'achat de 21,67 € HT avant renégociation. Les écarts supérieurs à 5 % doivent être justifiés par l'entrepôt de Albi."
+  },
+  {
+   "doc": "x08-texte",
+   "file": "docs/x08-texte.md",
+   "container": "md",
+   "tables": [],
+   "distracteur": true,
+   "texte": "Arbitrages budgétaires Estuaire Santé pour 2027. Le poste Formation passerait de 254 368 € à 242 172 € sur l'année ; le poste Maintenance est gelé. Le troisième trimestre 2027 concentrerait 144 044 € de dépenses d'investissement."
+  },
+  {
+   "doc": "x09-texte",
+   "file": "docs/x09-texte.txt",
+   "container": "txt",
+   "tables": [],
+   "distracteur": true,
+   "texte": "Compte rendu de la réunion d'équipe du service technique de Vauban Sécurité. Pour la semaine suivante, Karima prendra l'astreinte de nuit du lundi au mercredi et Océane celle du jeudi au dimanche. Inès demande à échanger sa permanence du matin. Les créneaux d'après-midi restent inchangés."
+  },
+  {
+   "doc": "x10-texte",
+   "file": "docs/x10-texte.docx",
+   "container": "docx",
+   "tables": [],
+   "distracteur": true,
+   "texte": "Procédure d'inventaire de Fjord Chauffage. Le comptage du 1er octobre 2026 donnait 118 pièces AD-519 et un prix d'achat de 150,69 € HT avant renégociation. Les écarts supérieurs à 5 % doivent être justifiés par l'entrepôt de Lens."
+  },
+  {
+   "doc": "x11-texte",
+   "file": "docs/x11-texte.md",
+   "container": "md",
+   "tables": [],
+   "distracteur": true,
+   "texte": "Note commerciale Zénith Audio, projet de grille 2027 (non validé). Le comité propose de relever l'offre Expert à 180,54 € HT par mois et d'aligner l'offre Premium sur 155,69 € HT. Les tarifs TTC suivront la TVA à 20 %. Aucune modification n'est prévue pour 2026 en cours d'année."
+  },
+  {
+   "doc": "x12-texte",
+   "file": "docs/x12-texte.txt",
+   "container": "txt",
+   "tables": [],
+   "distracteur": true,
+   "texte": "Note commerciale Écluse Fluvial, projet de grille 2027 (non validé). Le comité propose de relever l'offre Équipe à 36,73 € HT par mois et d'aligner l'offre Illimité sur 15,75 € HT. Les tarifs TTC suivront la TVA à 20 %. Aucune modification n'est prévue pour 2026 en cours d'année."
+  },
+  {
+   "doc": "x13-texte",
+   "file": "docs/x13-texte.docx",
+   "container": "docx",
+   "tables": [],
+   "distracteur": true,
+   "texte": "Procédure d'inventaire de Kaolin Céramique. Le comptage du 1er octobre 2026 donnait 200 pièces RH-762 et un prix d'achat de 24,43 € HT avant renégociation. Les écarts supérieurs à 5 % doivent être justifiés par l'entrepôt de Agen."
+  },
+  {
+   "doc": "x14-texte",
+   "file": "docs/x14-texte.md",
+   "container": "md",
+   "tables": [],
+   "distracteur": true,
+   "texte": "Lettre aux actionnaires de Wissant Nautique : l'exercice 2024 avait vu l'agence de Dijon réaliser 375,2 k€ de chiffre d'affaires, et celle de Nantes 130,8 k€. La satisfaction moyenne était de 7,5 sur 10."
+  },
+  {
+   "doc": "x15-texte",
+   "file": "docs/x15-texte.txt",
+   "container": "txt",
+   "tables": [],
+   "distracteur": true,
+   "texte": "Compte rendu de la réunion d'équipe du service technique de Saule Paysages. Pour la semaine suivante, Valérie prendra l'astreinte de nuit du lundi au mercredi et Hugo celle du jeudi au dimanche. Nicolas demande à échanger sa permanence du matin. Les créneaux d'après-midi restent inchangés."
+  },
+  {
+   "doc": "x16-texte",
+   "file": "docs/x16-texte.docx",
+   "container": "docx",
+   "tables": [],
+   "distracteur": true,
+   "texte": "Compte rendu de la réunion d'équipe du service technique de Halage Cycles. Pour la semaine suivante, Karima prendra l'astreinte de nuit du lundi au mercredi et Sylvain celle du jeudi au dimanche. Bastien demande à échanger sa permanence du matin. Les créneaux d'après-midi restent inchangés."
+  },
+  {
+   "doc": "x17-texte",
+   "file": "docs/x17-texte.md",
+   "container": "md",
+   "tables": [],
+   "distracteur": true,
+   "texte": "Conditions générales de vente Marelle Jouets pour la saison 2025 : les tarifs de location étaient de 80,41 € en basse saison. Les groupes bénéficiaient d'une remise de 10 %."
+  },
+  {
+   "doc": "x18-texte",
+   "file": "docs/x18-texte.txt",
+   "container": "txt",
+   "tables": [],
+   "distracteur": true,
+   "texte": "Procédure d'inventaire de Opale Médias. Le comptage du 1er octobre 2026 donnait 122 pièces AG-516 et un prix d'achat de 36,99 € HT avant renégociation. Les écarts supérieurs à 5 % doivent être justifiés par l'entrepôt de Albi."
+  },
+  {
+   "doc": "x19-texte",
+   "file": "docs/x19-texte.docx",
+   "container": "docx",
+   "tables": [],
+   "distracteur": true,
+   "texte": "Lettre aux actionnaires de Bruyère Miel : l'exercice 2024 avait vu l'agence de Nantes réaliser 202,9 k€ de chiffre d'affaires, et celle de Rouen 635,4 k€. La satisfaction moyenne était de 8,6 sur 10."
+  },
+  {
+   "doc": "x20-texte",
+   "file": "docs/x20-texte.md",
+   "container": "md",
+   "tables": [],
+   "distracteur": true,
+   "texte": "Arbitrages budgétaires Cassini Froid pour 2027. Le poste Maintenance passerait de 185 539 € à 182 099 € sur l'année ; le poste Informatique est gelé. Le troisième trimestre 2027 concentrerait 155 211 € de dépenses d'investissement."
+  },
+  {
+   "doc": "x21-texte",
+   "file": "docs/x21-texte.txt",
+   "container": "txt",
+   "tables": [],
+   "distracteur": true,
+   "texte": "Conditions générales de vente Lumen Optique pour la saison 2025 : les tarifs de activités étaient de 91,80 € en basse saison. Les groupes bénéficiaient d'une remise de 9 %."
+  },
+  {
+   "doc": "x22-texte",
+   "file": "docs/x22-texte.docx",
+   "container": "docx",
+   "tables": [],
+   "distracteur": true,
+   "texte": "Lettre aux actionnaires de Brenac : l'exercice 2024 avait vu l'agence de Reims réaliser 509,1 k€ de chiffre d'affaires, et celle de Lille 369,7 k€. La satisfaction moyenne était de 5,0 sur 10."
+  },
+  {
+   "doc": "x23-texte",
+   "file": "docs/x23-texte.md",
+   "container": "md",
+   "tables": [],
+   "distracteur": true,
+   "texte": "Compte rendu de la réunion d'équipe du service technique de Ivoire Dentaire. Pour la semaine suivante, Yasmine prendra l'astreinte de nuit du lundi au mercredi et Manon celle du jeudi au dimanche. Thomas demande à échanger sa permanence du matin. Les créneaux d'après-midi restent inchangés."
+  },
+  {
+   "doc": "x24-texte",
+   "file": "docs/x24-texte.txt",
+   "container": "txt",
+   "tables": [],
+   "distracteur": true,
+   "texte": "Note commerciale Vigie Alarmes, projet de grille 2027 (non validé). Le comité propose de relever l'offre Pro à 187,66 € HT par mois et d'aligner l'offre Équipe sur 180,73 € HT. Les tarifs TTC suivront la TVA à 20 %. Aucune modification n'est prévue pour 2026 en cours d'année."
+  },
+  {
+   "doc": "x25-texte",
+   "file": "docs/x25-texte.docx",
+   "container": "docx",
+   "tables": [],
+   "distracteur": true,
+   "texte": "Compte rendu de la réunion d'équipe du service technique de Rivoli Assurances. Pour la semaine suivante, Julien prendra l'astreinte de nuit du lundi au mercredi et Gaëlle celle du jeudi au dimanche. Ulysse demande à échanger sa permanence du matin. Les créneaux d'après-midi restent inchangés."
+  },
+  {
+   "doc": "x26-texte",
+   "file": "docs/x26-texte.md",
+   "container": "md",
+   "tables": [],
+   "distracteur": true,
+   "texte": "Conditions générales de vente Carillon Musique pour la saison 2025 : les tarifs de transport étaient de 76,72 € en basse saison. Les groupes bénéficiaient d'une remise de 6 %."
+  }
+ ],
+ "tables": [
+  {
+   "tid": "d01-tarif",
+   "doc": "d01-tarif",
+   "kind": "tarif",
+   "tags": [
+    "tarif",
+    "fusion",
+    "arial"
+   ],
+   "style": [
+    "arial",
+    26,
+    "full",
+    false
+   ],
+   "container": "pptx",
+   "degradation": "aucune",
+   "n_rows": 4,
+   "n_cols": 7,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d01-tarif-natif",
+   "doc": "d01-tarif",
+   "kind": "tarif",
+   "tags": [
+    "tarif",
+    "natif"
+   ],
+   "container": "pptx",
+   "image": false,
+   "n_rows": 4,
+   "n_cols": 7
+  },
+  {
+   "tid": "d02-planning",
+   "doc": "d02-planning",
+   "kind": "planning",
+   "tags": [
+    "planning",
+    "lignes-seules",
+    "georgia"
+   ],
+   "style": [
+    "georgia",
+    24,
+    "h",
+    true
+   ],
+   "container": "pptx",
+   "degradation": "aucune",
+   "n_rows": 7,
+   "n_cols": 4,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d02-planning-natif",
+   "doc": "d02-planning",
+   "kind": "budget",
+   "tags": [
+    "budget",
+    "natif"
+   ],
+   "container": "pptx",
+   "image": false,
+   "n_rows": 6,
+   "n_cols": 6
+  },
+  {
+   "tid": "d03-budget",
+   "doc": "d03-budget",
+   "kind": "budget",
+   "tags": [
+    "budget",
+    "courier"
+   ],
+   "style": [
+    "courier",
+    22,
+    "full",
+    false
+   ],
+   "container": "pptx",
+   "degradation": "aucune",
+   "n_rows": 6,
+   "n_cols": 6,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d03-budget-natif",
+   "doc": "d03-budget",
+   "kind": "resultats",
+   "tags": [
+    "resultats",
+    "natif"
+   ],
+   "container": "pptx",
+   "image": false,
+   "n_rows": 6,
+   "n_cols": 5
+  },
+  {
+   "tid": "d04-resultats",
+   "doc": "d04-resultats",
+   "kind": "resultats",
+   "tags": [
+    "resultats",
+    "sans-bordures",
+    "arial"
+   ],
+   "style": [
+    "arial",
+    24,
+    "none",
+    false
+   ],
+   "container": "pptx",
+   "degradation": "aucune",
+   "n_rows": 6,
+   "n_cols": 5,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d05-dense",
+   "doc": "d05-dense",
+   "kind": "dense",
+   "tags": [
+    "dense",
+    "lignes-seules",
+    "petite-police",
+    "dense",
+    "narrow"
+   ],
+   "style": [
+    "narrow",
+    14,
+    "h",
+    false
+   ],
+   "container": "pptx",
+   "degradation": "aucune",
+   "n_rows": 27,
+   "n_cols": 5,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d06-fusion",
+   "doc": "d06-fusion",
+   "kind": "fusion",
+   "tags": [
+    "fusion",
+    "fusion",
+    "times"
+   ],
+   "style": [
+    "times",
+    26,
+    "full",
+    false
+   ],
+   "container": "pptx",
+   "degradation": "aucune",
+   "n_rows": 9,
+   "n_cols": 4,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": 0,
+   "gif_split": null
+  },
+  {
+   "tid": "d07-tarif",
+   "doc": "d07-tarif",
+   "kind": "tarif",
+   "tags": [
+    "tarif",
+    "lignes-seules",
+    "petite-police",
+    "narrow"
+   ],
+   "style": [
+    "narrow",
+    14,
+    "h",
+    false
+   ],
+   "container": "pptx",
+   "degradation": "aucune",
+   "n_rows": 4,
+   "n_cols": 7,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d08-planning",
+   "doc": "d08-planning",
+   "kind": "planning",
+   "tags": [
+    "planning",
+    "times"
+   ],
+   "style": [
+    "times",
+    26,
+    "full",
+    false
+   ],
+   "container": "pptx",
+   "degradation": "aucune",
+   "n_rows": 7,
+   "n_cols": 4,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d09-budget",
+   "doc": "d09-budget",
+   "kind": "budget",
+   "tags": [
+    "budget",
+    "petite-police",
+    "tahoma"
+   ],
+   "style": [
+    "tahoma",
+    15,
+    "full",
+    false
+   ],
+   "container": "xlsx",
+   "degradation": "aucune",
+   "n_rows": 6,
+   "n_cols": 6,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d09-budget-natif",
+   "doc": "d09-budget",
+   "kind": "tarif",
+   "tags": [
+    "tarif",
+    "natif"
+   ],
+   "container": "xlsx",
+   "image": false,
+   "n_rows": 4,
+   "n_cols": 7
+  },
+  {
+   "tid": "d10-resultats",
+   "doc": "d10-resultats",
+   "kind": "resultats",
+   "tags": [
+    "resultats",
+    "arial"
+   ],
+   "style": [
+    "arial",
+    26,
+    "full",
+    false
+   ],
+   "container": "xlsx",
+   "degradation": "aucune",
+   "n_rows": 6,
+   "n_cols": 5,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d10-resultats-natif",
+   "doc": "d10-resultats",
+   "kind": "budget",
+   "tags": [
+    "budget",
+    "natif"
+   ],
+   "container": "xlsx",
+   "image": false,
+   "n_rows": 6,
+   "n_cols": 6
+  },
+  {
+   "tid": "d11-dense",
+   "doc": "d11-dense",
+   "kind": "dense",
+   "tags": [
+    "dense",
+    "lignes-seules",
+    "dense",
+    "georgia"
+   ],
+   "style": [
+    "georgia",
+    18,
+    "h",
+    true
+   ],
+   "container": "xlsx",
+   "degradation": "aucune",
+   "n_rows": 26,
+   "n_cols": 5,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d11-dense-natif",
+   "doc": "d11-dense",
+   "kind": "resultats",
+   "tags": [
+    "resultats",
+    "natif"
+   ],
+   "container": "xlsx",
+   "image": false,
+   "n_rows": 6,
+   "n_cols": 5
+  },
+  {
+   "tid": "d12-fusion",
+   "doc": "d12-fusion",
+   "kind": "fusion",
+   "tags": [
+    "fusion",
+    "fusion",
+    "courier"
+   ],
+   "style": [
+    "courier",
+    22,
+    "full",
+    false
+   ],
+   "container": "xlsx",
+   "degradation": "aucune",
+   "n_rows": 9,
+   "n_cols": 4,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": 0,
+   "gif_split": null
+  },
+  {
+   "tid": "d13-tarif",
+   "doc": "d13-tarif",
+   "kind": "tarif",
+   "tags": [
+    "tarif",
+    "lignes-seules",
+    "georgia"
+   ],
+   "style": [
+    "georgia",
+    24,
+    "h",
+    true
+   ],
+   "container": "xlsx",
+   "degradation": "aucune",
+   "n_rows": 4,
+   "n_cols": 7,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d14-planning",
+   "doc": "d14-planning",
+   "kind": "planning",
+   "tags": [
+    "planning",
+    "courier"
+   ],
+   "style": [
+    "courier",
+    22,
+    "full",
+    false
+   ],
+   "container": "xlsx",
+   "degradation": "aucune",
+   "n_rows": 7,
+   "n_cols": 4,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d15-budget",
+   "doc": "d15-budget",
+   "kind": "budget",
+   "tags": [
+    "budget",
+    "sans-bordures",
+    "arial"
+   ],
+   "style": [
+    "arial",
+    24,
+    "none",
+    false
+   ],
+   "container": "xlsx",
+   "degradation": "aucune",
+   "n_rows": 6,
+   "n_cols": 6,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d16-resultats",
+   "doc": "d16-resultats",
+   "kind": "resultats",
+   "tags": [
+    "resultats",
+    "lignes-seules",
+    "petite-police",
+    "narrow"
+   ],
+   "style": [
+    "narrow",
+    14,
+    "h",
+    false
+   ],
+   "container": "xlsx",
+   "degradation": "aucune",
+   "n_rows": 6,
+   "n_cols": 5,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d17-dense",
+   "doc": "d17-dense",
+   "kind": "dense",
+   "tags": [
+    "dense",
+    "dense",
+    "times"
+   ],
+   "style": [
+    "times",
+    18,
+    "full",
+    false
+   ],
+   "container": "docx",
+   "degradation": "aucune",
+   "n_rows": 30,
+   "n_cols": 5,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d18-fusion",
+   "doc": "d18-fusion",
+   "kind": "fusion",
+   "tags": [
+    "fusion",
+    "fusion",
+    "petite-police",
+    "tahoma"
+   ],
+   "style": [
+    "tahoma",
+    15,
+    "full",
+    false
+   ],
+   "container": "docx",
+   "degradation": "aucune",
+   "n_rows": 9,
+   "n_cols": 4,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": 0,
+   "gif_split": null
+  },
+  {
+   "tid": "d19-tarif",
+   "doc": "d19-tarif",
+   "kind": "tarif",
+   "tags": [
+    "tarif",
+    "fusion",
+    "times"
+   ],
+   "style": [
+    "times",
+    26,
+    "full",
+    false
+   ],
+   "container": "docx",
+   "degradation": "aucune",
+   "n_rows": 4,
+   "n_cols": 7,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d20-planning",
+   "doc": "d20-planning",
+   "kind": "planning",
+   "tags": [
+    "planning",
+    "petite-police",
+    "tahoma"
+   ],
+   "style": [
+    "tahoma",
+    15,
+    "full",
+    false
+   ],
+   "container": "docx",
+   "degradation": "aucune",
+   "n_rows": 7,
+   "n_cols": 4,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d21-budget",
+   "doc": "d21-budget",
+   "kind": "budget",
+   "tags": [
+    "budget",
+    "arial"
+   ],
+   "style": [
+    "arial",
+    26,
+    "full",
+    false
+   ],
+   "container": "docx",
+   "degradation": "aucune",
+   "n_rows": 6,
+   "n_cols": 6,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d22-resultats",
+   "doc": "d22-resultats",
+   "kind": "resultats",
+   "tags": [
+    "resultats",
+    "lignes-seules",
+    "georgia"
+   ],
+   "style": [
+    "georgia",
+    24,
+    "h",
+    true
+   ],
+   "container": "docx",
+   "degradation": "aucune",
+   "n_rows": 6,
+   "n_cols": 5,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d23-dense",
+   "doc": "d23-dense",
+   "kind": "dense",
+   "tags": [
+    "dense",
+    "dense",
+    "courier"
+   ],
+   "style": [
+    "courier",
+    18,
+    "full",
+    false
+   ],
+   "container": "docx",
+   "degradation": "aucune",
+   "n_rows": 25,
+   "n_cols": 5,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d24-fusion",
+   "doc": "d24-fusion",
+   "kind": "fusion",
+   "tags": [
+    "fusion",
+    "fusion",
+    "sans-bordures",
+    "arial"
+   ],
+   "style": [
+    "arial",
+    24,
+    "none",
+    false
+   ],
+   "container": "docx",
+   "degradation": "aucune",
+   "n_rows": 9,
+   "n_cols": 4,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": 0,
+   "gif_split": null
+  },
+  {
+   "tid": "d25-tarif",
+   "doc": "d25-tarif",
+   "kind": "tarif",
+   "tags": [
+    "tarif",
+    "scan",
+    "courier"
+   ],
+   "style": [
+    "courier",
+    22,
+    "full",
+    false
+   ],
+   "container": "pdf",
+   "degradation": "scan",
+   "n_rows": 4,
+   "n_cols": 7,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d26-planning",
+   "doc": "d26-planning",
+   "kind": "planning",
+   "tags": [
+    "planning",
+    "sans-bordures",
+    "mauvais",
+    "arial"
+   ],
+   "style": [
+    "arial",
+    24,
+    "none",
+    false
+   ],
+   "container": "pdf",
+   "degradation": "mauvais",
+   "n_rows": 7,
+   "n_cols": 4,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d27-budget",
+   "doc": "d27-budget",
+   "kind": "budget",
+   "tags": [
+    "budget",
+    "lignes-seules",
+    "petite-police",
+    "scan",
+    "narrow"
+   ],
+   "style": [
+    "narrow",
+    14,
+    "h",
+    false
+   ],
+   "container": "pdf",
+   "degradation": "scan",
+   "n_rows": 6,
+   "n_cols": 6,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d28-resultats",
+   "doc": "d28-resultats",
+   "kind": "resultats",
+   "tags": [
+    "resultats",
+    "scan",
+    "times"
+   ],
+   "style": [
+    "times",
+    26,
+    "full",
+    false
+   ],
+   "container": "pdf",
+   "degradation": "scan",
+   "n_rows": 6,
+   "n_cols": 5,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d29-dense",
+   "doc": "d29-dense",
+   "kind": "dense",
+   "tags": [
+    "dense",
+    "petite-police",
+    "dense",
+    "scan",
+    "tahoma"
+   ],
+   "style": [
+    "tahoma",
+    15,
+    "full",
+    false
+   ],
+   "container": "pdf",
+   "degradation": "scan",
+   "n_rows": 23,
+   "n_cols": 5,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d30-fusion",
+   "doc": "d30-fusion",
+   "kind": "fusion",
+   "tags": [
+    "fusion",
+    "fusion",
+    "scan",
+    "arial"
+   ],
+   "style": [
+    "arial",
+    26,
+    "full",
+    false
+   ],
+   "container": "pdf",
+   "degradation": "scan",
+   "n_rows": 9,
+   "n_cols": 4,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": 0,
+   "gif_split": null
+  },
+  {
+   "tid": "d31-tarif",
+   "doc": "d31-tarif",
+   "kind": "tarif",
+   "tags": [
+    "tarif",
+    "petite-police",
+    "scan",
+    "tahoma"
+   ],
+   "style": [
+    "tahoma",
+    15,
+    "full",
+    false
+   ],
+   "container": "pdf",
+   "degradation": "scan",
+   "n_rows": 4,
+   "n_cols": 7,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d32-planning",
+   "doc": "d32-planning",
+   "kind": "planning",
+   "tags": [
+    "planning",
+    "scan",
+    "arial"
+   ],
+   "style": [
+    "arial",
+    26,
+    "full",
+    false
+   ],
+   "container": "pdf",
+   "degradation": "scan",
+   "n_rows": 7,
+   "n_cols": 4,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d33-budget",
+   "doc": "d33-budget",
+   "kind": "budget",
+   "tags": [
+    "budget",
+    "lignes-seules",
+    "georgia"
+   ],
+   "style": [
+    "georgia",
+    24,
+    "h",
+    true
+   ],
+   "container": "png",
+   "degradation": "aucune",
+   "n_rows": 6,
+   "n_cols": 6,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d34-resultats",
+   "doc": "d34-resultats",
+   "kind": "resultats",
+   "tags": [
+    "resultats",
+    "courier"
+   ],
+   "style": [
+    "courier",
+    22,
+    "full",
+    false
+   ],
+   "container": "png",
+   "degradation": "aucune",
+   "n_rows": 6,
+   "n_cols": 5,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d35-dense",
+   "doc": "d35-dense",
+   "kind": "dense",
+   "tags": [
+    "dense",
+    "sans-bordures",
+    "dense",
+    "mauvais",
+    "arial"
+   ],
+   "style": [
+    "arial",
+    20,
+    "none",
+    false
+   ],
+   "container": "jpg",
+   "degradation": "mauvais",
+   "n_rows": 22,
+   "n_cols": 5,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d36-fusion",
+   "doc": "d36-fusion",
+   "kind": "fusion",
+   "tags": [
+    "fusion",
+    "fusion",
+    "lignes-seules",
+    "photo",
+    "narrow"
+   ],
+   "style": [
+    "narrow",
+    20,
+    "h",
+    false
+   ],
+   "container": "jpg",
+   "degradation": "photo",
+   "n_rows": 9,
+   "n_cols": 4,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": 0,
+   "gif_split": null
+  },
+  {
+   "tid": "d37-tarif",
+   "doc": "d37-tarif",
+   "kind": "tarif",
+   "tags": [
+    "tarif",
+    "fusion",
+    "sans-bordures",
+    "photo",
+    "arial"
+   ],
+   "style": [
+    "arial",
+    24,
+    "none",
+    false
+   ],
+   "container": "heic",
+   "degradation": "photo",
+   "n_rows": 4,
+   "n_cols": 7,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d38-planning",
+   "doc": "d38-planning",
+   "kind": "planning",
+   "tags": [
+    "planning",
+    "lignes-seules",
+    "narrow"
+   ],
+   "style": [
+    "narrow",
+    20,
+    "h",
+    false
+   ],
+   "container": "heic",
+   "degradation": "aucune",
+   "n_rows": 7,
+   "n_cols": 4,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d39-budget",
+   "doc": "d39-budget",
+   "kind": "budget",
+   "tags": [
+    "budget",
+    "times"
+   ],
+   "style": [
+    "times",
+    26,
+    "full",
+    false
+   ],
+   "container": "webp",
+   "degradation": "aucune",
+   "n_rows": 6,
+   "n_cols": 6,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d40-resultats",
+   "doc": "d40-resultats",
+   "kind": "resultats",
+   "tags": [
+    "resultats",
+    "petite-police",
+    "tahoma"
+   ],
+   "style": [
+    "tahoma",
+    15,
+    "full",
+    false
+   ],
+   "container": "webp",
+   "degradation": "aucune",
+   "n_rows": 6,
+   "n_cols": 5,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": null,
+   "gif_split": null
+  },
+  {
+   "tid": "d41-dense",
+   "doc": "d41-dense",
+   "kind": "dense",
+   "tags": [
+    "dense",
+    "dense",
+    "arial"
+   ],
+   "style": [
+    "arial",
+    18,
+    "full",
+    false
+   ],
+   "container": "gif",
+   "degradation": "aucune",
+   "n_rows": 24,
+   "n_cols": 5,
+   "image": true,
+   "frames": 2,
+   "rowspan_col": null,
+   "gif_split": 12
+  },
+  {
+   "tid": "d42-fusion",
+   "doc": "d42-fusion",
+   "kind": "fusion",
+   "tags": [
+    "fusion",
+    "fusion",
+    "lignes-seules",
+    "georgia"
+   ],
+   "style": [
+    "georgia",
+    24,
+    "h",
+    true
+   ],
+   "container": "gif",
+   "degradation": "aucune",
+   "n_rows": 9,
+   "n_cols": 4,
+   "image": true,
+   "frames": 1,
+   "rowspan_col": 0,
+   "gif_split": null
+  }
+ ]
+}

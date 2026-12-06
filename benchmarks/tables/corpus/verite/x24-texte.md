@@ -1,0 +1,1 @@
+Note commerciale Vigie Alarmes, projet de grille 2027 (non validé). Le comité propose de relever l'offre Pro à 187,66 € HT par mois et d'aligner l'offre Équipe sur 180,73 € HT. Les tarifs TTC suivront la TVA à 20 %. Aucune modification n'est prévue pour 2026 en cours d'année.

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Document OCR models</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#1d1c1a;--muted:#6b6862;--line:#e3e0d9;--card:#fff;--acc:#b86b00;--acc-bg:#fff3e0;--ok:#2f7d32;--ok-bg:#e8f4e9;--chip:#f1eee8}
+@media (prefers-color-scheme:dark){:root{--bg:#0f0f11;--fg:#ecebe6;--muted:#a3a09a;--line:#2c2c31;--card:#17171a;--acc:#f5b342;--acc-bg:#2a2112;--ok:#7fc98a;--ok-bg:#132617;--chip:#202024}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif}
+main{max-width:1800px;margin:0 auto;padding:28px 16px 60px}
+h1{font-size:26px;margin:0 0 4px}
+.sub{color:var(--muted);margin:0 0 6px}
+.links{margin:0 0 18px;font-size:14px}
+.links a{color:var(--acc)}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;min-width:120px}
+.stat b{display:block;font-size:22px}
+.stat span{color:var(--muted);font-size:13px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:12px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:var(--chip);color:var(--fg);border-radius:999px;padding:4px 12px;cursor:pointer;font-size:13px}
+.chip.on{background:var(--acc-bg);border-color:var(--acc);color:var(--acc);font-weight:600}
+label{font-size:13px;color:var(--muted);display:flex;gap:6px;align-items:center;cursor:pointer}
+input[type=search]{flex:1;min-width:180px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg);font-size:14px}
+select{padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg)}
+.count{color:var(--muted);font-size:13px;margin:4px 2px 8px}
+.wrap{overflow:auto;max-height:80vh;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+th{position:sticky;top:0;background:var(--card);user-select:none;font-weight:600;color:var(--muted);z-index:1}
+th button{all:unset;cursor:pointer}
+th button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+th[aria-sort] button::after{content:" \2195";opacity:.35}
+th[aria-sort=ascending] button::after{content:" \25B2";opacity:1}
+th[aria-sort=descending] button::after{content:" \25BC";opacity:1}
+th.num,td.num{text-align:right;font-variant-numeric:tabular-nums}
+td.w{white-space:normal;min-width:160px;max-width:260px;font-size:12.5px}
+td a{color:var(--fg);text-decoration:none;font-weight:500}
+td a:hover{color:var(--acc);text-decoration:underline}
+.tag{display:inline-block;font-size:11.5px;padding:1px 7px;border-radius:999px;border:1px solid var(--line);color:var(--muted);margin-right:4px}
+.tag.h{background:var(--ok-bg);color:var(--ok);border-color:transparent}
+.tag.m{background:var(--acc-bg);color:var(--acc);border-color:transparent}
+.tag.o{color:var(--ok);border-color:var(--ok)}
+.muted{color:var(--muted)}
+.small{font-size:12px}
+details{margin-top:24px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
+details p,details li{color:var(--muted);font-size:14px}
+summary{cursor:pointer;font-weight:600}
+@media (max-width:640px){h1{font-size:21px}}
+tr.ref td{background:var(--acc-bg)}
+td.w2{white-space:normal;min-width:130px;max-width:220px;font-size:12.5px}
+.sc{display:block;font-size:12.5px}
+.sc a{font-weight:400;color:var(--acc)}
+</style>
+</head>
+<body>
+<main>
+<h1>Document OCR models on Hugging Face</h1>
+<p class="sub">Document OCR models (scanned page to text), __RULE__ · survey of __DATE__ · __N__ models · Herbert column checked on __CHECKED__</p>
+<p class="links">Companion to <a href="https://github.com/xigh/herbert-jit-q4">Herbert</a>, the inference engine of Philippe Anel, and to the article series “RAG sur petites machines” on <a href="https://philippe-anel.fr">philippe-anel.fr</a>. Click a column header to sort; the two Gemma 4 references stay at the top.</p>
+<div class="stats" id="stats"></div>
+<div class="ctl">
+  <input type="search" id="q" placeholder="Search (name, publisher, architecture, license, output)">
+  <label><input type="checkbox" id="pub" checked> Main publishers only</label>
+  <label><input type="checkbox" id="noq" checked> Without quantized versions</label>
+  <label><input type="checkbox" id="fic"> Model card read only</label>
+  <label><input type="checkbox" id="fr"> French announced</label>
+  <label><input type="checkbox" id="her"> Recognized by Herbert</label>
+  <label><input type="checkbox" id="mes"> Measured in our benchmarks</label>
+  <label><input type="checkbox" id="opn"> Open source only</label>
+  <label>Effective or active size (total when unknown) <select id="size"><option value="0">any</option><option value="1000">≤ 1B</option><option value="2000">≤ 2B</option><option value="4000">≤ 4B</option></select></label>
+</div>
+<div class="count" id="count" role="status" aria-live="polite"></div>
+<div class="wrap"><table>
+<thead><tr id="head"></tr></thead><tbody id="rows"></tbody></table></div>
+<details open>
+<summary>Reference: Gemma 4 E2B, our measurements</summary>
+__REFS__
+</details>
+<details>
+<summary>Columns, method and limits</summary>
+<ul>
+<li>Source: the public Hugging Face API on __DATE__, used for searching only (__NQ__ queries kept in <code>data/cache/</code>: <i>search=ocr</i> by downloads and by trending score, the <i>ocr</i> and <i>document</i> tags, <i>image-text-to-text</i> crossed with “ocr”, “doc”, “pdf”, “pars”, “markdown”, and the names of known families). Then the model card of 34 models, read through a partial clone.</li>
+<li>Kept: models that produce text (<i>image-text-to-text</i>, <i>image-to-text</i>, <i>any-to-any</i>) whose name or tags speak of OCR or documents, with safetensors weights and a __RULE__ (vision tower included). The total counts, not the effective or active size; a model of unknown total isn't listed.__EXCEPTION__ A GGUF-only repository doesn't appear, nor do layout detectors and PP-OCR line recognizers.</li>
+<li><b>Total</b>: parameters stored, vision tower included; “4B margin” marks a model announced as 4B whose total is between 4.0B and 5.0B. <b>Effective / active</b>: the parameters used to compute one token; the total for a dense model, the effective size for Gemma 4 E2B (model card), “unknown” for a mixture of experts or a repository without configuration. Never estimated.</li>
+<li><b>Herbert</b>: “recognized” when the public Herbert code loads this <code>model_type</code> with its vision tower (checked on __CHECKED__ in herbert-jit-q4, branch <code>multi-modeles</code> at <code>86410a8</code>; <code>main</code> is still 0.1.0, <code>64024f2</code>); “text part only” when only the text model is read; “no (Qwen2 decoder family)” when no loader accepts the packaging though the decoder belongs to a family Herbert reads; “measured” for the models of our OCR benchmark, run with transformers. Recognized means the loader accepts the architecture, not that OCR was validated on this model.</li>
+<li>Published scores: OmniDocBench and olmOCR-Bench as published by the publisher (versions and metrics differ from one card to another: compare with care); “French benchmark”: pass rate on hard French pages of benchpdf2md (arXiv 2602.11960), for the models named in its table.</li>
+<li><b>Open source</b>: same rule as the other catalogs (OSI licenses, public domain, CC BY, OpenMDW and similar). OpenRAIL, “other”, NC and missing licenses are excluded. Not a legal reading.</li>
+</ul>
+</details>
+</main>
+<script>
+const DATA=__DATA__;
+const COLS=[["id","Model",0],["p","Total",1],["sz","Effective / active",1],["hr","Herbert",1],["arch","Architecture",0],["fr","Languages",0],["out","Output",0],["sc","Published scores",0],["ours","Our measurements",0],["lic","License",0],["d","Created",0],["dl","Downloads (30 d)",1]];
+let sortK="dl",sortDir=-1;
+const $=id=>document.getElementById(id);
+DATA.forEach(r=>{r.hr=(r.ms?4:0)+(r.h===2?2:r.h===1?1:0);r.sc=[r.omni,r.olmo,r.frb].filter(Boolean).join(" ");});
+const fmtP=p=>p==null?"unknown":p>=1000?(p/1000).toFixed(2)+"B":p+"M";
+const fmtN=n=>n>=1e6?(n/1e6).toFixed(1)+"M":n>=1e3?Math.round(n/1e3)+"k":String(n);
+function esc(s){return String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
+function head(){$("head").innerHTML=COLS.map(([k,l,num])=>`<th class="${num?"num":""}" aria-sort="${k===sortK?(sortDir>0?"ascending":"descending"):"none"}" data-k="${k}"><button type="button">${l}</button></th>`).join("");
+ $("head").querySelectorAll("th").forEach(th=>th.querySelector("button").onclick=()=>{const k=th.dataset.k,num=COLS.find(c=>c[0]===k)[2];sortDir=(sortK===k)?-sortDir:(num?-1:1);sortK=k;head();render();});}
+function base(r){return r.pub&&!r.q;}
+function stats(){const b=DATA.filter(base);
+ $("stats").innerHTML=[["Models from their publisher",b.length],["Model card read",b.filter(r=>r.cur).length],["French announced",b.filter(r=>r.fr==="yes").length],["Recognized by Herbert",b.filter(r=>r.h===2).length],["Measured by us",DATA.filter(r=>r.ms).length],["Open source",b.filter(r=>r.open).length]]
+ .map(([l,n])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join("");}
+function scores(r){const s=[];
+ if(r.omni)s.push(`OmniDocBench ${esc(r.omni)}`);if(r.olmo)s.push(`olmOCR-Bench ${esc(r.olmo)}`);if(r.frb)s.push(`French benchmark ${esc(r.frb)}`);
+ if(!s.length)return r.cur?'<span class="muted">none published</span>':'';
+ return s.map(x=>`<span class="sc">${x}</span>`).join("")+(r.src?`<span class="sc"><a href="${esc(r.src)}" target="_blank" rel="noopener">source</a>${r.frsrc&&r.frb?` · <a href="${esc(r.frsrc)}" target="_blank" rel="noopener">French benchmark</a>`:""}</span>`:"");}
+function cmp(a,b){if(a.ref!==b.ref)return a.ref?-1:1;let x=a[sortK],y=b[sortK];if(sortK==="sz"){x=a.act??Infinity;y=b.act??Infinity;}
+ if(x==null||x==="")return 1;if(y==null||y==="")return -1;
+ if(typeof x==="string")return x.localeCompare(y,undefined,{numeric:true,sensitivity:"base"})*sortDir;return (x>y?1:x<y?-1:0)*sortDir;}
+function herb(r){const t=[];if(r.h===2)t.push('<span class="tag h">recognized</span>');else if(r.h===1)t.push('<span class="tag">text part only</span>');else t.push(`<span class="muted">${esc((r.hl||"").replace(/, measured$/,"").replace(/^measured, /,""))}</span>`);
+ if(r.ms)t.push('<span class="tag m">measured</span>');return t.join("");}
+function render(){
+ const q=$("q").value.trim().toLowerCase(),pub=$("pub").checked,noq=$("noq").checked,fic=$("fic").checked,fr=$("fr").checked,her=$("her").checked,mes=$("mes").checked,opn=$("opn").checked,size=+$("size").value;
+ const rows=DATA.filter(r=>(r.ref||((!pub||r.pub)&&(!noq||!r.q)&&(!fic||r.cur)&&(!fr||r.fr==="yes")&&(!her||r.h===2)&&(!mes||r.ms)&&(!opn||r.open)&&(!size||r.sz<=size)))
+   &&(!q||(r.id+" "+r.arch+" "+r.mt+" "+r.lic+" "+r.out+" "+r.base).toLowerCase().includes(q))).sort(cmp);
+ $("count").textContent=rows.length+" model"+(rows.length===1?"":"s")+" shown (the two Gemma 4 references stay at the top)";
+ $("rows").innerHTML=rows.map(r=>`<tr${r.ref?' class="ref"':""}>
+  <td><a href="https://huggingface.co/${esc(r.id)}" target="_blank" rel="noopener">${esc(r.id)}</a>${r.ref?' <span class="tag m">reference</span>':""}${r.base?`<div class="muted small">from ${esc(r.base)}</div>`:""}${r.note?`<div class="muted small" style="white-space:normal;max-width:280px">${esc(r.note)}</div>`:""}</td>
+  <td class="num">${fmtP(r.p)}${r.over?`<div class="small">${esc(r.over)}</div>`:r.mg?'<div class="muted small">4B margin</div>':""}</td><td class="num">${fmtP(r.act)}<div class="muted small">${esc(r.ak==="active"?"MoE":r.ak)}</div></td><td>${herb(r)}</td>
+  <td class="w2">${esc(r.arch||r.mt||"")}</td>
+  <td class="w2">${r.fr==="yes"?'<span class="tag h">French</span>':r.fr==="multilingual"?'<span class="tag">multilingual</span>':""}<span class="muted">${esc(r.langs)}</span></td>
+  <td class="w2">${esc(r.out)}</td><td class="w">${scores(r)}</td><td class="w2">${esc(r.ours)}</td>
+  <td class="muted">${esc(r.lic||"none")}${r.open?' <span class="tag o">open source</span>':""}${r.q?' <span class="tag">quantized</span>':""}</td><td class="muted">${r.d}</td><td class="num">${fmtN(r.dl)}</td></tr>`).join("");
+}
+["q","pub","noq","fic","fr","her","mes","opn","size"].forEach(id=>$(id).addEventListener("input",render));
+head();stats();render();
+</script>
+</body>
+</html>

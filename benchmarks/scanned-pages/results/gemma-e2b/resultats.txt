@@ -1,0 +1,150 @@
+40 articles / 20 questions   | référence (texte natif)    | R@1  85.0 R@3 100.0 R@6 100.0 MRR 0.917 (n=20)
+90 articles / 100 questions  | référence (texte natif)    | R@1  66.0 R@3  89.0 R@6  93.0 MRR 0.780 (n=100)
+   page dure dur-tableau-article-29         q20#14  rang rendu normal  1 -> page dure  1
+   page dure dur-tableau-article-29         q100#13  rang rendu normal  1 -> page dure  1
+   page dure dur-tableau-article-29         q100#14  rang rendu normal  1 -> page dure  1
+   page dure dur-tableau-article-29         q100#15  rang rendu normal  4 -> page dure  6
+   page dure dur-tableau-article-29         q100#90  rang rendu normal  1 -> page dure  1
+   page dure dur-tableau-article-29         q100#91  rang rendu normal  3 -> page dure  3
+   page dure dur-deux-colonnes-article-75   q20#5   rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q20#7   rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q100#21  rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q100#42  rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q100#53  rang rendu normal  2 -> page dure  3
+   page dure dur-manuscrite-article-31      q20#10  rang rendu normal  1 -> page dure  1
+   page dure dur-manuscrite-article-31      q100#93  rang rendu normal  1 -> page dure  1
+40 articles / 20 questions   | B : OCR E2B 1120 + texte   | R@1  80.0 R@3 100.0 R@6 100.0 MRR 0.883 (n=20)
+90 articles / 100 questions  | B : OCR E2B 1120 + texte   | R@1  64.0 R@3  89.0 R@6  93.0 MRR 0.767 (n=100)
+   page dure dur-tableau-article-29         q20#14  rang rendu normal  1 -> page dure  1
+   page dure dur-tableau-article-29         q100#13  rang rendu normal  1 -> page dure  1
+   page dure dur-tableau-article-29         q100#14  rang rendu normal  1 -> page dure  1
+   page dure dur-tableau-article-29         q100#15  rang rendu normal  7 -> page dure  6
+   page dure dur-tableau-article-29         q100#90  rang rendu normal  3 -> page dure  1
+   page dure dur-tableau-article-29         q100#91  rang rendu normal  3 -> page dure  3
+   page dure dur-deux-colonnes-article-75   q20#5   rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q20#7   rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q100#21  rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q100#42  rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q100#53  rang rendu normal  2 -> page dure  5
+   page dure dur-manuscrite-article-31      q20#10  rang rendu normal  1 -> page dure  1
+   page dure dur-manuscrite-article-31      q100#93  rang rendu normal  1 -> page dure  1
+40 articles / 20 questions   | B : OCR E2B 280 + texte    | R@1  85.0 R@3  95.0 R@6 100.0 MRR 0.904 (n=20)
+90 articles / 100 questions  | B : OCR E2B 280 + texte    | R@1  64.0 R@3  87.0 R@6  93.0 MRR 0.762 (n=100)
+   page dure dur-tableau-article-29         q20#14  rang rendu normal  1 -> page dure  1
+   page dure dur-tableau-article-29         q100#13  rang rendu normal  1 -> page dure  1
+   page dure dur-tableau-article-29         q100#14  rang rendu normal  1 -> page dure  1
+   page dure dur-tableau-article-29         q100#15  rang rendu normal  7 -> page dure  6
+   page dure dur-tableau-article-29         q100#90  rang rendu normal  4 -> page dure  3
+   page dure dur-tableau-article-29         q100#91  rang rendu normal  3 -> page dure  2
+   page dure dur-deux-colonnes-article-75   q20#5   rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q20#7   rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q100#21  rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q100#42  rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q100#53  rang rendu normal  2 -> page dure  2
+   page dure dur-manuscrite-article-31      q20#10  rang rendu normal  1 -> page dure  1
+   page dure dur-manuscrite-article-31      q100#93  rang rendu normal  1 -> page dure  1
+40 articles / 20 questions   | A : image 280 jetons       | R@1  70.0 R@3  85.0 R@6  95.0 MRR 0.800 (n=20)
+90 articles / 100 questions  | A : image 280 jetons       | R@1  51.0 R@3  71.0 R@6  85.0 MRR 0.644 (n=100)
+   page dure dur-tableau-article-29         q20#14  rang rendu normal  2 -> page dure  1
+   page dure dur-tableau-article-29         q100#13  rang rendu normal  1 -> page dure  1
+   page dure dur-tableau-article-29         q100#14  rang rendu normal  9 -> page dure  2
+   page dure dur-tableau-article-29         q100#15  rang rendu normal  7 -> page dure  5
+   page dure dur-tableau-article-29         q100#90  rang rendu normal  4 -> page dure  1
+   page dure dur-tableau-article-29         q100#91  rang rendu normal 10 -> page dure  6
+   page dure dur-deux-colonnes-article-75   q20#5   rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q20#7   rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q100#21  rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q100#42  rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q100#53  rang rendu normal  2 -> page dure  3
+   page dure dur-manuscrite-article-31      q20#10  rang rendu normal  1 -> page dure  1
+   page dure dur-manuscrite-article-31      q100#93  rang rendu normal  1 -> page dure  1
+40 articles / 20 questions   | A : image 560 jetons       | R@1  75.0 R@3  95.0 R@6 100.0 MRR 0.850 (n=20)
+90 articles / 100 questions  | A : image 560 jetons       | R@1  56.0 R@3  83.0 R@6  90.0 MRR 0.705 (n=100)
+   page dure dur-tableau-article-29         q20#14  rang rendu normal  1 -> page dure  1
+   page dure dur-tableau-article-29         q100#13  rang rendu normal  1 -> page dure  1
+   page dure dur-tableau-article-29         q100#14  rang rendu normal  1 -> page dure  3
+   page dure dur-tableau-article-29         q100#15  rang rendu normal  1 -> page dure  1
+   page dure dur-tableau-article-29         q100#90  rang rendu normal  1 -> page dure  1
+   page dure dur-tableau-article-29         q100#91  rang rendu normal  1 -> page dure  3
+   page dure dur-deux-colonnes-article-75   q20#5   rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q20#7   rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q100#21  rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q100#42  rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q100#53  rang rendu normal  2 -> page dure  2
+   page dure dur-manuscrite-article-31      q20#10  rang rendu normal  1 -> page dure  1
+   page dure dur-manuscrite-article-31      q100#93  rang rendu normal  1 -> page dure  1
+40 articles / 20 questions   | A : image 1120 jetons      | R@1  75.0 R@3  85.0 R@6  95.0 MRR 0.827 (n=20)
+90 articles / 100 questions  | A : image 1120 jetons      | R@1  57.0 R@3  81.0 R@6  89.0 MRR 0.706 (n=100)
+   page dure dur-tableau-article-29         q20#14  rang rendu normal  1 -> page dure  1
+   page dure dur-tableau-article-29         q100#13  rang rendu normal  1 -> page dure  1
+   page dure dur-tableau-article-29         q100#14  rang rendu normal  1 -> page dure  2
+   page dure dur-tableau-article-29         q100#15  rang rendu normal  2 -> page dure  2
+   page dure dur-tableau-article-29         q100#90  rang rendu normal  1 -> page dure  1
+   page dure dur-tableau-article-29         q100#91  rang rendu normal  4 -> page dure  5
+   page dure dur-deux-colonnes-article-75   q20#5   rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q20#7   rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q100#21  rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q100#42  rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q100#53  rang rendu normal  2 -> page dure  2
+   page dure dur-manuscrite-article-31      q20#10  rang rendu normal  1 -> page dure  1
+   page dure dur-manuscrite-article-31      q100#93  rang rendu normal  1 -> page dure  1
+40 articles / 20 questions   | herbert référence (texte natif) | R@1  80.0 R@3  95.0 R@6 100.0 MRR 0.879 (n=20)
+90 articles / 100 questions  | herbert référence (texte natif) | R@1  65.0 R@3  87.0 R@6  95.0 MRR 0.773 (n=100)
+   page dure dur-tableau-article-29         q20#14  rang rendu normal  1 -> page dure  1
+   page dure dur-tableau-article-29         q100#13  rang rendu normal  1 -> page dure  1
+   page dure dur-tableau-article-29         q100#14  rang rendu normal  1 -> page dure  1
+   page dure dur-tableau-article-29         q100#15  rang rendu normal  4 -> page dure  5
+   page dure dur-tableau-article-29         q100#90  rang rendu normal  3 -> page dure  3
+   page dure dur-tableau-article-29         q100#91  rang rendu normal  4 -> page dure  4
+   page dure dur-deux-colonnes-article-75   q20#5   rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q20#7   rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q100#21  rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q100#42  rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q100#53  rang rendu normal  2 -> page dure  3
+   page dure dur-manuscrite-article-31      q20#10  rang rendu normal  1 -> page dure  1
+   page dure dur-manuscrite-article-31      q100#93  rang rendu normal  1 -> page dure  1
+40 articles / 20 questions   | herbert B : OCR E2B 280 + texte | R@1  80.0 R@3  85.0 R@6  95.0 MRR 0.837 (n=20)
+90 articles / 100 questions  | herbert B : OCR E2B 280 + texte | R@1  56.0 R@3  71.0 R@6  81.0 MRR 0.663 (n=100)
+   page dure dur-tableau-article-29         q20#14  rang rendu normal  3 -> page dure  8
+   page dure dur-tableau-article-29         q100#13  rang rendu normal  1 -> page dure  1
+   page dure dur-tableau-article-29         q100#14  rang rendu normal 19 -> page dure 22
+   page dure dur-tableau-article-29         q100#15  rang rendu normal  2 -> page dure 11
+   page dure dur-tableau-article-29         q100#90  rang rendu normal  1 -> page dure 26
+   page dure dur-tableau-article-29         q100#91  rang rendu normal 11 -> page dure 21
+   page dure dur-deux-colonnes-article-75   q20#5   rang rendu normal  1 -> page dure  2
+   page dure dur-deux-colonnes-article-75   q20#7   rang rendu normal  1 -> page dure  2
+   page dure dur-deux-colonnes-article-75   q100#21  rang rendu normal  1 -> page dure  4
+   page dure dur-deux-colonnes-article-75   q100#42  rang rendu normal  1 -> page dure  4
+   page dure dur-deux-colonnes-article-75   q100#53  rang rendu normal  2 -> page dure 12
+   page dure dur-manuscrite-article-31      q20#10  rang rendu normal  1 -> page dure  1
+   page dure dur-manuscrite-article-31      q100#93  rang rendu normal  1 -> page dure  1
+40 articles / 20 questions   | herbert A : image 280      | R@1  70.0 R@3  85.0 R@6 100.0 MRR 0.792 (n=20)
+90 articles / 100 questions  | herbert A : image 280      | R@1  47.0 R@3  69.0 R@6  82.0 MRR 0.612 (n=100)
+   page dure dur-tableau-article-29         q20#14  rang rendu normal  3 -> page dure  1
+   page dure dur-tableau-article-29         q100#13  rang rendu normal  1 -> page dure  1
+   page dure dur-tableau-article-29         q100#14  rang rendu normal  9 -> page dure  5
+   page dure dur-tableau-article-29         q100#15  rang rendu normal 12 -> page dure  7
+   page dure dur-tableau-article-29         q100#90  rang rendu normal 10 -> page dure  1
+   page dure dur-tableau-article-29         q100#91  rang rendu normal 11 -> page dure  5
+   page dure dur-deux-colonnes-article-75   q20#5   rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q20#7   rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q100#21  rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q100#42  rang rendu normal  1 -> page dure  4
+   page dure dur-deux-colonnes-article-75   q100#53  rang rendu normal  2 -> page dure  7
+   page dure dur-manuscrite-article-31      q20#10  rang rendu normal  1 -> page dure  1
+   page dure dur-manuscrite-article-31      q100#93  rang rendu normal  1 -> page dure  1
+40 articles / 20 questions   | mixte : OCR herbert, emb. transformers | R@1  85.0 R@3  90.0 R@6  95.0 MRR 0.881 (n=20)
+90 articles / 100 questions  | mixte : OCR herbert, emb. transformers | R@1  57.0 R@3  78.0 R@6  83.0 MRR 0.690 (n=100)
+   page dure dur-tableau-article-29         q20#14  rang rendu normal  3 -> page dure  7
+   page dure dur-tableau-article-29         q100#13  rang rendu normal  1 -> page dure  1
+   page dure dur-tableau-article-29         q100#14  rang rendu normal 19 -> page dure 21
+   page dure dur-tableau-article-29         q100#15  rang rendu normal  1 -> page dure 14
+   page dure dur-tableau-article-29         q100#90  rang rendu normal  1 -> page dure 15
+   page dure dur-tableau-article-29         q100#91  rang rendu normal 12 -> page dure 16
+   page dure dur-deux-colonnes-article-75   q20#5   rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q20#7   rang rendu normal  1 -> page dure  1
+   page dure dur-deux-colonnes-article-75   q100#21  rang rendu normal  1 -> page dure  2
+   page dure dur-deux-colonnes-article-75   q100#42  rang rendu normal  1 -> page dure  3
+   page dure dur-deux-colonnes-article-75   q100#53  rang rendu normal  2 -> page dure  5
+   page dure dur-manuscrite-article-31      q20#10  rang rendu normal  1 -> page dure  1
+   page dure dur-manuscrite-article-31      q100#93  rang rendu normal  1 -> page dure  1

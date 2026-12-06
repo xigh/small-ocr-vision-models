@@ -1,0 +1,1 @@
+Procédure d'inventaire de Tilleul Crèches. Le comptage du 1er octobre 2026 donnait 399 pièces TM-832 et un prix d'achat de 21,67 € HT avant renégociation. Les écarts supérieurs à 5 % doivent être justifiés par l'entrepôt de Albi.

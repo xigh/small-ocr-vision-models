@@ -1,0 +1,1 @@
+Lettre aux actionnaires de Pélican Formation : l'exercice 2024 avait vu l'agence de Metz réaliser 99,1 k€ de chiffre d'affaires, et celle de Nîmes 811,3 k€. La satisfaction moyenne était de 5,7 sur 10.

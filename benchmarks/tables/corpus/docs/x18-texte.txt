@@ -1,0 +1,1 @@
+Procédure d'inventaire de Opale Médias. Le comptage du 1er octobre 2026 donnait 122 pièces AG-516 et un prix d'achat de 36,99 € HT avant renégociation. Les écarts supérieurs à 5 % doivent être justifiés par l'entrepôt de Albi.

@@ -1,0 +1,1 @@
+Arbitrages budgétaires Cassini Froid pour 2027. Le poste Maintenance passerait de 185 539 € à 182 099 € sur l'année ; le poste Informatique est gelé. Le troisième trimestre 2027 concentrerait 155 211 € de dépenses d'investissement.

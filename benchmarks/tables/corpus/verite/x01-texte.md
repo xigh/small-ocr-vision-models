@@ -1,0 +1,1 @@
+Procédure d'inventaire de Orpin Éditions. Le comptage du 1er octobre 2026 donnait 23 pièces DM-831 et un prix d'achat de 199,54 € HT avant renégociation. Les écarts supérieurs à 5 % doivent être justifiés par l'entrepôt de Agen.

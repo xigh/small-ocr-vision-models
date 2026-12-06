@@ -1,0 +1,1 @@
+Procédure d'inventaire de Kaolin Céramique. Le comptage du 1er octobre 2026 donnait 200 pièces RH-762 et un prix d'achat de 24,43 € HT avant renégociation. Les écarts supérieurs à 5 % doivent être justifiés par l'entrepôt de Agen.

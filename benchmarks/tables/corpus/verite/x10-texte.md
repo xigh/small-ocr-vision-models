@@ -1,0 +1,1 @@
+Procédure d'inventaire de Fjord Chauffage. Le comptage du 1er octobre 2026 donnait 118 pièces AD-519 et un prix d'achat de 150,69 € HT avant renégociation. Les écarts supérieurs à 5 % doivent être justifiés par l'entrepôt de Lens.

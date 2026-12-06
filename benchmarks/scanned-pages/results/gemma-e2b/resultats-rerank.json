@@ -1,0 +1,4890 @@
+{
+ "référence (texte natif) || 40 articles / 20 questions": {
+  "metrics": {
+   "R@1": 90.0,
+   "R@3": 95.0,
+   "R@6": 100.0,
+   "MRR": 0.9375,
+   "n": 20
+  },
+  "par_question": [
+   {
+    "q": 0,
+    "gold": "article-71.docx",
+    "rang": 1,
+    "top3": [
+     "article-71.docx",
+     "article-66.docx",
+     "article-29.docx"
+    ]
+   },
+   {
+    "q": 1,
+    "gold": "article-14.docx",
+    "rang": 1,
+    "top3": [
+     "article-14.docx",
+     "article-15.docx",
+     "article-16.docx"
+    ]
+   },
+   {
+    "q": 2,
+    "gold": "article-13.docx",
+    "rang": 1,
+    "top3": [
+     "article-13.docx",
+     "article-61.docx",
+     "article-30.docx"
+    ]
+   },
+   {
+    "q": 3,
+    "gold": "article-52.docx",
+    "rang": 4,
+    "top3": [
+     "article-57.docx",
+     "article-71.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 4,
+    "gold": "article-2.docx",
+    "rang": 1,
+    "top3": [
+     "article-2.docx",
+     "article-15.docx",
+     "article-19.docx"
+    ]
+   },
+   {
+    "q": 5,
+    "gold": "article-75.docx",
+    "rang": 1,
+    "top3": [
+     "article-75.docx",
+     "article-78.docx",
+     "article-79.docx"
+    ]
+   },
+   {
+    "q": 6,
+    "gold": "article-30.docx",
+    "rang": 1,
+    "top3": [
+     "article-30.docx",
+     "article-71.docx",
+     "article-29.docx"
+    ]
+   },
+   {
+    "q": 7,
+    "gold": "article-75.docx",
+    "rang": 1,
+    "top3": [
+     "article-75.docx",
+     "article-76.docx",
+     "article-78.docx"
+    ]
+   },
+   {
+    "q": 8,
+    "gold": "article-21.docx",
+    "rang": 1,
+    "top3": [
+     "article-21.docx",
+     "article-2.docx",
+     "article-72.docx"
+    ]
+   },
+   {
+    "q": 9,
+    "gold": "article-72.docx",
+    "rang": 1,
+    "top3": [
+     "article-72.docx",
+     "article-68.docx",
+     "article-66.docx"
+    ]
+   },
+   {
+    "q": 10,
+    "gold": "article-31.docx",
+    "rang": 1,
+    "top3": [
+     "article-31.docx",
+     "article-71.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 11,
+    "gold": "article-16.docx",
+    "rang": 1,
+    "top3": [
+     "article-16.docx",
+     "article-14.docx",
+     "article-71.docx"
+    ]
+   },
+   {
+    "q": 12,
+    "gold": "article-76.docx",
+    "rang": 1,
+    "top3": [
+     "article-76.docx",
+     "article-75.docx",
+     "article-35.docx"
+    ]
+   },
+   {
+    "q": 13,
+    "gold": "article-60.docx",
+    "rang": 1,
+    "top3": [
+     "article-60.docx",
+     "article-61.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 14,
+    "gold": "article-29.docx",
+    "rang": 1,
+    "top3": [
+     "article-29.docx",
+     "article-71.docx",
+     "article-52.docx"
+    ]
+   },
+   {
+    "q": 15,
+    "gold": "article-50.docx",
+    "rang": 1,
+    "top3": [
+     "article-50.docx",
+     "article-70.docx",
+     "article-52.docx"
+    ]
+   },
+   {
+    "q": 16,
+    "gold": "article-74.docx",
+    "rang": 1,
+    "top3": [
+     "article-74.docx",
+     "article-70.docx",
+     "article-12.docx"
+    ]
+   },
+   {
+    "q": 17,
+    "gold": "article-36.docx",
+    "rang": 2,
+    "top3": [
+     "article-35.docx",
+     "article-36.docx",
+     "article-33.docx"
+    ]
+   },
+   {
+    "q": 18,
+    "gold": "article-33.docx",
+    "rang": 1,
+    "top3": [
+     "article-33.docx",
+     "article-36.docx",
+     "article-35.docx"
+    ]
+   },
+   {
+    "q": 19,
+    "gold": "article-61.docx",
+    "rang": 1,
+    "top3": [
+     "article-61.docx",
+     "article-70.docx",
+     "article-50.docx"
+    ]
+   }
+  ]
+ },
+ "référence (texte natif) || 90 articles / 100 questions": {
+  "metrics": {
+   "R@1": 76.0,
+   "R@3": 88.0,
+   "R@6": 93.0,
+   "MRR": 0.8333848003848005,
+   "n": 100
+  },
+  "par_question": [
+   {
+    "q": 0,
+    "gold": "article-1.docx",
+    "rang": 1,
+    "top3": [
+     "article-1.docx",
+     "article-76.docx",
+     "article-39.docx"
+    ]
+   },
+   {
+    "q": 1,
+    "gold": "article-1.docx",
+    "rang": 1,
+    "top3": [
+     "article-1.docx",
+     "article-35.docx",
+     "preambule-relatif-aux-bureaux-detudes-aux-bureaux-dingenieurs-conseils-et-aux-societes-de-conseil-relevant-de-la-federation-des-syndicats-des-societes-detudes-et-de-conseils.docx"
+    ]
+   },
+   {
+    "q": 2,
+    "gold": "article-2.docx",
+    "rang": 2,
+    "top3": [
+     "article-43.docx",
+     "article-2.docx",
+     "article-7.docx"
+    ]
+   },
+   {
+    "q": 3,
+    "gold": "article-2.docx",
+    "rang": 1,
+    "top3": [
+     "article-2.docx",
+     "article-39.docx",
+     "article-43.docx"
+    ]
+   },
+   {
+    "q": 4,
+    "gold": "article-3.docx",
+    "rang": 1,
+    "top3": [
+     "article-3.docx",
+     "article-83.docx",
+     "article-4.docx"
+    ]
+   },
+   {
+    "q": 5,
+    "gold": "article-7.docx",
+    "rang": 1,
+    "top3": [
+     "article-7.docx",
+     "article-16.docx",
+     "article-14.docx"
+    ]
+   },
+   {
+    "q": 6,
+    "gold": "article-14.docx",
+    "rang": 1,
+    "top3": [
+     "article-14.docx",
+     "article-15.docx",
+     "article-16.docx"
+    ]
+   },
+   {
+    "q": 7,
+    "gold": "article-19.docx",
+    "rang": 1,
+    "top3": [
+     "article-19.docx",
+     "article-18.docx",
+     "article-17.docx"
+    ]
+   },
+   {
+    "q": 8,
+    "gold": "article-21.docx",
+    "rang": 1,
+    "top3": [
+     "article-21.docx",
+     "article-2.docx",
+     "article-20.docx"
+    ]
+   },
+   {
+    "q": 9,
+    "gold": "article-21.docx",
+    "rang": 1,
+    "top3": [
+     "article-21.docx",
+     "article-72.docx",
+     "article-20.docx"
+    ]
+   },
+   {
+    "q": 10,
+    "gold": "article-23.docx",
+    "rang": 2,
+    "top3": [
+     "article-24.docx",
+     "article-23.docx",
+     "article-71.docx"
+    ]
+   },
+   {
+    "q": 11,
+    "gold": "article-25.docx",
+    "rang": 1,
+    "top3": [
+     "article-25.docx",
+     "article-27.docx",
+     "article-23.docx"
+    ]
+   },
+   {
+    "q": 12,
+    "gold": "article-25.docx",
+    "rang": 4,
+    "top3": [
+     "article-71.docx",
+     "article-23.docx",
+     "article-24.docx"
+    ]
+   },
+   {
+    "q": 13,
+    "gold": "article-29.docx",
+    "rang": 1,
+    "top3": [
+     "article-29.docx",
+     "article-42.docx",
+     "article-16.docx"
+    ]
+   },
+   {
+    "q": 14,
+    "gold": "article-29.docx",
+    "rang": 1,
+    "top3": [
+     "article-29.docx",
+     "article-71.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 15,
+    "gold": "article-29.docx",
+    "rang": 1,
+    "top3": [
+     "article-29.docx",
+     "article-44.docx",
+     "article-23.docx"
+    ]
+   },
+   {
+    "q": 16,
+    "gold": "article-30.docx",
+    "rang": 1,
+    "top3": [
+     "article-30.docx",
+     "article-24.docx",
+     "article-52.docx"
+    ]
+   },
+   {
+    "q": 17,
+    "gold": "article-50.docx",
+    "rang": 1,
+    "top3": [
+     "article-50.docx",
+     "article-70.docx",
+     "article-55.docx"
+    ]
+   },
+   {
+    "q": 18,
+    "gold": "article-58.docx",
+    "rang": 1,
+    "top3": [
+     "article-58.docx",
+     "article-70.docx",
+     "article-53.docx"
+    ]
+   },
+   {
+    "q": 19,
+    "gold": "article-59.docx",
+    "rang": 1,
+    "top3": [
+     "article-59.docx",
+     "article-2.docx",
+     "article-39.docx"
+    ]
+   },
+   {
+    "q": 20,
+    "gold": "article-60.docx",
+    "rang": 1,
+    "top3": [
+     "article-60.docx",
+     "article-59.docx",
+     "article-53.docx"
+    ]
+   },
+   {
+    "q": 21,
+    "gold": "article-75.docx",
+    "rang": 1,
+    "top3": [
+     "article-75.docx",
+     "article-76.docx",
+     "article-3.docx"
+    ]
+   },
+   {
+    "q": 22,
+    "gold": "article-76.docx",
+    "rang": 1,
+    "top3": [
+     "article-76.docx",
+     "article-75.docx",
+     "article-1.docx"
+    ]
+   },
+   {
+    "q": 23,
+    "gold": "article-77.docx",
+    "rang": 1,
+    "top3": [
+     "article-77.docx",
+     "article-3.docx",
+     "article-75.docx"
+    ]
+   },
+   {
+    "q": 24,
+    "gold": "article-77.docx",
+    "rang": 1,
+    "top3": [
+     "article-77.docx",
+     "article-3.docx",
+     "article-78.docx"
+    ]
+   },
+   {
+    "q": 25,
+    "gold": "article-50.docx",
+    "rang": 1,
+    "top3": [
+     "article-50.docx",
+     "article-55.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 26,
+    "gold": "article-51.docx",
+    "rang": 1,
+    "top3": [
+     "article-51.docx",
+     "article-66.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 27,
+    "gold": "article-52.docx",
+    "rang": 1,
+    "top3": [
+     "article-52.docx",
+     "article-70.docx",
+     "article-61.docx"
+    ]
+   },
+   {
+    "q": 28,
+    "gold": "article-53.docx",
+    "rang": 1,
+    "top3": [
+     "article-53.docx",
+     "article-32.docx",
+     "article-22.docx"
+    ]
+   },
+   {
+    "q": 29,
+    "gold": "article-54.docx",
+    "rang": 1,
+    "top3": [
+     "article-54.docx",
+     "article-56.docx",
+     "article-55.docx"
+    ]
+   },
+   {
+    "q": 30,
+    "gold": "article-59.docx",
+    "rang": 1,
+    "top3": [
+     "article-59.docx",
+     "article-70.docx",
+     "article-52.docx"
+    ]
+   },
+   {
+    "q": 31,
+    "gold": "article-60.docx",
+    "rang": 1,
+    "top3": [
+     "article-60.docx",
+     "article-70.docx",
+     "article-58.docx"
+    ]
+   },
+   {
+    "q": 32,
+    "gold": "article-61.docx",
+    "rang": 1,
+    "top3": [
+     "article-61.docx",
+     "article-64.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 33,
+    "gold": "article-64.docx",
+    "rang": 1,
+    "top3": [
+     "article-64.docx",
+     "article-66.docx",
+     "article-61.docx"
+    ]
+   },
+   {
+    "q": 34,
+    "gold": "article-66.docx",
+    "rang": 1,
+    "top3": [
+     "article-66.docx",
+     "article-70.docx",
+     "article-68.docx"
+    ]
+   },
+   {
+    "q": 35,
+    "gold": "article-67.docx",
+    "rang": 3,
+    "top3": [
+     "article-64.docx",
+     "article-52.docx",
+     "article-67.docx"
+    ]
+   },
+   {
+    "q": 36,
+    "gold": "article-68.docx",
+    "rang": 1,
+    "top3": [
+     "article-68.docx",
+     "article-71.docx",
+     "article-7.docx"
+    ]
+   },
+   {
+    "q": 37,
+    "gold": "article-70.docx",
+    "rang": 1,
+    "top3": [
+     "article-70.docx",
+     "article-52.docx",
+     "article-66.docx"
+    ]
+   },
+   {
+    "q": 38,
+    "gold": "article-71.docx",
+    "rang": 1,
+    "top3": [
+     "article-71.docx",
+     "article-66.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 39,
+    "gold": "article-72.docx",
+    "rang": 1,
+    "top3": [
+     "article-72.docx",
+     "article-66.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 40,
+    "gold": "article-73.docx",
+    "rang": 1,
+    "top3": [
+     "article-73.docx",
+     "article-66.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 41,
+    "gold": "article-74.docx",
+    "rang": 1,
+    "top3": [
+     "article-74.docx",
+     "article-12.docx",
+     "article-20.docx"
+    ]
+   },
+   {
+    "q": 42,
+    "gold": "article-75.docx",
+    "rang": 1,
+    "top3": [
+     "article-75.docx",
+     "article-40.docx",
+     "article-1.docx"
+    ]
+   },
+   {
+    "q": 43,
+    "gold": "article-76.docx",
+    "rang": 1,
+    "top3": [
+     "article-76.docx",
+     "article-1.docx",
+     "article-75.docx"
+    ]
+   },
+   {
+    "q": 44,
+    "gold": "article-76.docx",
+    "rang": 1,
+    "top3": [
+     "article-76.docx",
+     "article-1.docx",
+     "preambule-relatif-aux-bureaux-detudes-aux-bureaux-dingenieurs-conseils-et-aux-societes-de-conseil-relevant-de-la-federation-des-syndicats-des-societes-detudes-et-de-conseils.docx"
+    ]
+   },
+   {
+    "q": 45,
+    "gold": "article-13.docx",
+    "rang": 2,
+    "top3": [
+     "article-20.docx",
+     "article-13.docx",
+     "article-30.docx"
+    ]
+   },
+   {
+    "q": 46,
+    "gold": "article-18.docx",
+    "rang": 2,
+    "top3": [
+     "article-17.docx",
+     "article-18.docx",
+     "article-61.docx"
+    ]
+   },
+   {
+    "q": 47,
+    "gold": "article-74.docx",
+    "rang": 1,
+    "top3": [
+     "article-74.docx",
+     "article-12.docx",
+     "article-28.docx"
+    ]
+   },
+   {
+    "q": 48,
+    "gold": "article-82.docx",
+    "rang": 5,
+    "top3": [
+     "article-79.docx",
+     "article-65.docx",
+     "article-83.docx"
+    ]
+   },
+   {
+    "q": 49,
+    "gold": "article-84.docx",
+    "rang": 1,
+    "top3": [
+     "article-84.docx",
+     "article-82.docx",
+     "article-81.docx"
+    ]
+   },
+   {
+    "q": 50,
+    "gold": "article-60.docx",
+    "rang": 1,
+    "top3": [
+     "article-60.docx",
+     "article-53.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 51,
+    "gold": "article-61.docx",
+    "rang": 1,
+    "top3": [
+     "article-61.docx",
+     "article-53.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 52,
+    "gold": "article-66.docx",
+    "rang": 1,
+    "top3": [
+     "article-66.docx",
+     "article-51.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 53,
+    "gold": "article-75.docx",
+    "rang": 4,
+    "top3": [
+     "article-76.docx",
+     "article-77.docx",
+     "article-1.docx"
+    ]
+   },
+   {
+    "q": 54,
+    "gold": "article-79.docx",
+    "rang": 2,
+    "top3": [
+     "preambule-relatif-aux-bureaux-detudes-aux-bureaux-dingenieurs-conseils-et-aux-societes-de-conseil-relevant-de-la-federation-des-syndicats-des-societes-detudes-et-de-conseils.docx",
+     "article-79.docx",
+     "article-19.docx"
+    ]
+   },
+   {
+    "q": 55,
+    "gold": "article-78.docx",
+    "rang": 9,
+    "top3": [
+     "article-1.docx",
+     "article-46.docx",
+     "article-59.docx"
+    ]
+   },
+   {
+    "q": 56,
+    "gold": "article-80.docx",
+    "rang": 2,
+    "top3": [
+     "preambule-relatif-aux-bureaux-detudes-aux-bureaux-dingenieurs-conseils-et-aux-societes-de-conseil-relevant-de-la-federation-des-syndicats-des-societes-detudes-et-de-conseils.docx",
+     "article-80.docx",
+     "preambule-relatif-aux-bureaux-detudes-cabinets-dingenieurs-conseils-et-societes-membres-de-la-cicf-et-de-syntec.docx"
+    ]
+   },
+   {
+    "q": 57,
+    "gold": "article-59.docx",
+    "rang": 1,
+    "top3": [
+     "article-59.docx",
+     "article-32.docx",
+     "article-51.docx"
+    ]
+   },
+   {
+    "q": 58,
+    "gold": "article-55.docx",
+    "rang": 1,
+    "top3": [
+     "article-55.docx",
+     "article-70.docx",
+     "article-52.docx"
+    ]
+   },
+   {
+    "q": 59,
+    "gold": "article-54.docx",
+    "rang": 3,
+    "top3": [
+     "article-55.docx",
+     "article-56.docx",
+     "article-54.docx"
+    ]
+   },
+   {
+    "q": 60,
+    "gold": "article-67.docx",
+    "rang": 1,
+    "top3": [
+     "article-67.docx",
+     "article-52.docx",
+     "article-64.docx"
+    ]
+   },
+   {
+    "q": 61,
+    "gold": "article-68.docx",
+    "rang": 1,
+    "top3": [
+     "article-68.docx",
+     "article-16.docx",
+     "article-7.docx"
+    ]
+   },
+   {
+    "q": 62,
+    "gold": "article-74.docx",
+    "rang": 1,
+    "top3": [
+     "article-74.docx",
+     "article-29.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 63,
+    "gold": "article-72.docx",
+    "rang": 1,
+    "top3": [
+     "article-72.docx",
+     "article-66.docx",
+     "article-42.docx"
+    ]
+   },
+   {
+    "q": 64,
+    "gold": "article-73.docx",
+    "rang": 1,
+    "top3": [
+     "article-73.docx",
+     "article-66.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 65,
+    "gold": "article-64.docx",
+    "rang": 1,
+    "top3": [
+     "article-64.docx",
+     "article-66.docx",
+     "article-61.docx"
+    ]
+   },
+   {
+    "q": 66,
+    "gold": "article-63.docx",
+    "rang": 7,
+    "top3": [
+     "article-58.docx",
+     "article-29.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 67,
+    "gold": "article-61.docx",
+    "rang": 1,
+    "top3": [
+     "article-61.docx",
+     "article-50.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 68,
+    "gold": "article-60.docx",
+    "rang": 1,
+    "top3": [
+     "article-60.docx",
+     "article-53.docx",
+     "article-55.docx"
+    ]
+   },
+   {
+    "q": 69,
+    "gold": "article-52.docx",
+    "rang": 4,
+    "top3": [
+     "article-57.docx",
+     "article-71.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 70,
+    "gold": "article-50.docx",
+    "rang": 2,
+    "top3": [
+     "article-55.docx",
+     "article-50.docx",
+     "article-53.docx"
+    ]
+   },
+   {
+    "q": 71,
+    "gold": "article-49.docx",
+    "rang": 1,
+    "top3": [
+     "article-49.docx",
+     "article-48.docx",
+     "article-2.docx"
+    ]
+   },
+   {
+    "q": 72,
+    "gold": "article-84.docx",
+    "rang": 1,
+    "top3": [
+     "article-84.docx",
+     "article-79.docx",
+     "article-30.docx"
+    ]
+   },
+   {
+    "q": 73,
+    "gold": "article-82.docx",
+    "rang": 10,
+    "top3": [
+     "article-84.docx",
+     "preambule-relatif-aux-bureaux-detudes-aux-bureaux-dingenieurs-conseils-et-aux-societes-de-conseil-relevant-de-la-federation-des-syndicats-des-societes-detudes-et-de-conseils.docx",
+     "preambule-relatif-aux-bureaux-detudes-cabinets-dingenieurs-conseils-et-societes-membres-de-la-cicf-et-de-syntec.docx"
+    ]
+   },
+   {
+    "q": 74,
+    "gold": "article-78.docx",
+    "rang": 11,
+    "top3": [
+     "article-77.docx",
+     "preambule-relatif-aux-bureaux-dingenieurs-conseils-relevant-des-syndicats-de-la-chambre-des-ingenieurs-conseils-de-france.docx",
+     "article-5.docx"
+    ]
+   },
+   {
+    "q": 75,
+    "gold": "article-12.docx",
+    "rang": 1,
+    "top3": [
+     "article-12.docx",
+     "article-43.docx",
+     "article-74.docx"
+    ]
+   },
+   {
+    "q": 76,
+    "gold": "article-13.docx",
+    "rang": 22,
+    "top3": [
+     "article-41.docx",
+     "article-61.docx",
+     "article-8.docx"
+    ]
+   },
+   {
+    "q": 77,
+    "gold": "article-13.docx",
+    "rang": 1,
+    "top3": [
+     "article-13.docx",
+     "article-8.docx",
+     "article-30.docx"
+    ]
+   },
+   {
+    "q": 78,
+    "gold": "article-14.docx",
+    "rang": 1,
+    "top3": [
+     "article-14.docx",
+     "article-15.docx",
+     "article-81.docx"
+    ]
+   },
+   {
+    "q": 79,
+    "gold": "article-15.docx",
+    "rang": 2,
+    "top3": [
+     "article-14.docx",
+     "article-15.docx",
+     "article-81.docx"
+    ]
+   },
+   {
+    "q": 80,
+    "gold": "article-16.docx",
+    "rang": 1,
+    "top3": [
+     "article-16.docx",
+     "article-14.docx",
+     "article-17.docx"
+    ]
+   },
+   {
+    "q": 81,
+    "gold": "article-17.docx",
+    "rang": 3,
+    "top3": [
+     "article-16.docx",
+     "article-14.docx",
+     "article-17.docx"
+    ]
+   },
+   {
+    "q": 82,
+    "gold": "article-18.docx",
+    "rang": 1,
+    "top3": [
+     "article-18.docx",
+     "article-19.docx",
+     "article-62.docx"
+    ]
+   },
+   {
+    "q": 83,
+    "gold": "article-20.docx",
+    "rang": 1,
+    "top3": [
+     "article-20.docx",
+     "article-21.docx",
+     "article-22.docx"
+    ]
+   },
+   {
+    "q": 84,
+    "gold": "article-20.docx",
+    "rang": 1,
+    "top3": [
+     "article-20.docx",
+     "article-22.docx",
+     "article-43.docx"
+    ]
+   },
+   {
+    "q": 85,
+    "gold": "article-20.docx",
+    "rang": 27,
+    "top3": [
+     "article-15.docx",
+     "article-81.docx",
+     "article-14.docx"
+    ]
+   },
+   {
+    "q": 86,
+    "gold": "article-23.docx",
+    "rang": 1,
+    "top3": [
+     "article-23.docx",
+     "article-24.docx",
+     "article-12.docx"
+    ]
+   },
+   {
+    "q": 87,
+    "gold": "article-23.docx",
+    "rang": 1,
+    "top3": [
+     "article-23.docx",
+     "article-25.docx",
+     "article-24.docx"
+    ]
+   },
+   {
+    "q": 88,
+    "gold": "article-26.docx",
+    "rang": 1,
+    "top3": [
+     "article-26.docx",
+     "article-52.docx",
+     "article-71.docx"
+    ]
+   },
+   {
+    "q": 89,
+    "gold": "article-27.docx",
+    "rang": 1,
+    "top3": [
+     "article-27.docx",
+     "article-24.docx",
+     "article-74.docx"
+    ]
+   },
+   {
+    "q": 90,
+    "gold": "article-29.docx",
+    "rang": 1,
+    "top3": [
+     "article-29.docx",
+     "article-24.docx",
+     "article-23.docx"
+    ]
+   },
+   {
+    "q": 91,
+    "gold": "article-29.docx",
+    "rang": 1,
+    "top3": [
+     "article-29.docx",
+     "article-23.docx",
+     "article-24.docx"
+    ]
+   },
+   {
+    "q": 92,
+    "gold": "article-30.docx",
+    "rang": 1,
+    "top3": [
+     "article-30.docx",
+     "article-24.docx",
+     "article-71.docx"
+    ]
+   },
+   {
+    "q": 93,
+    "gold": "article-31.docx",
+    "rang": 1,
+    "top3": [
+     "article-31.docx",
+     "article-32.docx",
+     "article-24.docx"
+    ]
+   },
+   {
+    "q": 94,
+    "gold": "article-33.docx",
+    "rang": 1,
+    "top3": [
+     "article-33.docx",
+     "article-36.docx",
+     "article-35.docx"
+    ]
+   },
+   {
+    "q": 95,
+    "gold": "article-33.docx",
+    "rang": 9,
+    "top3": [
+     "article-32.docx",
+     "article-38.docx",
+     "article-17.docx"
+    ]
+   },
+   {
+    "q": 96,
+    "gold": "article-35.docx",
+    "rang": 1,
+    "top3": [
+     "article-35.docx",
+     "article-37.docx",
+     "article-36.docx"
+    ]
+   },
+   {
+    "q": 97,
+    "gold": "article-35.docx",
+    "rang": 2,
+    "top3": [
+     "article-36.docx",
+     "article-35.docx",
+     "article-37.docx"
+    ]
+   },
+   {
+    "q": 98,
+    "gold": "article-36.docx",
+    "rang": 1,
+    "top3": [
+     "article-36.docx",
+     "article-35.docx",
+     "article-37.docx"
+    ]
+   },
+   {
+    "q": 99,
+    "gold": "article-36.docx",
+    "rang": 4,
+    "top3": [
+     "article-37.docx",
+     "article-35.docx",
+     "article-32.docx"
+    ]
+   }
+  ]
+ },
+ "B : OCR E2B 1120 + texte || 40 articles / 20 questions": {
+  "metrics": {
+   "R@1": 90.0,
+   "R@3": 95.0,
+   "R@6": 100.0,
+   "MRR": 0.9375,
+   "n": 20
+  },
+  "par_question": [
+   {
+    "q": 0,
+    "gold": "article-71.docx",
+    "rang": 1,
+    "top3": [
+     "article-71.docx",
+     "article-66.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 1,
+    "gold": "article-14.docx",
+    "rang": 1,
+    "top3": [
+     "article-14.docx",
+     "article-15.docx",
+     "article-16.docx"
+    ]
+   },
+   {
+    "q": 2,
+    "gold": "article-13.docx",
+    "rang": 1,
+    "top3": [
+     "article-13.docx",
+     "article-30.docx",
+     "article-61.docx"
+    ]
+   },
+   {
+    "q": 3,
+    "gold": "article-52.docx",
+    "rang": 4,
+    "top3": [
+     "article-57.docx",
+     "article-71.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 4,
+    "gold": "article-2.docx",
+    "rang": 1,
+    "top3": [
+     "article-2.docx",
+     "article-15.docx",
+     "article-35.docx"
+    ]
+   },
+   {
+    "q": 5,
+    "gold": "article-75.docx",
+    "rang": 1,
+    "top3": [
+     "article-75.docx",
+     "article-78.docx",
+     "article-79.docx"
+    ]
+   },
+   {
+    "q": 6,
+    "gold": "article-30.docx",
+    "rang": 1,
+    "top3": [
+     "article-30.docx",
+     "article-71.docx",
+     "article-29.docx"
+    ]
+   },
+   {
+    "q": 7,
+    "gold": "article-75.docx",
+    "rang": 1,
+    "top3": [
+     "article-75.docx",
+     "article-76.docx",
+     "article-78.docx"
+    ]
+   },
+   {
+    "q": 8,
+    "gold": "article-21.docx",
+    "rang": 1,
+    "top3": [
+     "article-21.docx",
+     "article-2.docx",
+     "article-72.docx"
+    ]
+   },
+   {
+    "q": 9,
+    "gold": "article-72.docx",
+    "rang": 1,
+    "top3": [
+     "article-72.docx",
+     "article-68.docx",
+     "article-66.docx"
+    ]
+   },
+   {
+    "q": 10,
+    "gold": "article-31.docx",
+    "rang": 1,
+    "top3": [
+     "article-31.docx",
+     "article-71.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 11,
+    "gold": "article-16.docx",
+    "rang": 1,
+    "top3": [
+     "article-16.docx",
+     "article-14.docx",
+     "article-71.docx"
+    ]
+   },
+   {
+    "q": 12,
+    "gold": "article-76.docx",
+    "rang": 1,
+    "top3": [
+     "article-76.docx",
+     "article-75.docx",
+     "article-78.docx"
+    ]
+   },
+   {
+    "q": 13,
+    "gold": "article-60.docx",
+    "rang": 1,
+    "top3": [
+     "article-60.docx",
+     "article-61.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 14,
+    "gold": "article-29.docx",
+    "rang": 1,
+    "top3": [
+     "article-29.docx",
+     "article-71.docx",
+     "article-52.docx"
+    ]
+   },
+   {
+    "q": 15,
+    "gold": "article-50.docx",
+    "rang": 1,
+    "top3": [
+     "article-50.docx",
+     "article-70.docx",
+     "article-52.docx"
+    ]
+   },
+   {
+    "q": 16,
+    "gold": "article-74.docx",
+    "rang": 1,
+    "top3": [
+     "article-74.docx",
+     "article-70.docx",
+     "article-12.docx"
+    ]
+   },
+   {
+    "q": 17,
+    "gold": "article-36.docx",
+    "rang": 2,
+    "top3": [
+     "article-35.docx",
+     "article-36.docx",
+     "article-33.docx"
+    ]
+   },
+   {
+    "q": 18,
+    "gold": "article-33.docx",
+    "rang": 1,
+    "top3": [
+     "article-33.docx",
+     "article-36.docx",
+     "article-35.docx"
+    ]
+   },
+   {
+    "q": 19,
+    "gold": "article-61.docx",
+    "rang": 1,
+    "top3": [
+     "article-61.docx",
+     "article-70.docx",
+     "article-50.docx"
+    ]
+   }
+  ]
+ },
+ "B : OCR E2B 1120 + texte || 90 articles / 100 questions": {
+  "metrics": {
+   "R@1": 77.0,
+   "R@3": 91.0,
+   "R@6": 96.0,
+   "MRR": 0.8500659983291563,
+   "n": 100
+  },
+  "par_question": [
+   {
+    "q": 0,
+    "gold": "article-1.docx",
+    "rang": 1,
+    "top3": [
+     "article-1.docx",
+     "article-76.docx",
+     "article-39.docx"
+    ]
+   },
+   {
+    "q": 1,
+    "gold": "article-1.docx",
+    "rang": 1,
+    "top3": [
+     "article-1.docx",
+     "preambule-relatif-aux-bureaux-detudes-aux-bureaux-dingenieurs-conseils-et-aux-societes-de-conseil-relevant-de-la-federation-des-syndicats-des-societes-detudes-et-de-conseils.docx",
+     "article-49.docx"
+    ]
+   },
+   {
+    "q": 2,
+    "gold": "article-2.docx",
+    "rang": 2,
+    "top3": [
+     "article-43.docx",
+     "article-2.docx",
+     "article-32.docx"
+    ]
+   },
+   {
+    "q": 3,
+    "gold": "article-2.docx",
+    "rang": 1,
+    "top3": [
+     "article-2.docx",
+     "article-39.docx",
+     "article-21.docx"
+    ]
+   },
+   {
+    "q": 4,
+    "gold": "article-3.docx",
+    "rang": 1,
+    "top3": [
+     "article-3.docx",
+     "article-83.docx",
+     "article-4.docx"
+    ]
+   },
+   {
+    "q": 5,
+    "gold": "article-7.docx",
+    "rang": 1,
+    "top3": [
+     "article-7.docx",
+     "article-14.docx",
+     "article-15.docx"
+    ]
+   },
+   {
+    "q": 6,
+    "gold": "article-14.docx",
+    "rang": 1,
+    "top3": [
+     "article-14.docx",
+     "article-15.docx",
+     "article-16.docx"
+    ]
+   },
+   {
+    "q": 7,
+    "gold": "article-19.docx",
+    "rang": 1,
+    "top3": [
+     "article-19.docx",
+     "article-18.docx",
+     "article-17.docx"
+    ]
+   },
+   {
+    "q": 8,
+    "gold": "article-21.docx",
+    "rang": 1,
+    "top3": [
+     "article-21.docx",
+     "article-2.docx",
+     "article-20.docx"
+    ]
+   },
+   {
+    "q": 9,
+    "gold": "article-21.docx",
+    "rang": 1,
+    "top3": [
+     "article-21.docx",
+     "article-72.docx",
+     "article-20.docx"
+    ]
+   },
+   {
+    "q": 10,
+    "gold": "article-23.docx",
+    "rang": 2,
+    "top3": [
+     "article-24.docx",
+     "article-23.docx",
+     "article-71.docx"
+    ]
+   },
+   {
+    "q": 11,
+    "gold": "article-25.docx",
+    "rang": 1,
+    "top3": [
+     "article-25.docx",
+     "article-27.docx",
+     "article-23.docx"
+    ]
+   },
+   {
+    "q": 12,
+    "gold": "article-25.docx",
+    "rang": 3,
+    "top3": [
+     "article-71.docx",
+     "article-23.docx",
+     "article-25.docx"
+    ]
+   },
+   {
+    "q": 13,
+    "gold": "article-29.docx",
+    "rang": 1,
+    "top3": [
+     "article-29.docx",
+     "article-42.docx",
+     "article-27.docx"
+    ]
+   },
+   {
+    "q": 14,
+    "gold": "article-29.docx",
+    "rang": 1,
+    "top3": [
+     "article-29.docx",
+     "article-71.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 15,
+    "gold": "article-29.docx",
+    "rang": 1,
+    "top3": [
+     "article-29.docx",
+     "article-44.docx",
+     "article-23.docx"
+    ]
+   },
+   {
+    "q": 16,
+    "gold": "article-30.docx",
+    "rang": 1,
+    "top3": [
+     "article-30.docx",
+     "article-24.docx",
+     "article-52.docx"
+    ]
+   },
+   {
+    "q": 17,
+    "gold": "article-50.docx",
+    "rang": 1,
+    "top3": [
+     "article-50.docx",
+     "article-70.docx",
+     "article-55.docx"
+    ]
+   },
+   {
+    "q": 18,
+    "gold": "article-58.docx",
+    "rang": 1,
+    "top3": [
+     "article-58.docx",
+     "article-72.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 19,
+    "gold": "article-59.docx",
+    "rang": 1,
+    "top3": [
+     "article-59.docx",
+     "article-70.docx",
+     "article-2.docx"
+    ]
+   },
+   {
+    "q": 20,
+    "gold": "article-60.docx",
+    "rang": 1,
+    "top3": [
+     "article-60.docx",
+     "article-59.docx",
+     "article-53.docx"
+    ]
+   },
+   {
+    "q": 21,
+    "gold": "article-75.docx",
+    "rang": 1,
+    "top3": [
+     "article-75.docx",
+     "article-76.docx",
+     "article-3.docx"
+    ]
+   },
+   {
+    "q": 22,
+    "gold": "article-76.docx",
+    "rang": 1,
+    "top3": [
+     "article-76.docx",
+     "article-75.docx",
+     "article-1.docx"
+    ]
+   },
+   {
+    "q": 23,
+    "gold": "article-77.docx",
+    "rang": 1,
+    "top3": [
+     "article-77.docx",
+     "article-3.docx",
+     "article-75.docx"
+    ]
+   },
+   {
+    "q": 24,
+    "gold": "article-77.docx",
+    "rang": 1,
+    "top3": [
+     "article-77.docx",
+     "article-3.docx",
+     "article-78.docx"
+    ]
+   },
+   {
+    "q": 25,
+    "gold": "article-50.docx",
+    "rang": 1,
+    "top3": [
+     "article-50.docx",
+     "article-55.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 26,
+    "gold": "article-51.docx",
+    "rang": 1,
+    "top3": [
+     "article-51.docx",
+     "article-66.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 27,
+    "gold": "article-52.docx",
+    "rang": 1,
+    "top3": [
+     "article-52.docx",
+     "article-70.docx",
+     "article-62.docx"
+    ]
+   },
+   {
+    "q": 28,
+    "gold": "article-53.docx",
+    "rang": 1,
+    "top3": [
+     "article-53.docx",
+     "article-22.docx",
+     "article-32.docx"
+    ]
+   },
+   {
+    "q": 29,
+    "gold": "article-54.docx",
+    "rang": 1,
+    "top3": [
+     "article-54.docx",
+     "article-56.docx",
+     "article-57.docx"
+    ]
+   },
+   {
+    "q": 30,
+    "gold": "article-59.docx",
+    "rang": 1,
+    "top3": [
+     "article-59.docx",
+     "article-60.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 31,
+    "gold": "article-60.docx",
+    "rang": 1,
+    "top3": [
+     "article-60.docx",
+     "article-70.docx",
+     "article-58.docx"
+    ]
+   },
+   {
+    "q": 32,
+    "gold": "article-61.docx",
+    "rang": 1,
+    "top3": [
+     "article-61.docx",
+     "article-64.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 33,
+    "gold": "article-64.docx",
+    "rang": 1,
+    "top3": [
+     "article-64.docx",
+     "article-66.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 34,
+    "gold": "article-66.docx",
+    "rang": 1,
+    "top3": [
+     "article-66.docx",
+     "article-70.docx",
+     "article-68.docx"
+    ]
+   },
+   {
+    "q": 35,
+    "gold": "article-67.docx",
+    "rang": 4,
+    "top3": [
+     "article-66.docx",
+     "article-64.docx",
+     "article-52.docx"
+    ]
+   },
+   {
+    "q": 36,
+    "gold": "article-68.docx",
+    "rang": 1,
+    "top3": [
+     "article-68.docx",
+     "article-71.docx",
+     "article-7.docx"
+    ]
+   },
+   {
+    "q": 37,
+    "gold": "article-70.docx",
+    "rang": 1,
+    "top3": [
+     "article-70.docx",
+     "article-52.docx",
+     "article-66.docx"
+    ]
+   },
+   {
+    "q": 38,
+    "gold": "article-71.docx",
+    "rang": 1,
+    "top3": [
+     "article-71.docx",
+     "article-66.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 39,
+    "gold": "article-72.docx",
+    "rang": 1,
+    "top3": [
+     "article-72.docx",
+     "article-66.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 40,
+    "gold": "article-73.docx",
+    "rang": 1,
+    "top3": [
+     "article-73.docx",
+     "article-66.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 41,
+    "gold": "article-74.docx",
+    "rang": 1,
+    "top3": [
+     "article-74.docx",
+     "article-12.docx",
+     "article-20.docx"
+    ]
+   },
+   {
+    "q": 42,
+    "gold": "article-75.docx",
+    "rang": 1,
+    "top3": [
+     "article-75.docx",
+     "article-40.docx",
+     "article-1.docx"
+    ]
+   },
+   {
+    "q": 43,
+    "gold": "article-76.docx",
+    "rang": 1,
+    "top3": [
+     "article-76.docx",
+     "article-1.docx",
+     "article-75.docx"
+    ]
+   },
+   {
+    "q": 44,
+    "gold": "article-76.docx",
+    "rang": 1,
+    "top3": [
+     "article-76.docx",
+     "article-75.docx",
+     "article-1.docx"
+    ]
+   },
+   {
+    "q": 45,
+    "gold": "article-13.docx",
+    "rang": 2,
+    "top3": [
+     "article-20.docx",
+     "article-13.docx",
+     "article-30.docx"
+    ]
+   },
+   {
+    "q": 46,
+    "gold": "article-18.docx",
+    "rang": 2,
+    "top3": [
+     "article-17.docx",
+     "article-18.docx",
+     "article-61.docx"
+    ]
+   },
+   {
+    "q": 47,
+    "gold": "article-74.docx",
+    "rang": 1,
+    "top3": [
+     "article-74.docx",
+     "article-12.docx",
+     "article-28.docx"
+    ]
+   },
+   {
+    "q": 48,
+    "gold": "article-82.docx",
+    "rang": 6,
+    "top3": [
+     "article-79.docx",
+     "article-65.docx",
+     "declaration-liminaire.docx"
+    ]
+   },
+   {
+    "q": 49,
+    "gold": "article-84.docx",
+    "rang": 1,
+    "top3": [
+     "article-84.docx",
+     "article-82.docx",
+     "article-81.docx"
+    ]
+   },
+   {
+    "q": 50,
+    "gold": "article-60.docx",
+    "rang": 1,
+    "top3": [
+     "article-60.docx",
+     "article-53.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 51,
+    "gold": "article-61.docx",
+    "rang": 1,
+    "top3": [
+     "article-61.docx",
+     "article-53.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 52,
+    "gold": "article-66.docx",
+    "rang": 1,
+    "top3": [
+     "article-66.docx",
+     "article-51.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 53,
+    "gold": "article-75.docx",
+    "rang": 3,
+    "top3": [
+     "article-76.docx",
+     "article-77.docx",
+     "article-75.docx"
+    ]
+   },
+   {
+    "q": 54,
+    "gold": "article-79.docx",
+    "rang": 2,
+    "top3": [
+     "preambule-relatif-aux-bureaux-detudes-aux-bureaux-dingenieurs-conseils-et-aux-societes-de-conseil-relevant-de-la-federation-des-syndicats-des-societes-detudes-et-de-conseils.docx",
+     "article-79.docx",
+     "article-19.docx"
+    ]
+   },
+   {
+    "q": 55,
+    "gold": "article-78.docx",
+    "rang": 2,
+    "top3": [
+     "article-1.docx",
+     "article-78.docx",
+     "article-46.docx"
+    ]
+   },
+   {
+    "q": 56,
+    "gold": "article-80.docx",
+    "rang": 2,
+    "top3": [
+     "preambule-relatif-aux-bureaux-detudes-aux-bureaux-dingenieurs-conseils-et-aux-societes-de-conseil-relevant-de-la-federation-des-syndicats-des-societes-detudes-et-de-conseils.docx",
+     "article-80.docx",
+     "preambule-relatif-aux-bureaux-detudes-cabinets-dingenieurs-conseils-et-societes-membres-de-la-cicf-et-de-syntec.docx"
+    ]
+   },
+   {
+    "q": 57,
+    "gold": "article-59.docx",
+    "rang": 1,
+    "top3": [
+     "article-59.docx",
+     "article-32.docx",
+     "article-51.docx"
+    ]
+   },
+   {
+    "q": 58,
+    "gold": "article-55.docx",
+    "rang": 1,
+    "top3": [
+     "article-55.docx",
+     "article-70.docx",
+     "article-52.docx"
+    ]
+   },
+   {
+    "q": 59,
+    "gold": "article-54.docx",
+    "rang": 2,
+    "top3": [
+     "article-55.docx",
+     "article-54.docx",
+     "article-56.docx"
+    ]
+   },
+   {
+    "q": 60,
+    "gold": "article-67.docx",
+    "rang": 1,
+    "top3": [
+     "article-67.docx",
+     "article-52.docx",
+     "article-64.docx"
+    ]
+   },
+   {
+    "q": 61,
+    "gold": "article-68.docx",
+    "rang": 1,
+    "top3": [
+     "article-68.docx",
+     "article-16.docx",
+     "article-7.docx"
+    ]
+   },
+   {
+    "q": 62,
+    "gold": "article-74.docx",
+    "rang": 1,
+    "top3": [
+     "article-74.docx",
+     "article-29.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 63,
+    "gold": "article-72.docx",
+    "rang": 1,
+    "top3": [
+     "article-72.docx",
+     "article-68.docx",
+     "article-66.docx"
+    ]
+   },
+   {
+    "q": 64,
+    "gold": "article-73.docx",
+    "rang": 1,
+    "top3": [
+     "article-73.docx",
+     "article-66.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 65,
+    "gold": "article-64.docx",
+    "rang": 1,
+    "top3": [
+     "article-64.docx",
+     "article-66.docx",
+     "article-61.docx"
+    ]
+   },
+   {
+    "q": 66,
+    "gold": "article-63.docx",
+    "rang": 7,
+    "top3": [
+     "article-58.docx",
+     "article-70.docx",
+     "article-72.docx"
+    ]
+   },
+   {
+    "q": 67,
+    "gold": "article-61.docx",
+    "rang": 1,
+    "top3": [
+     "article-61.docx",
+     "article-70.docx",
+     "article-50.docx"
+    ]
+   },
+   {
+    "q": 68,
+    "gold": "article-60.docx",
+    "rang": 1,
+    "top3": [
+     "article-60.docx",
+     "article-53.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 69,
+    "gold": "article-52.docx",
+    "rang": 4,
+    "top3": [
+     "article-57.docx",
+     "article-71.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 70,
+    "gold": "article-50.docx",
+    "rang": 2,
+    "top3": [
+     "article-55.docx",
+     "article-50.docx",
+     "article-53.docx"
+    ]
+   },
+   {
+    "q": 71,
+    "gold": "article-49.docx",
+    "rang": 1,
+    "top3": [
+     "article-49.docx",
+     "article-48.docx",
+     "article-2.docx"
+    ]
+   },
+   {
+    "q": 72,
+    "gold": "article-84.docx",
+    "rang": 1,
+    "top3": [
+     "article-84.docx",
+     "article-61.docx",
+     "article-79.docx"
+    ]
+   },
+   {
+    "q": 73,
+    "gold": "article-82.docx",
+    "rang": 4,
+    "top3": [
+     "article-84.docx",
+     "preambule-relatif-aux-bureaux-detudes-aux-bureaux-dingenieurs-conseils-et-aux-societes-de-conseil-relevant-de-la-federation-des-syndicats-des-societes-detudes-et-de-conseils.docx",
+     "declaration-liminaire.docx"
+    ]
+   },
+   {
+    "q": 74,
+    "gold": "article-78.docx",
+    "rang": 9,
+    "top3": [
+     "article-77.docx",
+     "preambule-relatif-aux-bureaux-dingenieurs-conseils-relevant-des-syndicats-de-la-chambre-des-ingenieurs-conseils-de-france.docx",
+     "article-5.docx"
+    ]
+   },
+   {
+    "q": 75,
+    "gold": "article-12.docx",
+    "rang": 1,
+    "top3": [
+     "article-12.docx",
+     "article-43.docx",
+     "article-74.docx"
+    ]
+   },
+   {
+    "q": 76,
+    "gold": "article-13.docx",
+    "rang": 19,
+    "top3": [
+     "article-41.docx",
+     "article-61.docx",
+     "article-8.docx"
+    ]
+   },
+   {
+    "q": 77,
+    "gold": "article-13.docx",
+    "rang": 1,
+    "top3": [
+     "article-13.docx",
+     "article-8.docx",
+     "article-30.docx"
+    ]
+   },
+   {
+    "q": 78,
+    "gold": "article-14.docx",
+    "rang": 1,
+    "top3": [
+     "article-14.docx",
+     "article-15.docx",
+     "article-81.docx"
+    ]
+   },
+   {
+    "q": 79,
+    "gold": "article-15.docx",
+    "rang": 2,
+    "top3": [
+     "article-14.docx",
+     "article-15.docx",
+     "article-81.docx"
+    ]
+   },
+   {
+    "q": 80,
+    "gold": "article-16.docx",
+    "rang": 1,
+    "top3": [
+     "article-16.docx",
+     "article-14.docx",
+     "article-17.docx"
+    ]
+   },
+   {
+    "q": 81,
+    "gold": "article-17.docx",
+    "rang": 3,
+    "top3": [
+     "article-16.docx",
+     "article-14.docx",
+     "article-17.docx"
+    ]
+   },
+   {
+    "q": 82,
+    "gold": "article-18.docx",
+    "rang": 1,
+    "top3": [
+     "article-18.docx",
+     "article-19.docx",
+     "article-62.docx"
+    ]
+   },
+   {
+    "q": 83,
+    "gold": "article-20.docx",
+    "rang": 1,
+    "top3": [
+     "article-20.docx",
+     "article-21.docx",
+     "article-25.docx"
+    ]
+   },
+   {
+    "q": 84,
+    "gold": "article-20.docx",
+    "rang": 1,
+    "top3": [
+     "article-20.docx",
+     "article-22.docx",
+     "article-43.docx"
+    ]
+   },
+   {
+    "q": 85,
+    "gold": "article-20.docx",
+    "rang": 30,
+    "top3": [
+     "article-15.docx",
+     "article-81.docx",
+     "article-14.docx"
+    ]
+   },
+   {
+    "q": 86,
+    "gold": "article-23.docx",
+    "rang": 1,
+    "top3": [
+     "article-23.docx",
+     "article-24.docx",
+     "article-12.docx"
+    ]
+   },
+   {
+    "q": 87,
+    "gold": "article-23.docx",
+    "rang": 1,
+    "top3": [
+     "article-23.docx",
+     "article-24.docx",
+     "article-25.docx"
+    ]
+   },
+   {
+    "q": 88,
+    "gold": "article-26.docx",
+    "rang": 1,
+    "top3": [
+     "article-26.docx",
+     "article-52.docx",
+     "article-71.docx"
+    ]
+   },
+   {
+    "q": 89,
+    "gold": "article-27.docx",
+    "rang": 1,
+    "top3": [
+     "article-27.docx",
+     "article-24.docx",
+     "article-74.docx"
+    ]
+   },
+   {
+    "q": 90,
+    "gold": "article-29.docx",
+    "rang": 1,
+    "top3": [
+     "article-29.docx",
+     "article-23.docx",
+     "article-24.docx"
+    ]
+   },
+   {
+    "q": 91,
+    "gold": "article-29.docx",
+    "rang": 1,
+    "top3": [
+     "article-29.docx",
+     "article-23.docx",
+     "article-24.docx"
+    ]
+   },
+   {
+    "q": 92,
+    "gold": "article-30.docx",
+    "rang": 1,
+    "top3": [
+     "article-30.docx",
+     "article-24.docx",
+     "article-71.docx"
+    ]
+   },
+   {
+    "q": 93,
+    "gold": "article-31.docx",
+    "rang": 1,
+    "top3": [
+     "article-31.docx",
+     "article-32.docx",
+     "article-24.docx"
+    ]
+   },
+   {
+    "q": 94,
+    "gold": "article-33.docx",
+    "rang": 1,
+    "top3": [
+     "article-33.docx",
+     "article-36.docx",
+     "article-35.docx"
+    ]
+   },
+   {
+    "q": 95,
+    "gold": "article-33.docx",
+    "rang": 2,
+    "top3": [
+     "article-32.docx",
+     "article-33.docx",
+     "article-38.docx"
+    ]
+   },
+   {
+    "q": 96,
+    "gold": "article-35.docx",
+    "rang": 1,
+    "top3": [
+     "article-35.docx",
+     "article-37.docx",
+     "article-36.docx"
+    ]
+   },
+   {
+    "q": 97,
+    "gold": "article-35.docx",
+    "rang": 1,
+    "top3": [
+     "article-35.docx",
+     "article-36.docx",
+     "article-37.docx"
+    ]
+   },
+   {
+    "q": 98,
+    "gold": "article-36.docx",
+    "rang": 1,
+    "top3": [
+     "article-36.docx",
+     "article-35.docx",
+     "article-37.docx"
+    ]
+   },
+   {
+    "q": 99,
+    "gold": "article-36.docx",
+    "rang": 4,
+    "top3": [
+     "article-37.docx",
+     "article-35.docx",
+     "article-32.docx"
+    ]
+   }
+  ]
+ },
+ "herbert référence (texte natif) || 40 articles / 20 questions": {
+  "metrics": {
+   "R@1": 90.0,
+   "R@3": 95.0,
+   "R@6": 100.0,
+   "MRR": 0.9375,
+   "n": 20
+  },
+  "par_question": [
+   {
+    "q": 0,
+    "gold": "article-71.docx",
+    "rang": 1,
+    "top3": [
+     "article-71.docx",
+     "article-66.docx",
+     "article-29.docx"
+    ]
+   },
+   {
+    "q": 1,
+    "gold": "article-14.docx",
+    "rang": 1,
+    "top3": [
+     "article-14.docx",
+     "article-15.docx",
+     "article-16.docx"
+    ]
+   },
+   {
+    "q": 2,
+    "gold": "article-13.docx",
+    "rang": 1,
+    "top3": [
+     "article-13.docx",
+     "article-61.docx",
+     "article-30.docx"
+    ]
+   },
+   {
+    "q": 3,
+    "gold": "article-52.docx",
+    "rang": 4,
+    "top3": [
+     "article-57.docx",
+     "article-71.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 4,
+    "gold": "article-2.docx",
+    "rang": 1,
+    "top3": [
+     "article-2.docx",
+     "article-15.docx",
+     "article-19.docx"
+    ]
+   },
+   {
+    "q": 5,
+    "gold": "article-75.docx",
+    "rang": 1,
+    "top3": [
+     "article-75.docx",
+     "article-79.docx",
+     "article-76.docx"
+    ]
+   },
+   {
+    "q": 6,
+    "gold": "article-30.docx",
+    "rang": 1,
+    "top3": [
+     "article-30.docx",
+     "article-71.docx",
+     "article-29.docx"
+    ]
+   },
+   {
+    "q": 7,
+    "gold": "article-75.docx",
+    "rang": 1,
+    "top3": [
+     "article-75.docx",
+     "article-76.docx",
+     "article-79.docx"
+    ]
+   },
+   {
+    "q": 8,
+    "gold": "article-21.docx",
+    "rang": 1,
+    "top3": [
+     "article-21.docx",
+     "article-2.docx",
+     "article-72.docx"
+    ]
+   },
+   {
+    "q": 9,
+    "gold": "article-72.docx",
+    "rang": 1,
+    "top3": [
+     "article-72.docx",
+     "article-68.docx",
+     "article-66.docx"
+    ]
+   },
+   {
+    "q": 10,
+    "gold": "article-31.docx",
+    "rang": 1,
+    "top3": [
+     "article-31.docx",
+     "article-71.docx",
+     "article-29.docx"
+    ]
+   },
+   {
+    "q": 11,
+    "gold": "article-16.docx",
+    "rang": 1,
+    "top3": [
+     "article-16.docx",
+     "article-14.docx",
+     "article-71.docx"
+    ]
+   },
+   {
+    "q": 12,
+    "gold": "article-76.docx",
+    "rang": 1,
+    "top3": [
+     "article-76.docx",
+     "article-75.docx",
+     "article-35.docx"
+    ]
+   },
+   {
+    "q": 13,
+    "gold": "article-60.docx",
+    "rang": 1,
+    "top3": [
+     "article-60.docx",
+     "article-61.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 14,
+    "gold": "article-29.docx",
+    "rang": 1,
+    "top3": [
+     "article-29.docx",
+     "article-71.docx",
+     "article-52.docx"
+    ]
+   },
+   {
+    "q": 15,
+    "gold": "article-50.docx",
+    "rang": 1,
+    "top3": [
+     "article-50.docx",
+     "article-70.docx",
+     "article-52.docx"
+    ]
+   },
+   {
+    "q": 16,
+    "gold": "article-74.docx",
+    "rang": 1,
+    "top3": [
+     "article-74.docx",
+     "article-70.docx",
+     "article-12.docx"
+    ]
+   },
+   {
+    "q": 17,
+    "gold": "article-36.docx",
+    "rang": 2,
+    "top3": [
+     "article-35.docx",
+     "article-36.docx",
+     "article-33.docx"
+    ]
+   },
+   {
+    "q": 18,
+    "gold": "article-33.docx",
+    "rang": 1,
+    "top3": [
+     "article-33.docx",
+     "article-36.docx",
+     "article-35.docx"
+    ]
+   },
+   {
+    "q": 19,
+    "gold": "article-61.docx",
+    "rang": 1,
+    "top3": [
+     "article-61.docx",
+     "article-70.docx",
+     "article-50.docx"
+    ]
+   }
+  ]
+ },
+ "herbert référence (texte natif) || 90 articles / 100 questions": {
+  "metrics": {
+   "R@1": 76.0,
+   "R@3": 89.0,
+   "R@6": 95.0,
+   "MRR": 0.8389628237259816,
+   "n": 100
+  },
+  "par_question": [
+   {
+    "q": 0,
+    "gold": "article-1.docx",
+    "rang": 1,
+    "top3": [
+     "article-1.docx",
+     "article-76.docx",
+     "article-49.docx"
+    ]
+   },
+   {
+    "q": 1,
+    "gold": "article-1.docx",
+    "rang": 1,
+    "top3": [
+     "article-1.docx",
+     "article-35.docx",
+     "preambule-relatif-aux-bureaux-dingenieurs-conseils-relevant-des-syndicats-de-la-chambre-des-ingenieurs-conseils-de-france.docx"
+    ]
+   },
+   {
+    "q": 2,
+    "gold": "article-2.docx",
+    "rang": 2,
+    "top3": [
+     "article-43.docx",
+     "article-2.docx",
+     "article-7.docx"
+    ]
+   },
+   {
+    "q": 3,
+    "gold": "article-2.docx",
+    "rang": 1,
+    "top3": [
+     "article-2.docx",
+     "article-39.docx",
+     "article-43.docx"
+    ]
+   },
+   {
+    "q": 4,
+    "gold": "article-3.docx",
+    "rang": 1,
+    "top3": [
+     "article-3.docx",
+     "article-83.docx",
+     "article-4.docx"
+    ]
+   },
+   {
+    "q": 5,
+    "gold": "article-7.docx",
+    "rang": 1,
+    "top3": [
+     "article-7.docx",
+     "article-14.docx",
+     "article-15.docx"
+    ]
+   },
+   {
+    "q": 6,
+    "gold": "article-14.docx",
+    "rang": 1,
+    "top3": [
+     "article-14.docx",
+     "article-15.docx",
+     "article-16.docx"
+    ]
+   },
+   {
+    "q": 7,
+    "gold": "article-19.docx",
+    "rang": 1,
+    "top3": [
+     "article-19.docx",
+     "article-18.docx",
+     "article-17.docx"
+    ]
+   },
+   {
+    "q": 8,
+    "gold": "article-21.docx",
+    "rang": 1,
+    "top3": [
+     "article-21.docx",
+     "article-2.docx",
+     "article-20.docx"
+    ]
+   },
+   {
+    "q": 9,
+    "gold": "article-21.docx",
+    "rang": 1,
+    "top3": [
+     "article-21.docx",
+     "article-72.docx",
+     "article-20.docx"
+    ]
+   },
+   {
+    "q": 10,
+    "gold": "article-23.docx",
+    "rang": 2,
+    "top3": [
+     "article-24.docx",
+     "article-23.docx",
+     "article-71.docx"
+    ]
+   },
+   {
+    "q": 11,
+    "gold": "article-25.docx",
+    "rang": 1,
+    "top3": [
+     "article-25.docx",
+     "article-27.docx",
+     "article-23.docx"
+    ]
+   },
+   {
+    "q": 12,
+    "gold": "article-25.docx",
+    "rang": 4,
+    "top3": [
+     "article-71.docx",
+     "article-23.docx",
+     "article-24.docx"
+    ]
+   },
+   {
+    "q": 13,
+    "gold": "article-29.docx",
+    "rang": 1,
+    "top3": [
+     "article-29.docx",
+     "article-42.docx",
+     "article-16.docx"
+    ]
+   },
+   {
+    "q": 14,
+    "gold": "article-29.docx",
+    "rang": 1,
+    "top3": [
+     "article-29.docx",
+     "article-71.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 15,
+    "gold": "article-29.docx",
+    "rang": 1,
+    "top3": [
+     "article-29.docx",
+     "article-44.docx",
+     "article-23.docx"
+    ]
+   },
+   {
+    "q": 16,
+    "gold": "article-30.docx",
+    "rang": 1,
+    "top3": [
+     "article-30.docx",
+     "article-24.docx",
+     "article-52.docx"
+    ]
+   },
+   {
+    "q": 17,
+    "gold": "article-50.docx",
+    "rang": 1,
+    "top3": [
+     "article-50.docx",
+     "article-70.docx",
+     "article-55.docx"
+    ]
+   },
+   {
+    "q": 18,
+    "gold": "article-58.docx",
+    "rang": 1,
+    "top3": [
+     "article-58.docx",
+     "article-72.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 19,
+    "gold": "article-59.docx",
+    "rang": 1,
+    "top3": [
+     "article-59.docx",
+     "article-70.docx",
+     "article-2.docx"
+    ]
+   },
+   {
+    "q": 20,
+    "gold": "article-60.docx",
+    "rang": 1,
+    "top3": [
+     "article-60.docx",
+     "article-59.docx",
+     "article-53.docx"
+    ]
+   },
+   {
+    "q": 21,
+    "gold": "article-75.docx",
+    "rang": 1,
+    "top3": [
+     "article-75.docx",
+     "article-76.docx",
+     "article-3.docx"
+    ]
+   },
+   {
+    "q": 22,
+    "gold": "article-76.docx",
+    "rang": 1,
+    "top3": [
+     "article-76.docx",
+     "article-75.docx",
+     "article-1.docx"
+    ]
+   },
+   {
+    "q": 23,
+    "gold": "article-77.docx",
+    "rang": 1,
+    "top3": [
+     "article-77.docx",
+     "article-3.docx",
+     "article-75.docx"
+    ]
+   },
+   {
+    "q": 24,
+    "gold": "article-77.docx",
+    "rang": 1,
+    "top3": [
+     "article-77.docx",
+     "article-3.docx",
+     "article-78.docx"
+    ]
+   },
+   {
+    "q": 25,
+    "gold": "article-50.docx",
+    "rang": 1,
+    "top3": [
+     "article-50.docx",
+     "article-55.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 26,
+    "gold": "article-51.docx",
+    "rang": 1,
+    "top3": [
+     "article-51.docx",
+     "article-66.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 27,
+    "gold": "article-52.docx",
+    "rang": 1,
+    "top3": [
+     "article-52.docx",
+     "article-70.docx",
+     "article-61.docx"
+    ]
+   },
+   {
+    "q": 28,
+    "gold": "article-53.docx",
+    "rang": 1,
+    "top3": [
+     "article-53.docx",
+     "article-19.docx",
+     "article-32.docx"
+    ]
+   },
+   {
+    "q": 29,
+    "gold": "article-54.docx",
+    "rang": 1,
+    "top3": [
+     "article-54.docx",
+     "article-56.docx",
+     "article-55.docx"
+    ]
+   },
+   {
+    "q": 30,
+    "gold": "article-59.docx",
+    "rang": 1,
+    "top3": [
+     "article-59.docx",
+     "article-70.docx",
+     "article-52.docx"
+    ]
+   },
+   {
+    "q": 31,
+    "gold": "article-60.docx",
+    "rang": 1,
+    "top3": [
+     "article-60.docx",
+     "article-70.docx",
+     "article-58.docx"
+    ]
+   },
+   {
+    "q": 32,
+    "gold": "article-61.docx",
+    "rang": 1,
+    "top3": [
+     "article-61.docx",
+     "article-64.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 33,
+    "gold": "article-64.docx",
+    "rang": 1,
+    "top3": [
+     "article-64.docx",
+     "article-66.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 34,
+    "gold": "article-66.docx",
+    "rang": 1,
+    "top3": [
+     "article-66.docx",
+     "article-70.docx",
+     "article-68.docx"
+    ]
+   },
+   {
+    "q": 35,
+    "gold": "article-67.docx",
+    "rang": 4,
+    "top3": [
+     "article-66.docx",
+     "article-64.docx",
+     "article-52.docx"
+    ]
+   },
+   {
+    "q": 36,
+    "gold": "article-68.docx",
+    "rang": 1,
+    "top3": [
+     "article-68.docx",
+     "article-71.docx",
+     "article-7.docx"
+    ]
+   },
+   {
+    "q": 37,
+    "gold": "article-70.docx",
+    "rang": 1,
+    "top3": [
+     "article-70.docx",
+     "article-68.docx",
+     "article-66.docx"
+    ]
+   },
+   {
+    "q": 38,
+    "gold": "article-71.docx",
+    "rang": 1,
+    "top3": [
+     "article-71.docx",
+     "article-66.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 39,
+    "gold": "article-72.docx",
+    "rang": 1,
+    "top3": [
+     "article-72.docx",
+     "article-66.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 40,
+    "gold": "article-73.docx",
+    "rang": 1,
+    "top3": [
+     "article-73.docx",
+     "article-66.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 41,
+    "gold": "article-74.docx",
+    "rang": 1,
+    "top3": [
+     "article-74.docx",
+     "article-12.docx",
+     "article-19.docx"
+    ]
+   },
+   {
+    "q": 42,
+    "gold": "article-75.docx",
+    "rang": 1,
+    "top3": [
+     "article-75.docx",
+     "article-40.docx",
+     "article-1.docx"
+    ]
+   },
+   {
+    "q": 43,
+    "gold": "article-76.docx",
+    "rang": 1,
+    "top3": [
+     "article-76.docx",
+     "article-1.docx",
+     "article-75.docx"
+    ]
+   },
+   {
+    "q": 44,
+    "gold": "article-76.docx",
+    "rang": 1,
+    "top3": [
+     "article-76.docx",
+     "article-1.docx",
+     "preambule-relatif-aux-bureaux-detudes-aux-bureaux-dingenieurs-conseils-et-aux-societes-de-conseil-relevant-de-la-federation-des-syndicats-des-societes-detudes-et-de-conseils.docx"
+    ]
+   },
+   {
+    "q": 45,
+    "gold": "article-13.docx",
+    "rang": 2,
+    "top3": [
+     "article-20.docx",
+     "article-13.docx",
+     "article-30.docx"
+    ]
+   },
+   {
+    "q": 46,
+    "gold": "article-18.docx",
+    "rang": 2,
+    "top3": [
+     "article-17.docx",
+     "article-18.docx",
+     "article-61.docx"
+    ]
+   },
+   {
+    "q": 47,
+    "gold": "article-74.docx",
+    "rang": 1,
+    "top3": [
+     "article-74.docx",
+     "article-28.docx",
+     "article-32.docx"
+    ]
+   },
+   {
+    "q": 48,
+    "gold": "article-82.docx",
+    "rang": 5,
+    "top3": [
+     "article-79.docx",
+     "article-65.docx",
+     "article-83.docx"
+    ]
+   },
+   {
+    "q": 49,
+    "gold": "article-84.docx",
+    "rang": 1,
+    "top3": [
+     "article-84.docx",
+     "article-82.docx",
+     "article-79.docx"
+    ]
+   },
+   {
+    "q": 50,
+    "gold": "article-60.docx",
+    "rang": 1,
+    "top3": [
+     "article-60.docx",
+     "article-53.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 51,
+    "gold": "article-61.docx",
+    "rang": 1,
+    "top3": [
+     "article-61.docx",
+     "article-53.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 52,
+    "gold": "article-66.docx",
+    "rang": 1,
+    "top3": [
+     "article-66.docx",
+     "article-51.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 53,
+    "gold": "article-75.docx",
+    "rang": 3,
+    "top3": [
+     "article-76.docx",
+     "article-1.docx",
+     "article-75.docx"
+    ]
+   },
+   {
+    "q": 54,
+    "gold": "article-79.docx",
+    "rang": 2,
+    "top3": [
+     "preambule-relatif-aux-bureaux-detudes-aux-bureaux-dingenieurs-conseils-et-aux-societes-de-conseil-relevant-de-la-federation-des-syndicats-des-societes-detudes-et-de-conseils.docx",
+     "article-79.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 55,
+    "gold": "article-78.docx",
+    "rang": 9,
+    "top3": [
+     "article-1.docx",
+     "article-46.docx",
+     "article-59.docx"
+    ]
+   },
+   {
+    "q": 56,
+    "gold": "article-80.docx",
+    "rang": 2,
+    "top3": [
+     "preambule-relatif-aux-bureaux-detudes-aux-bureaux-dingenieurs-conseils-et-aux-societes-de-conseil-relevant-de-la-federation-des-syndicats-des-societes-detudes-et-de-conseils.docx",
+     "article-80.docx",
+     "preambule-relatif-aux-bureaux-detudes-cabinets-dingenieurs-conseils-et-societes-membres-de-la-cicf-et-de-syntec.docx"
+    ]
+   },
+   {
+    "q": 57,
+    "gold": "article-59.docx",
+    "rang": 1,
+    "top3": [
+     "article-59.docx",
+     "article-32.docx",
+     "article-64.docx"
+    ]
+   },
+   {
+    "q": 58,
+    "gold": "article-55.docx",
+    "rang": 1,
+    "top3": [
+     "article-55.docx",
+     "article-70.docx",
+     "article-52.docx"
+    ]
+   },
+   {
+    "q": 59,
+    "gold": "article-54.docx",
+    "rang": 3,
+    "top3": [
+     "article-55.docx",
+     "article-56.docx",
+     "article-54.docx"
+    ]
+   },
+   {
+    "q": 60,
+    "gold": "article-67.docx",
+    "rang": 1,
+    "top3": [
+     "article-67.docx",
+     "article-52.docx",
+     "article-64.docx"
+    ]
+   },
+   {
+    "q": 61,
+    "gold": "article-68.docx",
+    "rang": 1,
+    "top3": [
+     "article-68.docx",
+     "article-7.docx",
+     "article-57.docx"
+    ]
+   },
+   {
+    "q": 62,
+    "gold": "article-74.docx",
+    "rang": 1,
+    "top3": [
+     "article-74.docx",
+     "article-29.docx",
+     "article-55.docx"
+    ]
+   },
+   {
+    "q": 63,
+    "gold": "article-72.docx",
+    "rang": 1,
+    "top3": [
+     "article-72.docx",
+     "article-68.docx",
+     "article-66.docx"
+    ]
+   },
+   {
+    "q": 64,
+    "gold": "article-73.docx",
+    "rang": 1,
+    "top3": [
+     "article-73.docx",
+     "article-66.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 65,
+    "gold": "article-64.docx",
+    "rang": 1,
+    "top3": [
+     "article-64.docx",
+     "article-66.docx",
+     "article-61.docx"
+    ]
+   },
+   {
+    "q": 66,
+    "gold": "article-63.docx",
+    "rang": 7,
+    "top3": [
+     "article-58.docx",
+     "article-29.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 67,
+    "gold": "article-61.docx",
+    "rang": 1,
+    "top3": [
+     "article-61.docx",
+     "article-50.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 68,
+    "gold": "article-60.docx",
+    "rang": 1,
+    "top3": [
+     "article-60.docx",
+     "article-53.docx",
+     "article-55.docx"
+    ]
+   },
+   {
+    "q": 69,
+    "gold": "article-52.docx",
+    "rang": 4,
+    "top3": [
+     "article-57.docx",
+     "article-71.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 70,
+    "gold": "article-50.docx",
+    "rang": 2,
+    "top3": [
+     "article-55.docx",
+     "article-50.docx",
+     "article-53.docx"
+    ]
+   },
+   {
+    "q": 71,
+    "gold": "article-49.docx",
+    "rang": 1,
+    "top3": [
+     "article-49.docx",
+     "article-48.docx",
+     "article-2.docx"
+    ]
+   },
+   {
+    "q": 72,
+    "gold": "article-84.docx",
+    "rang": 1,
+    "top3": [
+     "article-84.docx",
+     "article-61.docx",
+     "article-79.docx"
+    ]
+   },
+   {
+    "q": 73,
+    "gold": "article-82.docx",
+    "rang": 4,
+    "top3": [
+     "article-84.docx",
+     "preambule-relatif-aux-bureaux-detudes-aux-bureaux-dingenieurs-conseils-et-aux-societes-de-conseil-relevant-de-la-federation-des-syndicats-des-societes-detudes-et-de-conseils.docx",
+     "preambule-relatif-aux-bureaux-detudes-cabinets-dingenieurs-conseils-et-societes-membres-de-la-cicf-et-de-syntec.docx"
+    ]
+   },
+   {
+    "q": 74,
+    "gold": "article-78.docx",
+    "rang": 9,
+    "top3": [
+     "preambule-relatif-aux-bureaux-dingenieurs-conseils-relevant-des-syndicats-de-la-chambre-des-ingenieurs-conseils-de-france.docx",
+     "article-5.docx",
+     "article-60.docx"
+    ]
+   },
+   {
+    "q": 75,
+    "gold": "article-12.docx",
+    "rang": 1,
+    "top3": [
+     "article-12.docx",
+     "article-43.docx",
+     "article-74.docx"
+    ]
+   },
+   {
+    "q": 76,
+    "gold": "article-13.docx",
+    "rang": 19,
+    "top3": [
+     "article-41.docx",
+     "article-61.docx",
+     "article-8.docx"
+    ]
+   },
+   {
+    "q": 77,
+    "gold": "article-13.docx",
+    "rang": 1,
+    "top3": [
+     "article-13.docx",
+     "article-8.docx",
+     "article-41.docx"
+    ]
+   },
+   {
+    "q": 78,
+    "gold": "article-14.docx",
+    "rang": 1,
+    "top3": [
+     "article-14.docx",
+     "article-20.docx",
+     "article-15.docx"
+    ]
+   },
+   {
+    "q": 79,
+    "gold": "article-15.docx",
+    "rang": 2,
+    "top3": [
+     "article-14.docx",
+     "article-15.docx",
+     "article-81.docx"
+    ]
+   },
+   {
+    "q": 80,
+    "gold": "article-16.docx",
+    "rang": 1,
+    "top3": [
+     "article-16.docx",
+     "article-14.docx",
+     "article-17.docx"
+    ]
+   },
+   {
+    "q": 81,
+    "gold": "article-17.docx",
+    "rang": 3,
+    "top3": [
+     "article-16.docx",
+     "article-14.docx",
+     "article-17.docx"
+    ]
+   },
+   {
+    "q": 82,
+    "gold": "article-18.docx",
+    "rang": 1,
+    "top3": [
+     "article-18.docx",
+     "article-19.docx",
+     "article-62.docx"
+    ]
+   },
+   {
+    "q": 83,
+    "gold": "article-20.docx",
+    "rang": 1,
+    "top3": [
+     "article-20.docx",
+     "article-21.docx",
+     "article-25.docx"
+    ]
+   },
+   {
+    "q": 84,
+    "gold": "article-20.docx",
+    "rang": 1,
+    "top3": [
+     "article-20.docx",
+     "article-22.docx",
+     "article-43.docx"
+    ]
+   },
+   {
+    "q": 85,
+    "gold": "article-20.docx",
+    "rang": 35,
+    "top3": [
+     "article-15.docx",
+     "article-81.docx",
+     "article-14.docx"
+    ]
+   },
+   {
+    "q": 86,
+    "gold": "article-23.docx",
+    "rang": 1,
+    "top3": [
+     "article-23.docx",
+     "article-24.docx",
+     "article-44.docx"
+    ]
+   },
+   {
+    "q": 87,
+    "gold": "article-23.docx",
+    "rang": 1,
+    "top3": [
+     "article-23.docx",
+     "article-25.docx",
+     "article-71.docx"
+    ]
+   },
+   {
+    "q": 88,
+    "gold": "article-26.docx",
+    "rang": 1,
+    "top3": [
+     "article-26.docx",
+     "article-70.docx",
+     "article-71.docx"
+    ]
+   },
+   {
+    "q": 89,
+    "gold": "article-27.docx",
+    "rang": 1,
+    "top3": [
+     "article-27.docx",
+     "article-24.docx",
+     "article-74.docx"
+    ]
+   },
+   {
+    "q": 90,
+    "gold": "article-29.docx",
+    "rang": 1,
+    "top3": [
+     "article-29.docx",
+     "article-24.docx",
+     "article-23.docx"
+    ]
+   },
+   {
+    "q": 91,
+    "gold": "article-29.docx",
+    "rang": 1,
+    "top3": [
+     "article-29.docx",
+     "article-23.docx",
+     "article-24.docx"
+    ]
+   },
+   {
+    "q": 92,
+    "gold": "article-30.docx",
+    "rang": 1,
+    "top3": [
+     "article-30.docx",
+     "article-24.docx",
+     "article-71.docx"
+    ]
+   },
+   {
+    "q": 93,
+    "gold": "article-31.docx",
+    "rang": 1,
+    "top3": [
+     "article-31.docx",
+     "article-32.docx",
+     "article-24.docx"
+    ]
+   },
+   {
+    "q": 94,
+    "gold": "article-33.docx",
+    "rang": 1,
+    "top3": [
+     "article-33.docx",
+     "article-36.docx",
+     "article-35.docx"
+    ]
+   },
+   {
+    "q": 95,
+    "gold": "article-33.docx",
+    "rang": 2,
+    "top3": [
+     "article-32.docx",
+     "article-33.docx",
+     "article-38.docx"
+    ]
+   },
+   {
+    "q": 96,
+    "gold": "article-35.docx",
+    "rang": 1,
+    "top3": [
+     "article-35.docx",
+     "article-37.docx",
+     "article-36.docx"
+    ]
+   },
+   {
+    "q": 97,
+    "gold": "article-35.docx",
+    "rang": 2,
+    "top3": [
+     "article-36.docx",
+     "article-35.docx",
+     "article-37.docx"
+    ]
+   },
+   {
+    "q": 98,
+    "gold": "article-36.docx",
+    "rang": 1,
+    "top3": [
+     "article-36.docx",
+     "article-35.docx",
+     "article-37.docx"
+    ]
+   },
+   {
+    "q": 99,
+    "gold": "article-36.docx",
+    "rang": 4,
+    "top3": [
+     "article-37.docx",
+     "article-35.docx",
+     "article-32.docx"
+    ]
+   }
+  ]
+ },
+ "herbert B : OCR E2B 280 + texte || 40 articles / 20 questions": {
+  "metrics": {
+   "R@1": 75.0,
+   "R@3": 90.0,
+   "R@6": 95.0,
+   "MRR": 0.8395833333333333,
+   "n": 20
+  },
+  "par_question": [
+   {
+    "q": 0,
+    "gold": "article-71.docx",
+    "rang": 1,
+    "top3": [
+     "article-71.docx",
+     "article-66.docx",
+     "article-72.docx"
+    ]
+   },
+   {
+    "q": 1,
+    "gold": "article-14.docx",
+    "rang": 1,
+    "top3": [
+     "article-14.docx",
+     "article-16.docx",
+     "article-15.docx"
+    ]
+   },
+   {
+    "q": 2,
+    "gold": "article-13.docx",
+    "rang": 24,
+    "top3": [
+     "article-70.docx",
+     "article-71.docx",
+     "article-30.docx"
+    ]
+   },
+   {
+    "q": 3,
+    "gold": "article-52.docx",
+    "rang": 1,
+    "top3": [
+     "article-52.docx",
+     "article-71.docx",
+     "article-57.docx"
+    ]
+   },
+   {
+    "q": 4,
+    "gold": "article-2.docx",
+    "rang": 2,
+    "top3": [
+     "article-15.docx",
+     "article-2.docx",
+     "article-83.docx"
+    ]
+   },
+   {
+    "q": 5,
+    "gold": "article-75.docx",
+    "rang": 1,
+    "top3": [
+     "article-75.docx",
+     "article-79.docx",
+     "preambule-relatif-aux-bureaux-dingenieurs-conseils-relevant-des-syndicats-de-la-chambre-des-ingenieurs-conseils-de-france.docx"
+    ]
+   },
+   {
+    "q": 6,
+    "gold": "article-30.docx",
+    "rang": 1,
+    "top3": [
+     "article-30.docx",
+     "article-71.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 7,
+    "gold": "article-75.docx",
+    "rang": 1,
+    "top3": [
+     "article-75.docx",
+     "article-79.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 8,
+    "gold": "article-21.docx",
+    "rang": 1,
+    "top3": [
+     "article-21.docx",
+     "article-72.docx",
+     "article-2.docx"
+    ]
+   },
+   {
+    "q": 9,
+    "gold": "article-72.docx",
+    "rang": 1,
+    "top3": [
+     "article-72.docx",
+     "article-68.docx",
+     "article-71.docx"
+    ]
+   },
+   {
+    "q": 10,
+    "gold": "article-31.docx",
+    "rang": 1,
+    "top3": [
+     "article-31.docx",
+     "article-71.docx",
+     "article-30.docx"
+    ]
+   },
+   {
+    "q": 11,
+    "gold": "article-16.docx",
+    "rang": 1,
+    "top3": [
+     "article-16.docx",
+     "article-15.docx",
+     "article-66.docx"
+    ]
+   },
+   {
+    "q": 12,
+    "gold": "article-76.docx",
+    "rang": 2,
+    "top3": [
+     "article-75.docx",
+     "article-76.docx",
+     "article-2.docx"
+    ]
+   },
+   {
+    "q": 13,
+    "gold": "article-60.docx",
+    "rang": 1,
+    "top3": [
+     "article-60.docx",
+     "article-50.docx",
+     "article-72.docx"
+    ]
+   },
+   {
+    "q": 14,
+    "gold": "article-29.docx",
+    "rang": 2,
+    "top3": [
+     "article-71.docx",
+     "article-29.docx",
+     "article-56.docx"
+    ]
+   },
+   {
+    "q": 15,
+    "gold": "article-50.docx",
+    "rang": 1,
+    "top3": [
+     "article-50.docx",
+     "article-52.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 16,
+    "gold": "article-74.docx",
+    "rang": 1,
+    "top3": [
+     "article-74.docx",
+     "article-19.docx",
+     "article-14.docx"
+    ]
+   },
+   {
+    "q": 17,
+    "gold": "article-36.docx",
+    "rang": 1,
+    "top3": [
+     "article-36.docx",
+     "article-35.docx",
+     "article-44.docx"
+    ]
+   },
+   {
+    "q": 18,
+    "gold": "article-33.docx",
+    "rang": 1,
+    "top3": [
+     "article-33.docx",
+     "article-35.docx",
+     "article-16.docx"
+    ]
+   },
+   {
+    "q": 19,
+    "gold": "article-61.docx",
+    "rang": 4,
+    "top3": [
+     "article-70.docx",
+     "article-72.docx",
+     "article-50.docx"
+    ]
+   }
+  ]
+ },
+ "herbert B : OCR E2B 280 + texte || 90 articles / 100 questions": {
+  "metrics": {
+   "R@1": 61.0,
+   "R@3": 82.0,
+   "R@6": 84.0,
+   "MRR": 0.7200301922655845,
+   "n": 100
+  },
+  "par_question": [
+   {
+    "q": 0,
+    "gold": "article-1.docx",
+    "rang": 1,
+    "top3": [
+     "article-1.docx",
+     "article-2.docx",
+     "article-15.docx"
+    ]
+   },
+   {
+    "q": 1,
+    "gold": "article-1.docx",
+    "rang": 1,
+    "top3": [
+     "article-1.docx",
+     "article-64.docx",
+     "preambule-relatif-aux-bureaux-dingenieurs-conseils-relevant-des-syndicats-de-la-chambre-des-ingenieurs-conseils-de-france.docx"
+    ]
+   },
+   {
+    "q": 2,
+    "gold": "article-2.docx",
+    "rang": 4,
+    "top3": [
+     "article-32.docx",
+     "article-15.docx",
+     "article-7.docx"
+    ]
+   },
+   {
+    "q": 3,
+    "gold": "article-2.docx",
+    "rang": 9,
+    "top3": [
+     "article-19.docx",
+     "article-29.docx",
+     "article-37.docx"
+    ]
+   },
+   {
+    "q": 4,
+    "gold": "article-3.docx",
+    "rang": 1,
+    "top3": [
+     "article-3.docx",
+     "article-83.docx",
+     "article-4.docx"
+    ]
+   },
+   {
+    "q": 5,
+    "gold": "article-7.docx",
+    "rang": 1,
+    "top3": [
+     "article-7.docx",
+     "article-16.docx",
+     "article-14.docx"
+    ]
+   },
+   {
+    "q": 6,
+    "gold": "article-14.docx",
+    "rang": 1,
+    "top3": [
+     "article-14.docx",
+     "article-16.docx",
+     "article-15.docx"
+    ]
+   },
+   {
+    "q": 7,
+    "gold": "article-19.docx",
+    "rang": 1,
+    "top3": [
+     "article-19.docx",
+     "article-18.docx",
+     "article-22.docx"
+    ]
+   },
+   {
+    "q": 8,
+    "gold": "article-21.docx",
+    "rang": 1,
+    "top3": [
+     "article-21.docx",
+     "article-20.docx",
+     "article-2.docx"
+    ]
+   },
+   {
+    "q": 9,
+    "gold": "article-21.docx",
+    "rang": 2,
+    "top3": [
+     "article-72.docx",
+     "article-21.docx",
+     "article-22.docx"
+    ]
+   },
+   {
+    "q": 10,
+    "gold": "article-23.docx",
+    "rang": 2,
+    "top3": [
+     "article-24.docx",
+     "article-23.docx",
+     "article-25.docx"
+    ]
+   },
+   {
+    "q": 11,
+    "gold": "article-25.docx",
+    "rang": 1,
+    "top3": [
+     "article-25.docx",
+     "article-24.docx",
+     "article-57.docx"
+    ]
+   },
+   {
+    "q": 12,
+    "gold": "article-25.docx",
+    "rang": 2,
+    "top3": [
+     "article-24.docx",
+     "article-25.docx",
+     "article-71.docx"
+    ]
+   },
+   {
+    "q": 13,
+    "gold": "article-29.docx",
+    "rang": 1,
+    "top3": [
+     "article-29.docx",
+     "article-16.docx",
+     "article-27.docx"
+    ]
+   },
+   {
+    "q": 14,
+    "gold": "article-29.docx",
+    "rang": 19,
+    "top3": [
+     "article-71.docx",
+     "article-23.docx",
+     "article-30.docx"
+    ]
+   },
+   {
+    "q": 15,
+    "gold": "article-29.docx",
+    "rang": 3,
+    "top3": [
+     "article-23.docx",
+     "article-15.docx",
+     "article-29.docx"
+    ]
+   },
+   {
+    "q": 16,
+    "gold": "article-30.docx",
+    "rang": 1,
+    "top3": [
+     "article-30.docx",
+     "article-71.docx",
+     "article-29.docx"
+    ]
+   },
+   {
+    "q": 17,
+    "gold": "article-50.docx",
+    "rang": 1,
+    "top3": [
+     "article-50.docx",
+     "article-55.docx",
+     "article-52.docx"
+    ]
+   },
+   {
+    "q": 18,
+    "gold": "article-58.docx",
+    "rang": 1,
+    "top3": [
+     "article-58.docx",
+     "article-43.docx",
+     "article-50.docx"
+    ]
+   },
+   {
+    "q": 19,
+    "gold": "article-59.docx",
+    "rang": 1,
+    "top3": [
+     "article-59.docx",
+     "article-2.docx",
+     "article-39.docx"
+    ]
+   },
+   {
+    "q": 20,
+    "gold": "article-60.docx",
+    "rang": 1,
+    "top3": [
+     "article-60.docx",
+     "article-53.docx",
+     "article-50.docx"
+    ]
+   },
+   {
+    "q": 21,
+    "gold": "article-75.docx",
+    "rang": 1,
+    "top3": [
+     "article-75.docx",
+     "article-3.docx",
+     "article-79.docx"
+    ]
+   },
+   {
+    "q": 22,
+    "gold": "article-76.docx",
+    "rang": 2,
+    "top3": [
+     "article-75.docx",
+     "article-76.docx",
+     "article-2.docx"
+    ]
+   },
+   {
+    "q": 23,
+    "gold": "article-77.docx",
+    "rang": 1,
+    "top3": [
+     "article-77.docx",
+     "article-3.docx",
+     "article-75.docx"
+    ]
+   },
+   {
+    "q": 24,
+    "gold": "article-77.docx",
+    "rang": 1,
+    "top3": [
+     "article-77.docx",
+     "article-3.docx",
+     "preambule-relatif-aux-personnels-enqueteurs.docx"
+    ]
+   },
+   {
+    "q": 25,
+    "gold": "article-50.docx",
+    "rang": 1,
+    "top3": [
+     "article-50.docx",
+     "article-55.docx",
+     "article-53.docx"
+    ]
+   },
+   {
+    "q": 26,
+    "gold": "article-51.docx",
+    "rang": 1,
+    "top3": [
+     "article-51.docx",
+     "article-52.docx",
+     "article-66.docx"
+    ]
+   },
+   {
+    "q": 27,
+    "gold": "article-52.docx",
+    "rang": 1,
+    "top3": [
+     "article-52.docx",
+     "article-63.docx",
+     "article-50.docx"
+    ]
+   },
+   {
+    "q": 28,
+    "gold": "article-53.docx",
+    "rang": 1,
+    "top3": [
+     "article-53.docx",
+     "article-28.docx",
+     "article-58.docx"
+    ]
+   },
+   {
+    "q": 29,
+    "gold": "article-54.docx",
+    "rang": 1,
+    "top3": [
+     "article-54.docx",
+     "article-56.docx",
+     "article-57.docx"
+    ]
+   },
+   {
+    "q": 30,
+    "gold": "article-59.docx",
+    "rang": 1,
+    "top3": [
+     "article-59.docx",
+     "article-52.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 31,
+    "gold": "article-60.docx",
+    "rang": 1,
+    "top3": [
+     "article-60.docx",
+     "article-50.docx",
+     "article-55.docx"
+    ]
+   },
+   {
+    "q": 32,
+    "gold": "article-61.docx",
+    "rang": 2,
+    "top3": [
+     "article-70.docx",
+     "article-61.docx",
+     "article-50.docx"
+    ]
+   },
+   {
+    "q": 33,
+    "gold": "article-64.docx",
+    "rang": 2,
+    "top3": [
+     "article-66.docx",
+     "article-64.docx",
+     "article-50.docx"
+    ]
+   },
+   {
+    "q": 34,
+    "gold": "article-66.docx",
+    "rang": 1,
+    "top3": [
+     "article-66.docx",
+     "article-68.docx",
+     "article-51.docx"
+    ]
+   },
+   {
+    "q": 35,
+    "gold": "article-67.docx",
+    "rang": 7,
+    "top3": [
+     "article-52.docx",
+     "article-56.docx",
+     "article-66.docx"
+    ]
+   },
+   {
+    "q": 36,
+    "gold": "article-68.docx",
+    "rang": 1,
+    "top3": [
+     "article-68.docx",
+     "article-16.docx",
+     "article-7.docx"
+    ]
+   },
+   {
+    "q": 37,
+    "gold": "article-70.docx",
+    "rang": 16,
+    "top3": [
+     "article-73.docx",
+     "article-72.docx",
+     "article-66.docx"
+    ]
+   },
+   {
+    "q": 38,
+    "gold": "article-71.docx",
+    "rang": 1,
+    "top3": [
+     "article-71.docx",
+     "article-66.docx",
+     "article-68.docx"
+    ]
+   },
+   {
+    "q": 39,
+    "gold": "article-72.docx",
+    "rang": 1,
+    "top3": [
+     "article-72.docx",
+     "article-73.docx",
+     "article-58.docx"
+    ]
+   },
+   {
+    "q": 40,
+    "gold": "article-73.docx",
+    "rang": 1,
+    "top3": [
+     "article-73.docx",
+     "article-43.docx",
+     "article-56.docx"
+    ]
+   },
+   {
+    "q": 41,
+    "gold": "article-74.docx",
+    "rang": 1,
+    "top3": [
+     "article-74.docx",
+     "article-12.docx",
+     "article-22.docx"
+    ]
+   },
+   {
+    "q": 42,
+    "gold": "article-75.docx",
+    "rang": 1,
+    "top3": [
+     "article-75.docx",
+     "article-79.docx",
+     "article-83.docx"
+    ]
+   },
+   {
+    "q": 43,
+    "gold": "article-76.docx",
+    "rang": 1,
+    "top3": [
+     "article-76.docx",
+     "article-1.docx",
+     "article-75.docx"
+    ]
+   },
+   {
+    "q": 44,
+    "gold": "article-76.docx",
+    "rang": 1,
+    "top3": [
+     "article-76.docx",
+     "article-1.docx",
+     "preambule-relatif-aux-bureaux-detudes-cabinets-dingenieurs-conseils-et-societes-membres-de-la-cicf-et-de-syntec.docx"
+    ]
+   },
+   {
+    "q": 45,
+    "gold": "article-13.docx",
+    "rang": 2,
+    "top3": [
+     "article-20.docx",
+     "article-13.docx",
+     "article-66.docx"
+    ]
+   },
+   {
+    "q": 46,
+    "gold": "article-18.docx",
+    "rang": 2,
+    "top3": [
+     "article-19.docx",
+     "article-18.docx",
+     "article-17.docx"
+    ]
+   },
+   {
+    "q": 47,
+    "gold": "article-74.docx",
+    "rang": 1,
+    "top3": [
+     "article-74.docx",
+     "article-17.docx",
+     "article-28.docx"
+    ]
+   },
+   {
+    "q": 48,
+    "gold": "article-82.docx",
+    "rang": 3,
+    "top3": [
+     "article-65.docx",
+     "article-79.docx",
+     "article-82.docx"
+    ]
+   },
+   {
+    "q": 49,
+    "gold": "article-84.docx",
+    "rang": 1,
+    "top3": [
+     "article-84.docx",
+     "article-30.docx",
+     "article-23.docx"
+    ]
+   },
+   {
+    "q": 50,
+    "gold": "article-60.docx",
+    "rang": 1,
+    "top3": [
+     "article-60.docx",
+     "article-50.docx",
+     "article-55.docx"
+    ]
+   },
+   {
+    "q": 51,
+    "gold": "article-61.docx",
+    "rang": 15,
+    "top3": [
+     "article-53.docx",
+     "article-70.docx",
+     "article-50.docx"
+    ]
+   },
+   {
+    "q": 52,
+    "gold": "article-66.docx",
+    "rang": 1,
+    "top3": [
+     "article-66.docx",
+     "article-51.docx",
+     "article-65.docx"
+    ]
+   },
+   {
+    "q": 53,
+    "gold": "article-75.docx",
+    "rang": 3,
+    "top3": [
+     "article-76.docx",
+     "article-1.docx",
+     "article-75.docx"
+    ]
+   },
+   {
+    "q": 54,
+    "gold": "article-79.docx",
+    "rang": 23,
+    "top3": [
+     "article-30.docx",
+     "article-3.docx",
+     "article-70.docx"
+    ]
+   },
+   {
+    "q": 55,
+    "gold": "article-78.docx",
+    "rang": 14,
+    "top3": [
+     "article-1.docx",
+     "article-75.docx",
+     "article-64.docx"
+    ]
+   },
+   {
+    "q": 56,
+    "gold": "article-80.docx",
+    "rang": 1,
+    "top3": [
+     "article-80.docx",
+     "article-3.docx",
+     "preambule-relatif-aux-bureaux-detudes-cabinets-dingenieurs-conseils-et-societes-membres-de-la-cicf-et-de-syntec.docx"
+    ]
+   },
+   {
+    "q": 57,
+    "gold": "article-59.docx",
+    "rang": 58,
+    "top3": [
+     "article-51.docx",
+     "article-50.docx",
+     "article-53.docx"
+    ]
+   },
+   {
+    "q": 58,
+    "gold": "article-55.docx",
+    "rang": 1,
+    "top3": [
+     "article-55.docx",
+     "article-71.docx",
+     "article-52.docx"
+    ]
+   },
+   {
+    "q": 59,
+    "gold": "article-54.docx",
+    "rang": 1,
+    "top3": [
+     "article-54.docx",
+     "article-56.docx",
+     "article-50.docx"
+    ]
+   },
+   {
+    "q": 60,
+    "gold": "article-67.docx",
+    "rang": 7,
+    "top3": [
+     "article-52.docx",
+     "article-56.docx",
+     "article-53.docx"
+    ]
+   },
+   {
+    "q": 61,
+    "gold": "article-68.docx",
+    "rang": 1,
+    "top3": [
+     "article-68.docx",
+     "article-16.docx",
+     "article-7.docx"
+    ]
+   },
+   {
+    "q": 62,
+    "gold": "article-74.docx",
+    "rang": 1,
+    "top3": [
+     "article-74.docx",
+     "article-71.docx",
+     "article-32.docx"
+    ]
+   },
+   {
+    "q": 63,
+    "gold": "article-72.docx",
+    "rang": 1,
+    "top3": [
+     "article-72.docx",
+     "article-68.docx",
+     "article-42.docx"
+    ]
+   },
+   {
+    "q": 64,
+    "gold": "article-73.docx",
+    "rang": 1,
+    "top3": [
+     "article-73.docx",
+     "article-66.docx",
+     "article-42.docx"
+    ]
+   },
+   {
+    "q": 65,
+    "gold": "article-64.docx",
+    "rang": 38,
+    "top3": [
+     "article-66.docx",
+     "article-51.docx",
+     "article-73.docx"
+    ]
+   },
+   {
+    "q": 66,
+    "gold": "article-63.docx",
+    "rang": 2,
+    "top3": [
+     "article-58.docx",
+     "article-63.docx",
+     "article-73.docx"
+    ]
+   },
+   {
+    "q": 67,
+    "gold": "article-61.docx",
+    "rang": 10,
+    "top3": [
+     "article-70.docx",
+     "article-50.docx",
+     "article-63.docx"
+    ]
+   },
+   {
+    "q": 68,
+    "gold": "article-60.docx",
+    "rang": 2,
+    "top3": [
+     "article-50.docx",
+     "article-60.docx",
+     "article-55.docx"
+    ]
+   },
+   {
+    "q": 69,
+    "gold": "article-52.docx",
+    "rang": 1,
+    "top3": [
+     "article-52.docx",
+     "article-71.docx",
+     "article-27.docx"
+    ]
+   },
+   {
+    "q": 70,
+    "gold": "article-50.docx",
+    "rang": 1,
+    "top3": [
+     "article-50.docx",
+     "article-55.docx",
+     "article-53.docx"
+    ]
+   },
+   {
+    "q": 71,
+    "gold": "article-49.docx",
+    "rang": 1,
+    "top3": [
+     "article-49.docx",
+     "article-48.docx",
+     "article-6.docx"
+    ]
+   },
+   {
+    "q": 72,
+    "gold": "article-84.docx",
+    "rang": 2,
+    "top3": [
+     "article-79.docx",
+     "article-84.docx",
+     "article-83.docx"
+    ]
+   },
+   {
+    "q": 73,
+    "gold": "article-82.docx",
+    "rang": 3,
+    "top3": [
+     "preambule-relatif-aux-bureaux-detudes-cabinets-dingenieurs-conseils-et-societes-membres-de-la-cicf-et-de-syntec.docx",
+     "article-81.docx",
+     "article-82.docx"
+    ]
+   },
+   {
+    "q": 74,
+    "gold": "article-78.docx",
+    "rang": 13,
+    "top3": [
+     "article-64.docx",
+     "article-32.docx",
+     "article-29.docx"
+    ]
+   },
+   {
+    "q": 75,
+    "gold": "article-12.docx",
+    "rang": 1,
+    "top3": [
+     "article-12.docx",
+     "article-15.docx",
+     "article-23.docx"
+    ]
+   },
+   {
+    "q": 76,
+    "gold": "article-13.docx",
+    "rang": 60,
+    "top3": [
+     "article-70.docx",
+     "article-71.docx",
+     "article-8.docx"
+    ]
+   },
+   {
+    "q": 77,
+    "gold": "article-13.docx",
+    "rang": 57,
+    "top3": [
+     "article-8.docx",
+     "article-70.docx",
+     "article-64.docx"
+    ]
+   },
+   {
+    "q": 78,
+    "gold": "article-14.docx",
+    "rang": 3,
+    "top3": [
+     "article-15.docx",
+     "article-23.docx",
+     "article-14.docx"
+    ]
+   },
+   {
+    "q": 79,
+    "gold": "article-15.docx",
+    "rang": 1,
+    "top3": [
+     "article-15.docx",
+     "article-81.docx",
+     "article-14.docx"
+    ]
+   },
+   {
+    "q": 80,
+    "gold": "article-16.docx",
+    "rang": 1,
+    "top3": [
+     "article-16.docx",
+     "article-17.docx",
+     "article-5.docx"
+    ]
+   },
+   {
+    "q": 81,
+    "gold": "article-17.docx",
+    "rang": 3,
+    "top3": [
+     "article-66.docx",
+     "article-15.docx",
+     "article-17.docx"
+    ]
+   },
+   {
+    "q": 82,
+    "gold": "article-18.docx",
+    "rang": 1,
+    "top3": [
+     "article-18.docx",
+     "article-19.docx",
+     "article-17.docx"
+    ]
+   },
+   {
+    "q": 83,
+    "gold": "article-20.docx",
+    "rang": 1,
+    "top3": [
+     "article-20.docx",
+     "article-21.docx",
+     "article-72.docx"
+    ]
+   },
+   {
+    "q": 84,
+    "gold": "article-20.docx",
+    "rang": 1,
+    "top3": [
+     "article-20.docx",
+     "article-22.docx",
+     "article-19.docx"
+    ]
+   },
+   {
+    "q": 85,
+    "gold": "article-20.docx",
+    "rang": 72,
+    "top3": [
+     "article-15.docx",
+     "article-81.docx",
+     "article-14.docx"
+    ]
+   },
+   {
+    "q": 86,
+    "gold": "article-23.docx",
+    "rang": 1,
+    "top3": [
+     "article-23.docx",
+     "article-12.docx",
+     "article-25.docx"
+    ]
+   },
+   {
+    "q": 87,
+    "gold": "article-23.docx",
+    "rang": 1,
+    "top3": [
+     "article-23.docx",
+     "article-71.docx",
+     "article-24.docx"
+    ]
+   },
+   {
+    "q": 88,
+    "gold": "article-26.docx",
+    "rang": 5,
+    "top3": [
+     "article-71.docx",
+     "article-25.docx",
+     "article-30.docx"
+    ]
+   },
+   {
+    "q": 89,
+    "gold": "article-27.docx",
+    "rang": 1,
+    "top3": [
+     "article-27.docx",
+     "article-71.docx",
+     "article-28.docx"
+    ]
+   },
+   {
+    "q": 90,
+    "gold": "article-29.docx",
+    "rang": 1,
+    "top3": [
+     "article-29.docx",
+     "article-24.docx",
+     "article-23.docx"
+    ]
+   },
+   {
+    "q": 91,
+    "gold": "article-29.docx",
+    "rang": 11,
+    "top3": [
+     "article-23.docx",
+     "article-24.docx",
+     "article-25.docx"
+    ]
+   },
+   {
+    "q": 92,
+    "gold": "article-30.docx",
+    "rang": 1,
+    "top3": [
+     "article-30.docx",
+     "article-71.docx",
+     "article-24.docx"
+    ]
+   },
+   {
+    "q": 93,
+    "gold": "article-31.docx",
+    "rang": 1,
+    "top3": [
+     "article-31.docx",
+     "article-25.docx",
+     "article-24.docx"
+    ]
+   },
+   {
+    "q": 94,
+    "gold": "article-33.docx",
+    "rang": 1,
+    "top3": [
+     "article-33.docx",
+     "article-35.docx",
+     "article-16.docx"
+    ]
+   },
+   {
+    "q": 95,
+    "gold": "article-33.docx",
+    "rang": 2,
+    "top3": [
+     "article-32.docx",
+     "article-33.docx",
+     "article-17.docx"
+    ]
+   },
+   {
+    "q": 96,
+    "gold": "article-35.docx",
+    "rang": 2,
+    "top3": [
+     "article-37.docx",
+     "article-35.docx",
+     "article-26.docx"
+    ]
+   },
+   {
+    "q": 97,
+    "gold": "article-35.docx",
+    "rang": 2,
+    "top3": [
+     "article-36.docx",
+     "article-35.docx",
+     "article-30.docx"
+    ]
+   },
+   {
+    "q": 98,
+    "gold": "article-36.docx",
+    "rang": 1,
+    "top3": [
+     "article-36.docx",
+     "article-12.docx",
+     "article-11.docx"
+    ]
+   },
+   {
+    "q": 99,
+    "gold": "article-36.docx",
+    "rang": 2,
+    "top3": [
+     "article-37.docx",
+     "article-36.docx",
+     "article-35.docx"
+    ]
+   }
+  ]
+ }
+}

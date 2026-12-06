@@ -1,0 +1,705 @@
+[
+ {
+  "doc": "d01-tarif",
+  "unit": "d01-tarif-i1",
+  "kind": "image",
+  "path": "unites/d01-tarif-i1.png",
+  "source": "png",
+  "frame": 0,
+  "w": 1093,
+  "h": 471,
+  "tid": "d01-tarif"
+ },
+ {
+  "doc": "d01-tarif",
+  "unit": "d01-tarif-n",
+  "kind": "texte",
+  "text": "# Jasmin Cosmétiques — grille tarifaire des abonnements (€ par mois)\n\n| Offre | 2024 HT | 2024 TTC | 2025 HT | 2025 TTC | 2026 HT | 2026 TTC |\n|---|---|---|---|---|---|---|\n| Entreprise | 50,36 | 60,43 | 51,89 | 62,27 | 52,80 | 63,36 |\n| Start | 51,73 | 62,08 | 53,86 | 64,63 | 55,04 | 66,05 |\n| Équipe | 163,32 | 195,98 | 171,74 | 206,09 | 176,35 | 211,62 |\n| Essentiel | 86,78 | 104,14 | 88,55 | 106,26 | 92,39 | 110,87 |\n\nPrix TTC avec TVA à 20 %.\n",
+  "source": "pptx-natif",
+  "tid": "d01-tarif-natif"
+ },
+ {
+  "doc": "d02-planning",
+  "unit": "d02-planning-i1",
+  "kind": "image",
+  "path": "unites/d02-planning-i1.png",
+  "source": "png",
+  "frame": 0,
+  "w": 1629,
+  "h": 522,
+  "tid": "d02-planning"
+ },
+ {
+  "doc": "d02-planning",
+  "unit": "d02-planning-n",
+  "kind": "texte",
+  "text": "# Quartz Informatique — budget prévisionnel 2026 par poste et par trimestre (€)\n\n| Poste | T1 | T2 | T3 | T4 | Total |\n|---|---|---|---|---|---|\n| Marketing | 57 000 | 75 500 | 108 500 | 112 500 | 353 500 |\n| Maintenance | 91 000 | 53 500 | 87 000 | 57 500 | 289 000 |\n| Énergie | 112 000 | 64 000 | 66 500 | 57 000 | 299 500 |\n| Informatique | 99 000 | 112 000 | 62 500 | 44 500 | 318 000 |\n| Formation | 77 500 | 85 000 | 4 500 | 105 000 | 272 000 |\n| Sous-traitance | 111 500 | 119 000 | 89 000 | 81 500 | 401 000 |\n",
+  "source": "pptx-natif",
+  "tid": "d02-planning-natif"
+ },
+ {
+  "doc": "d03-budget",
+  "unit": "d03-budget-i1",
+  "kind": "image",
+  "path": "unites/d03-budget-i1.png",
+  "source": "png",
+  "frame": 0,
+  "w": 1240,
+  "h": 393,
+  "tid": "d03-budget"
+ },
+ {
+  "doc": "d03-budget",
+  "unit": "d03-budget-n",
+  "kind": "texte",
+  "text": "# Mistral Logistique — résultats 2025 par agence\n\n| Agence | CA 2025 (k€) | Évolution | Effectif | Satisfaction /10 |\n|---|---|---|---|---|\n| Nantes | 441,1 | 11,6 % | 48 | 5,3 |\n| Brest | 561,5 | 10,4 % | 34 | 4,4 |\n| Nîmes | 343,1 | -11,5 % | 77 | 7,3 |\n| Lille | 583,4 | 2,3 % | 92 | 4,2 |\n| Pau | 149,4 | 3,0 % | 27 | 2,1 |\n| Rouen | 332,6 | 9,7 % | 55 | 4,6 |\n",
+  "source": "pptx-natif",
+  "tid": "d03-budget-natif"
+ },
+ {
+  "doc": "d04-resultats",
+  "unit": "d04-resultats-i1",
+  "kind": "image",
+  "path": "unites/d04-resultats-i1.png",
+  "source": "png",
+  "frame": 0,
+  "w": 821,
+  "h": 432,
+  "tid": "d04-resultats"
+ },
+ {
+  "doc": "d05-dense",
+  "unit": "d05-dense-i1",
+  "kind": "image",
+  "path": "unites/d05-dense-i1.png",
+  "source": "png",
+  "frame": 0,
+  "w": 582,
+  "h": 752,
+  "tid": "d05-dense"
+ },
+ {
+  "doc": "d06-fusion",
+  "unit": "d06-fusion-i1",
+  "kind": "image",
+  "path": "unites/d06-fusion-i1.png",
+  "source": "png",
+  "frame": 0,
+  "w": 922,
+  "h": 644,
+  "tid": "d06-fusion"
+ },
+ {
+  "doc": "d07-tarif",
+  "unit": "d07-tarif-i1",
+  "kind": "image",
+  "path": "unites/d07-tarif-i1.png",
+  "source": "png",
+  "frame": 0,
+  "w": 476,
+  "h": 228,
+  "tid": "d07-tarif"
+ },
+ {
+  "doc": "d08-planning",
+  "unit": "d08-planning-i1",
+  "kind": "image",
+  "path": "unites/d08-planning-i1.png",
+  "source": "png",
+  "frame": 0,
+  "w": 1425,
+  "h": 561,
+  "tid": "d08-planning"
+ },
+ {
+  "doc": "d09-budget",
+  "unit": "d09-budget-i1",
+  "kind": "image",
+  "path": "unites/d09-budget-i1.png",
+  "source": "png",
+  "frame": 0,
+  "w": 686,
+  "h": 269,
+  "tid": "d09-budget"
+ },
+ {
+  "doc": "d09-budget",
+  "unit": "d09-budget-n",
+  "kind": "texte",
+  "text": "# Sablière Matériaux — grille tarifaire des abonnements (€ par mois)\n\n| Offre | 2024 HT | 2024 TTC | 2025 HT | 2025 TTC | 2026 HT | 2026 TTC |\n|---|---|---|---|---|---|---|\n| Essentiel | 87,72 | 105,26 | 89,12 | 106,94 | 91,82 | 110,18 |\n| Illimité | 128,69 | 154,43 | 135,06 | 162,07 | 139,07 | 166,88 |\n| Entreprise | 52,57 | 63,08 | 55,49 | 66,59 | 56,47 | 67,76 |\n| Équipe | 54,94 | 65,93 | 55,79 | 66,95 | 57,89 | 69,47 |\n\nPrix TTC avec TVA à 20 %.\n",
+  "source": "xlsx-natif",
+  "tid": "d09-budget-natif"
+ },
+ {
+  "doc": "d10-resultats",
+  "unit": "d10-resultats-i1",
+  "kind": "image",
+  "path": "unites/d10-resultats-i1.png",
+  "source": "png",
+  "frame": 0,
+  "w": 884,
+  "h": 464,
+  "tid": "d10-resultats"
+ },
+ {
+  "doc": "d10-resultats",
+  "unit": "d10-resultats-n",
+  "kind": "texte",
+  "text": "# Granit Hôtels — budget prévisionnel 2026 par poste et par trimestre (€)\n\n| Poste | T1 | T2 | T3 | T4 | Total |\n|---|---|---|---|---|---|\n| Déplacements | 113 000 | 106 500 | 92 500 | 50 500 | 362 500 |\n| Formation | 6 500 | 16 000 | 11 000 | 96 000 | 129 500 |\n| Fournitures | 102 000 | 26 500 | 7 000 | 76 000 | 211 500 |\n| Marketing | 33 500 | 14 000 | 60 000 | 25 000 | 132 500 |\n| Salaires | 39 000 | 86 000 | 106 000 | 105 000 | 336 000 |\n| Loyers | 67 500 | 117 500 | 32 000 | 78 000 | 295 000 |\n",
+  "source": "xlsx-natif",
+  "tid": "d10-resultats-natif"
+ },
+ {
+  "doc": "d11-dense",
+  "unit": "d11-dense-i1",
+  "kind": "image",
+  "path": "unites/d11-dense-i1.png",
+  "source": "png",
+  "frame": 0,
+  "w": 918,
+  "h": 939,
+  "tid": "d11-dense"
+ },
+ {
+  "doc": "d11-dense",
+  "unit": "d11-dense-n",
+  "kind": "texte",
+  "text": "# Pavois Marine — résultats 2025 par agence\n\n| Agence | CA 2025 (k€) | Évolution | Effectif | Satisfaction /10 |\n|---|---|---|---|---|\n| Brest | 443,5 | -0,0 % | 34 | 6,8 |\n| Dijon | 711,7 | 0,5 % | 19 | 2,3 |\n| Valence | 768,4 | -9,6 % | 72 | 6,4 |\n| Rouen | 413,4 | 11,8 % | 61 | 2,7 |\n| Reims | 201,9 | 10,2 % | 62 | 3,4 |\n| Metz | 874,9 | 14,9 % | 13 | 8,7 |\n",
+  "source": "xlsx-natif",
+  "tid": "d11-dense-natif"
+ },
+ {
+  "doc": "d12-fusion",
+  "unit": "d12-fusion-i1",
+  "kind": "image",
+  "path": "unites/d12-fusion-i1.png",
+  "source": "png",
+  "frame": 0,
+  "w": 1064,
+  "h": 545,
+  "tid": "d12-fusion"
+ },
+ {
+  "doc": "d13-tarif",
+  "unit": "d13-tarif-i1",
+  "kind": "image",
+  "path": "unites/d13-tarif-i1.png",
+  "source": "png",
+  "frame": 0,
+  "w": 1062,
+  "h": 396,
+  "tid": "d13-tarif"
+ },
+ {
+  "doc": "d14-planning",
+  "unit": "d14-planning-i1",
+  "kind": "image",
+  "path": "unites/d14-planning-i1.png",
+  "source": "png",
+  "frame": 0,
+  "w": 1528,
+  "h": 475,
+  "tid": "d14-planning"
+ },
+ {
+  "doc": "d15-budget",
+  "unit": "d15-budget-i1",
+  "kind": "image",
+  "path": "unites/d15-budget-i1.png",
+  "source": "png",
+  "frame": 0,
+  "w": 1133,
+  "h": 432,
+  "tid": "d15-budget"
+ },
+ {
+  "doc": "d16-resultats",
+  "unit": "d16-resultats-i1",
+  "kind": "image",
+  "path": "unites/d16-resultats-i1.png",
+  "source": "png",
+  "frame": 0,
+  "w": 406,
+  "h": 248,
+  "tid": "d16-resultats"
+ },
+ {
+  "doc": "d17-dense",
+  "unit": "d17-dense-i1",
+  "kind": "image",
+  "path": "unites/d17-dense-i1.png",
+  "source": "png",
+  "frame": 0,
+  "w": 768,
+  "h": 1063,
+  "tid": "d17-dense"
+ },
+ {
+  "doc": "d18-fusion",
+  "unit": "d18-fusion-i1",
+  "kind": "image",
+  "path": "unites/d18-fusion-i1.png",
+  "source": "png",
+  "frame": 0,
+  "w": 581,
+  "h": 373,
+  "tid": "d18-fusion"
+ },
+ {
+  "doc": "d19-tarif",
+  "unit": "d19-tarif-i1",
+  "kind": "image",
+  "path": "unites/d19-tarif-i1.png",
+  "source": "png",
+  "frame": 0,
+  "w": 951,
+  "h": 471,
+  "tid": "d19-tarif"
+ },
+ {
+  "doc": "d20-planning",
+  "unit": "d20-planning-i1",
+  "kind": "image",
+  "path": "unites/d20-planning-i1.png",
+  "source": "png",
+  "frame": 0,
+  "w": 947,
+  "h": 325,
+  "tid": "d20-planning"
+ },
+ {
+  "doc": "d21-budget",
+  "unit": "d21-budget-i1",
+  "kind": "image",
+  "path": "unites/d21-budget-i1.png",
+  "source": "png",
+  "frame": 0,
+  "w": 1159,
+  "h": 464,
+  "tid": "d21-budget"
+ },
+ {
+  "doc": "d22-resultats",
+  "unit": "d22-resultats-i1",
+  "kind": "image",
+  "path": "unites/d22-resultats-i1.png",
+  "source": "png",
+  "frame": 0,
+  "w": 879,
+  "h": 432,
+  "tid": "d22-resultats"
+ },
+ {
+  "doc": "d23-dense",
+  "unit": "d23-dense-i1",
+  "kind": "image",
+  "path": "unites/d23-dense-i1.png",
+  "source": "png",
+  "frame": 0,
+  "w": 982,
+  "h": 908,
+  "tid": "d23-dense"
+ },
+ {
+  "doc": "d24-fusion",
+  "unit": "d24-fusion-i1",
+  "kind": "image",
+  "path": "unites/d24-fusion-i1.png",
+  "source": "png",
+  "frame": 0,
+  "w": 916,
+  "h": 600,
+  "tid": "d24-fusion"
+ },
+ {
+  "doc": "d25-tarif",
+  "unit": "d25-tarif-i1",
+  "kind": "image",
+  "path": "unites/d25-tarif-i1.png",
+  "source": "pdf-jpg",
+  "frame": 0,
+  "w": 1664,
+  "h": 2347,
+  "tid": "d25-tarif"
+ },
+ {
+  "doc": "d26-planning",
+  "unit": "d26-planning-i1",
+  "kind": "image",
+  "path": "unites/d26-planning-i1.png",
+  "source": "pdf-jpg",
+  "frame": 0,
+  "w": 1704,
+  "h": 2375,
+  "tid": "d26-planning"
+ },
+ {
+  "doc": "d27-budget",
+  "unit": "d27-budget-i1",
+  "kind": "image",
+  "path": "unites/d27-budget-i1.png",
+  "source": "pdf-jpg",
+  "frame": 0,
+  "w": 1678,
+  "h": 2357,
+  "tid": "d27-budget"
+ },
+ {
+  "doc": "d28-resultats",
+  "unit": "d28-resultats-i1",
+  "kind": "image",
+  "path": "unites/d28-resultats-i1.png",
+  "source": "pdf-jpg",
+  "frame": 0,
+  "w": 1680,
+  "h": 2357,
+  "tid": "d28-resultats"
+ },
+ {
+  "doc": "d29-dense",
+  "unit": "d29-dense-i1",
+  "kind": "image",
+  "path": "unites/d29-dense-i1.png",
+  "source": "pdf-jpg",
+  "frame": 0,
+  "w": 1670,
+  "h": 2351,
+  "tid": "d29-dense"
+ },
+ {
+  "doc": "d30-fusion",
+  "unit": "d30-fusion-i1",
+  "kind": "image",
+  "path": "unites/d30-fusion-i1.png",
+  "source": "pdf-jpg",
+  "frame": 0,
+  "w": 1684,
+  "h": 2359,
+  "tid": "d30-fusion"
+ },
+ {
+  "doc": "d31-tarif",
+  "unit": "d31-tarif-i1",
+  "kind": "image",
+  "path": "unites/d31-tarif-i1.png",
+  "source": "pdf-jpg",
+  "frame": 0,
+  "w": 1686,
+  "h": 2363,
+  "tid": "d31-tarif"
+ },
+ {
+  "doc": "d32-planning",
+  "unit": "d32-planning-i1",
+  "kind": "image",
+  "path": "unites/d32-planning-i1.png",
+  "source": "pdf-jpg",
+  "frame": 0,
+  "w": 1682,
+  "h": 2359,
+  "tid": "d32-planning"
+ },
+ {
+  "doc": "d33-budget",
+  "unit": "d33-budget-i1",
+  "kind": "image",
+  "path": "unites/d33-budget-i1.png",
+  "source": "png",
+  "frame": 0,
+  "w": 1209,
+  "h": 432,
+  "tid": "d33-budget"
+ },
+ {
+  "doc": "d34-resultats",
+  "unit": "d34-resultats-i1",
+  "kind": "image",
+  "path": "unites/d34-resultats-i1.png",
+  "source": "png",
+  "frame": 0,
+  "w": 884,
+  "h": 393,
+  "tid": "d34-resultats"
+ },
+ {
+  "doc": "d35-dense",
+  "unit": "d35-dense-i1",
+  "kind": "image",
+  "path": "unites/d35-dense-i1.png",
+  "source": "jpg",
+  "frame": 0,
+  "w": 1018,
+  "h": 945,
+  "tid": "d35-dense"
+ },
+ {
+  "doc": "d36-fusion",
+  "unit": "d36-fusion-i1",
+  "kind": "image",
+  "path": "unites/d36-fusion-i1.png",
+  "source": "jpg",
+  "frame": 0,
+  "w": 892,
+  "h": 726,
+  "tid": "d36-fusion"
+ },
+ {
+  "doc": "d37-tarif",
+  "unit": "d37-tarif-i1",
+  "kind": "image",
+  "path": "unites/d37-tarif-i1.png",
+  "source": "heic",
+  "frame": 0,
+  "w": 1398,
+  "h": 635,
+  "tid": "d37-tarif"
+ },
+ {
+  "doc": "d38-planning",
+  "unit": "d38-planning-i1",
+  "kind": "image",
+  "path": "unites/d38-planning-i1.png",
+  "source": "heic",
+  "frame": 0,
+  "w": 1040,
+  "h": 436,
+  "tid": "d38-planning"
+ },
+ {
+  "doc": "d39-budget",
+  "unit": "d39-budget-i1",
+  "kind": "image",
+  "path": "unites/d39-budget-i1.png",
+  "source": "webp",
+  "frame": 0,
+  "w": 1081,
+  "h": 464,
+  "tid": "d39-budget"
+ },
+ {
+  "doc": "d40-resultats",
+  "unit": "d40-resultats-i1",
+  "kind": "image",
+  "path": "unites/d40-resultats-i1.png",
+  "source": "webp",
+  "frame": 0,
+  "w": 547,
+  "h": 269,
+  "tid": "d40-resultats"
+ },
+ {
+  "doc": "d41-dense",
+  "unit": "d41-dense-i1",
+  "kind": "image",
+  "path": "unites/d41-dense-i1.png",
+  "source": "gif",
+  "frame": 0,
+  "w": 934,
+  "h": 505,
+  "tid": "d41-dense"
+ },
+ {
+  "doc": "d41-dense",
+  "unit": "d41-dense-i2",
+  "kind": "image",
+  "path": "unites/d41-dense-i2.png",
+  "source": "gif",
+  "frame": 1,
+  "w": 934,
+  "h": 505,
+  "tid": "d41-dense"
+ },
+ {
+  "doc": "d42-fusion",
+  "unit": "d42-fusion-i1",
+  "kind": "image",
+  "path": "unites/d42-fusion-i1.png",
+  "source": "gif",
+  "frame": 0,
+  "w": 943,
+  "h": 600,
+  "tid": "d42-fusion"
+ },
+ {
+  "doc": "x01-texte",
+  "unit": "x01-texte-t",
+  "kind": "texte",
+  "text": "Procédure d'inventaire de Orpin Éditions. Le comptage du 1er octobre 2026 donnait 23 pièces DM-831 et un prix d'achat de 199,54 € HT avant renégociation. Les écarts supérieurs à 5 % doivent être justifiés par l'entrepôt de Agen.",
+  "source": "docx"
+ },
+ {
+  "doc": "x02-texte",
+  "unit": "x02-texte-t",
+  "kind": "texte",
+  "text": "Conditions générales de vente Jade Télécom pour la saison 2025 : les tarifs de hébergement étaient de 34,59 € en basse saison. Les groupes bénéficiaient d'une remise de 12 %.",
+  "source": "md"
+ },
+ {
+  "doc": "x03-texte",
+  "unit": "x03-texte-t",
+  "kind": "texte",
+  "text": "Conditions générales de vente Nacre Bijoux pour la saison 2025 : les tarifs de hébergement étaient de 80,29 € en basse saison. Les groupes bénéficiaient d'une remise de 13 %.",
+  "source": "txt"
+ },
+ {
+  "doc": "x04-texte",
+  "unit": "x04-texte-t",
+  "kind": "texte",
+  "text": "Note commerciale Albâtre Immobilier, projet de grille 2027 (non validé). Le comité propose de relever l'offre Start à 191,57 € HT par mois et d'aligner l'offre Premium sur 116,71 € HT. Les tarifs TTC suivront la TVA à 20 %. Aucune modification n'est prévue pour 2026 en cours d'année.",
+  "source": "docx"
+ },
+ {
+  "doc": "x05-texte",
+  "unit": "x05-texte-t",
+  "kind": "texte",
+  "text": "Lettre aux actionnaires de Pélican Formation : l'exercice 2024 avait vu l'agence de Metz réaliser 99,1 k€ de chiffre d'affaires, et celle de Nîmes 811,3 k€. La satisfaction moyenne était de 5,7 sur 10.",
+  "source": "md"
+ },
+ {
+  "doc": "x06-texte",
+  "unit": "x06-texte-t",
+  "kind": "texte",
+  "text": "Note commerciale Fonderie Gaudin, projet de grille 2027 (non validé). Le comité propose de relever l'offre Entreprise à 34,25 € HT par mois et d'aligner l'offre Expert sur 141,84 € HT. Les tarifs TTC suivront la TVA à 20 %. Aucune modification n'est prévue pour 2026 en cours d'année.",
+  "source": "txt"
+ },
+ {
+  "doc": "x07-texte",
+  "unit": "x07-texte-t",
+  "kind": "texte",
+  "text": "Procédure d'inventaire de Tilleul Crèches. Le comptage du 1er octobre 2026 donnait 399 pièces TM-832 et un prix d'achat de 21,67 € HT avant renégociation. Les écarts supérieurs à 5 % doivent être justifiés par l'entrepôt de Albi.",
+  "source": "docx"
+ },
+ {
+  "doc": "x08-texte",
+  "unit": "x08-texte-t",
+  "kind": "texte",
+  "text": "Arbitrages budgétaires Estuaire Santé pour 2027. Le poste Formation passerait de 254 368 € à 242 172 € sur l'année ; le poste Maintenance est gelé. Le troisième trimestre 2027 concentrerait 144 044 € de dépenses d'investissement.",
+  "source": "md"
+ },
+ {
+  "doc": "x09-texte",
+  "unit": "x09-texte-t",
+  "kind": "texte",
+  "text": "Compte rendu de la réunion d'équipe du service technique de Vauban Sécurité. Pour la semaine suivante, Karima prendra l'astreinte de nuit du lundi au mercredi et Océane celle du jeudi au dimanche. Inès demande à échanger sa permanence du matin. Les créneaux d'après-midi restent inchangés.",
+  "source": "txt"
+ },
+ {
+  "doc": "x10-texte",
+  "unit": "x10-texte-t",
+  "kind": "texte",
+  "text": "Procédure d'inventaire de Fjord Chauffage. Le comptage du 1er octobre 2026 donnait 118 pièces AD-519 et un prix d'achat de 150,69 € HT avant renégociation. Les écarts supérieurs à 5 % doivent être justifiés par l'entrepôt de Lens.",
+  "source": "docx"
+ },
+ {
+  "doc": "x11-texte",
+  "unit": "x11-texte-t",
+  "kind": "texte",
+  "text": "Note commerciale Zénith Audio, projet de grille 2027 (non validé). Le comité propose de relever l'offre Expert à 180,54 € HT par mois et d'aligner l'offre Premium sur 155,69 € HT. Les tarifs TTC suivront la TVA à 20 %. Aucune modification n'est prévue pour 2026 en cours d'année.",
+  "source": "md"
+ },
+ {
+  "doc": "x12-texte",
+  "unit": "x12-texte-t",
+  "kind": "texte",
+  "text": "Note commerciale Écluse Fluvial, projet de grille 2027 (non validé). Le comité propose de relever l'offre Équipe à 36,73 € HT par mois et d'aligner l'offre Illimité sur 15,75 € HT. Les tarifs TTC suivront la TVA à 20 %. Aucune modification n'est prévue pour 2026 en cours d'année.",
+  "source": "txt"
+ },
+ {
+  "doc": "x13-texte",
+  "unit": "x13-texte-t",
+  "kind": "texte",
+  "text": "Procédure d'inventaire de Kaolin Céramique. Le comptage du 1er octobre 2026 donnait 200 pièces RH-762 et un prix d'achat de 24,43 € HT avant renégociation. Les écarts supérieurs à 5 % doivent être justifiés par l'entrepôt de Agen.",
+  "source": "docx"
+ },
+ {
+  "doc": "x14-texte",
+  "unit": "x14-texte-t",
+  "kind": "texte",
+  "text": "Lettre aux actionnaires de Wissant Nautique : l'exercice 2024 avait vu l'agence de Dijon réaliser 375,2 k€ de chiffre d'affaires, et celle de Nantes 130,8 k€. La satisfaction moyenne était de 7,5 sur 10.",
+  "source": "md"
+ },
+ {
+  "doc": "x15-texte",
+  "unit": "x15-texte-t",
+  "kind": "texte",
+  "text": "Compte rendu de la réunion d'équipe du service technique de Saule Paysages. Pour la semaine suivante, Valérie prendra l'astreinte de nuit du lundi au mercredi et Hugo celle du jeudi au dimanche. Nicolas demande à échanger sa permanence du matin. Les créneaux d'après-midi restent inchangés.",
+  "source": "txt"
+ },
+ {
+  "doc": "x16-texte",
+  "unit": "x16-texte-t",
+  "kind": "texte",
+  "text": "Compte rendu de la réunion d'équipe du service technique de Halage Cycles. Pour la semaine suivante, Karima prendra l'astreinte de nuit du lundi au mercredi et Sylvain celle du jeudi au dimanche. Bastien demande à échanger sa permanence du matin. Les créneaux d'après-midi restent inchangés.",
+  "source": "docx"
+ },
+ {
+  "doc": "x17-texte",
+  "unit": "x17-texte-t",
+  "kind": "texte",
+  "text": "Conditions générales de vente Marelle Jouets pour la saison 2025 : les tarifs de location étaient de 80,41 € en basse saison. Les groupes bénéficiaient d'une remise de 10 %.",
+  "source": "md"
+ },
+ {
+  "doc": "x18-texte",
+  "unit": "x18-texte-t",
+  "kind": "texte",
+  "text": "Procédure d'inventaire de Opale Médias. Le comptage du 1er octobre 2026 donnait 122 pièces AG-516 et un prix d'achat de 36,99 € HT avant renégociation. Les écarts supérieurs à 5 % doivent être justifiés par l'entrepôt de Albi.",
+  "source": "txt"
+ },
+ {
+  "doc": "x19-texte",
+  "unit": "x19-texte-t",
+  "kind": "texte",
+  "text": "Lettre aux actionnaires de Bruyère Miel : l'exercice 2024 avait vu l'agence de Nantes réaliser 202,9 k€ de chiffre d'affaires, et celle de Rouen 635,4 k€. La satisfaction moyenne était de 8,6 sur 10.",
+  "source": "docx"
+ },
+ {
+  "doc": "x20-texte",
+  "unit": "x20-texte-t",
+  "kind": "texte",
+  "text": "Arbitrages budgétaires Cassini Froid pour 2027. Le poste Maintenance passerait de 185 539 € à 182 099 € sur l'année ; le poste Informatique est gelé. Le troisième trimestre 2027 concentrerait 155 211 € de dépenses d'investissement.",
+  "source": "md"
+ },
+ {
+  "doc": "x21-texte",
+  "unit": "x21-texte-t",
+  "kind": "texte",
+  "text": "Conditions générales de vente Lumen Optique pour la saison 2025 : les tarifs de activités étaient de 91,80 € en basse saison. Les groupes bénéficiaient d'une remise de 9 %.",
+  "source": "txt"
+ },
+ {
+  "doc": "x22-texte",
+  "unit": "x22-texte-t",
+  "kind": "texte",
+  "text": "Lettre aux actionnaires de Brenac : l'exercice 2024 avait vu l'agence de Reims réaliser 509,1 k€ de chiffre d'affaires, et celle de Lille 369,7 k€. La satisfaction moyenne était de 5,0 sur 10.",
+  "source": "docx"
+ },
+ {
+  "doc": "x23-texte",
+  "unit": "x23-texte-t",
+  "kind": "texte",
+  "text": "Compte rendu de la réunion d'équipe du service technique de Ivoire Dentaire. Pour la semaine suivante, Yasmine prendra l'astreinte de nuit du lundi au mercredi et Manon celle du jeudi au dimanche. Thomas demande à échanger sa permanence du matin. Les créneaux d'après-midi restent inchangés.",
+  "source": "md"
+ },
+ {
+  "doc": "x24-texte",
+  "unit": "x24-texte-t",
+  "kind": "texte",
+  "text": "Note commerciale Vigie Alarmes, projet de grille 2027 (non validé). Le comité propose de relever l'offre Pro à 187,66 € HT par mois et d'aligner l'offre Équipe sur 180,73 € HT. Les tarifs TTC suivront la TVA à 20 %. Aucune modification n'est prévue pour 2026 en cours d'année.",
+  "source": "txt"
+ },
+ {
+  "doc": "x25-texte",
+  "unit": "x25-texte-t",
+  "kind": "texte",
+  "text": "Compte rendu de la réunion d'équipe du service technique de Rivoli Assurances. Pour la semaine suivante, Julien prendra l'astreinte de nuit du lundi au mercredi et Gaëlle celle du jeudi au dimanche. Ulysse demande à échanger sa permanence du matin. Les créneaux d'après-midi restent inchangés.",
+  "source": "docx"
+ },
+ {
+  "doc": "x26-texte",
+  "unit": "x26-texte-t",
+  "kind": "texte",
+  "text": "Conditions générales de vente Carillon Musique pour la saison 2025 : les tarifs de transport étaient de 76,72 € en basse saison. Les groupes bénéficiaient d'une remise de 6 %.",
+  "source": "md"
+ }
+]

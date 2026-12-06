@@ -1,0 +1,1 @@
+Compte rendu de la réunion d'équipe du service technique de Halage Cycles. Pour la semaine suivante, Karima prendra l'astreinte de nuit du lundi au mercredi et Sylvain celle du jeudi au dimanche. Bastien demande à échanger sa permanence du matin. Les créneaux d'après-midi restent inchangés.

@@ -1,0 +1,68 @@
+## Recherche (n = questions ; doc attendu)
+ref              toutes           n 48  R@1 42/48 (88 %)  R@3 48/48 (100 %)  MRR 0.938
+ref              tableaux-images  n 42  R@1 36/42 (86 %)  R@3 42/42 (100 %)  MRR 0.929
+ref              tableaux natifs  n  6  R@1  6/6 (100 %)  R@3  6/6 (100 %)  MRR 1.000
+ref + rerank     toutes           n 48  R@1 40/48 (83 %)  R@3 48/48 (100 %)  MRR 0.917
+ref + rerank     tableaux-images  n 42  R@1 34/42 (81 %)  R@3 42/42 (100 %)  MRR 0.905
+ref + rerank     tableaux natifs  n  6  R@1  6/6 (100 %)  R@3  6/6 (100 %)  MRR 1.000
+image            toutes           n 48  R@1 28/48 (58 %)  R@3 46/48 (96 %)  MRR 0.773
+image            tableaux-images  n 42  R@1 22/42 (52 %)  R@3 40/42 (95 %)  MRR 0.741
+image            tableaux natifs  n  6  R@1  6/6 (100 %)  R@3  6/6 (100 %)  MRR 1.000
+ocr              toutes           n 48  R@1 44/48 (92 %)  R@3 48/48 (100 %)  MRR 0.958
+ocr              tableaux-images  n 42  R@1 38/42 (90 %)  R@3 42/42 (100 %)  MRR 0.952
+ocr              tableaux natifs  n  6  R@1  6/6 (100 %)  R@3  6/6 (100 %)  MRR 1.000
+ocr + rerank     toutes           n 48  R@1 40/48 (83 %)  R@3 48/48 (100 %)  MRR 0.917
+ocr + rerank     tableaux-images  n 42  R@1 34/42 (81 %)  R@3 42/42 (100 %)  MRR 0.905
+ocr + rerank     tableaux natifs  n  6  R@1  6/6 (100 %)  R@3  6/6 (100 %)  MRR 1.000
+
+## Rang par conteneur (bras ocr dense / image), questions sur tableaux-images
+pptx  n  8  ref R@1 7  image R@1 5  ocr R@1 8  ocr + rerank R@1 6
+xlsx  n  8  ref R@1 6  image R@1 5  ocr R@1 7  ocr + rerank R@1 6
+docx  n  8  ref R@1 8  image R@1 6  ocr R@1 8  ocr + rerank R@1 8
+pdf   n  8  ref R@1 7  image R@1 1  ocr R@1 8  ocr + rerank R@1 6
+png   n  2  ref R@1 2  image R@1 2  ocr R@1 2  ocr + rerank R@1 2
+jpg   n  2  ref R@1 2  image R@1 0  ocr R@1 1  ocr + rerank R@1 2
+heic  n  2  ref R@1 1  image R@1 0  ocr R@1 1  ocr + rerank R@1 0
+webp  n  2  ref R@1 2  image R@1 1  ocr R@1 2  ocr + rerank R@1 2
+gif   n  2  ref R@1 1  image R@1 2  ocr R@1 1  ocr + rerank R@1 2
+
+## Fidélité de l'OCR
+tous           tableaux 42  cellules 1916/1991 (0.962)  lignes perdues 2/401  colonnes perdues 0  inventées 3  nombres faux 49/1333 (sép. 0, subst. 4, perdu/ajouté 0, vide 0, habillage 24, décalage 20, lettre 1)  textes faux 18  tronqués 0
+arial          tableaux 12  cellules 524/546 (0.960)  lignes perdues 2/110  colonnes perdues 0  inventées 2  nombres faux 4/364 (sép. 0, subst. 3, perdu/ajouté 0, vide 0, habillage 0, décalage 0, lettre 1)  textes faux 10  tronqués 0
+lignes-seules  tableaux 12  cellules 574/581 (0.988)  lignes perdues 0/117  colonnes perdues 0  inventées 0  nombres faux 0/384 (sép. 0, subst. 0, perdu/ajouté 0, vide 0, habillage 0, décalage 0, lettre 0)  textes faux 7  tronqués 0
+fusion         tableaux 10  cellules 304/336 (0.905)  lignes perdues 2/75  colonnes perdues 0  inventées 3  nombres faux 24/198 (sép. 0, subst. 0, perdu/ajouté 0, vide 0, habillage 24, décalage 0, lettre 0)  textes faux 0  tronqués 0
+petite-police  tableaux 10  cellules 480/502 (0.956)  lignes perdues 0/98  colonnes perdues 0  inventées 0  nombres faux 21/355 (sép. 0, subst. 1, perdu/ajouté 0, vide 0, habillage 0, décalage 20, lettre 0)  textes faux 1  tronqués 0
+tarif          tableaux  7  cellules 151/196 (0.770)  lignes perdues 0/28  colonnes perdues 0  inventées 0  nombres faux 44/168 (sép. 0, subst. 0, perdu/ajouté 0, vide 0, habillage 24, décalage 20, lettre 0)  textes faux 1  tronqués 0
+planning       tableaux  7  cellules 186/196 (0.949)  lignes perdues 0/49  colonnes perdues 0  inventées 0  nombres faux 0/49 (sép. 0, subst. 0, perdu/ajouté 0, vide 0, habillage 0, décalage 0, lettre 0)  textes faux 10  tronqués 0
+budget         tableaux  7  cellules 250/252 (0.992)  lignes perdues 0/42  colonnes perdues 0  inventées 0  nombres faux 0/210 (sép. 0, subst. 0, perdu/ajouté 0, vide 0, habillage 0, décalage 0, lettre 0)  textes faux 2  tronqués 0
+resultats      tableaux  7  cellules 210/210 (1.000)  lignes perdues 0/42  colonnes perdues 0  inventées 0  nombres faux 0/168 (sép. 0, subst. 0, perdu/ajouté 0, vide 0, habillage 0, décalage 0, lettre 0)  textes faux 0  tronqués 0
+dense          tableaux  7  cellules 875/885 (0.989)  lignes perdues 0/177  colonnes perdues 0  inventées 0  nombres faux 5/612 (sép. 0, subst. 4, perdu/ajouté 0, vide 0, habillage 0, décalage 0, lettre 1)  textes faux 5  tronqués 0
+scan           tableaux  7  cellules 274/301 (0.910)  lignes perdues 0/59  colonnes perdues 0  inventées 0  nombres faux 21/211 (sép. 0, subst. 1, perdu/ajouté 0, vide 0, habillage 0, décalage 20, lettre 0)  textes faux 6  tronqués 0
+georgia        tableaux  6  cellules 282/288 (0.979)  lignes perdues 0/58  colonnes perdues 0  inventées 0  nombres faux 0/191 (sép. 0, subst. 0, perdu/ajouté 0, vide 0, habillage 0, décalage 0, lettre 0)  textes faux 6  tronqués 0
+courier        tableaux  6  cellules 282/283 (0.996)  lignes perdues 0/57  colonnes perdues 0  inventées 1  nombres faux 0/190 (sép. 0, subst. 0, perdu/ajouté 0, vide 0, habillage 0, décalage 0, lettre 0)  textes faux 1  tronqués 0
+sans-bordures  tableaux  6  cellules 251/268 (0.937)  lignes perdues 2/54  colonnes perdues 0  inventées 2  nombres faux 4/175 (sép. 0, subst. 3, perdu/ajouté 0, vide 0, habillage 0, décalage 0, lettre 1)  textes faux 5  tronqués 0
+narrow         tableaux  6  cellules 292/293 (0.997)  lignes perdues 0/59  colonnes perdues 0  inventées 0  nombres faux 0/193 (sép. 0, subst. 0, perdu/ajouté 0, vide 0, habillage 0, décalage 0, lettre 0)  textes faux 1  tronqués 0
+times          tableaux  6  cellules 284/308 (0.922)  lignes perdues 0/62  colonnes perdues 0  inventées 0  nombres faux 24/208 (sép. 0, subst. 0, perdu/ajouté 0, vide 0, habillage 24, décalage 0, lettre 0)  textes faux 0  tronqués 0
+tahoma         tableaux  6  cellules 252/273 (0.923)  lignes perdues 0/55  colonnes perdues 0  inventées 0  nombres faux 21/187 (sép. 0, subst. 1, perdu/ajouté 0, vide 0, habillage 0, décalage 20, lettre 0)  textes faux 0  tronqués 0
+mauvais        tableaux  2  cellules 129/138 (0.935)  lignes perdues 0/29  colonnes perdues 0  inventées 0  nombres faux 4/79 (sép. 0, subst. 3, perdu/ajouté 0, vide 0, habillage 0, décalage 0, lettre 1)  textes faux 5  tronqués 0
+photo          tableaux  2  cellules 64/64 (1.000)  lignes perdues 0/13  colonnes perdues 0  inventées 0  nombres faux 0/42 (sép. 0, subst. 0, perdu/ajouté 0, vide 0, habillage 0, décalage 0, lettre 0)  textes faux 0  tronqués 0
+
+## Pires tableaux (cellules justes)
+d19-tarif          4/28  tarif,fusion,times  ex. [{'ligne': 'Illimité', 'col': '2024 HT', 'attendu': '126,16', 'lu': 'HT 126,16', 'type': 'habillage'}, {'ligne': 'Illimité', 'col': '2024 TTC', 'attendu': '151,39', 'lu': 'TTC 151,39', 'type': 'habillage'}, {'ligne': 'Illimité', 'col': '2025 HT', 'attendu': '128,58', 'lu': 'HT 128,58', 'type': 'habillage'}]
+d31-tarif          8/28  tarif,petite-police,scan,tahoma  ex. [{'ligne': 'Découverte', 'col': '2024 TTC', 'attendu': '165,42', 'lu': '137,85', 'type': 'décalage de colonne'}, {'ligne': 'Découverte', 'col': '2025 HT', 'attendu': '140,86', 'lu': '165,42', 'type': 'décalage de colonne'}, {'ligne': 'Découverte', 'col': '2025 TTC', 'attendu': '169,03', 'lu': '165,42', 'type': 'décalage de colonne'}]
+d24-fusion         28/36  fusion,fusion,sans-bordures,arial  ex. [{'ligne': 'Location', 'type': 'ligne perdue'}, {'ligne': 'Transport', 'type': 'ligne perdue'}]
+d02-planning       22/28  planning,lignes-seules,georgia  ex. [{'ligne': 'lundi 3', 'col': 'Matin (8 h – 13 h)', 'attendu': 'Karima', 'lu': 'Karina', 'type': 'texte'}, {'ligne': 'mardi 4', 'col': 'Astreinte de nuit', 'attendu': 'Karima', 'lu': 'Karina', 'type': 'texte'}, {'ligne': 'mercredi 5', 'col': 'Matin (8 h – 13 h)', 'attendu': 'Karima', 'lu': 'Karina', 'type': 'texte'}]
+d32-planning       24/28  planning,scan,arial  ex. [{'ligne': 'mardi 4', 'col': 'Astreinte de nuit', 'attendu': 'Karima', 'lu': 'Karim', 'type': 'texte'}, {'ligne': 'jeudi 6', 'col': 'Après-midi (13 h – 19 h)', 'attendu': 'Karima', 'lu': 'Karim', 'type': 'texte'}, {'ligne': 'samedi 8', 'col': 'Matin (8 h – 13 h)', 'attendu': 'Karima', 'lu': 'Karim', 'type': 'texte'}]
+d35-dense          101/110  dense,sans-bordures,dense,mauvais,arial  ex. [{'ligne': 'DD-744', 'col': 'Référence', 'attendu': 'DD-744', 'lu': 'DO-744', 'type': 'lettre altérée'}, {'ligne': 'BK-400', 'col': 'Entrepôt', 'attendu': 'Albi', 'lu': 'Abi', 'type': 'texte'}, {'ligne': 'PT-779', 'col': 'Prix unitaire HT (€)', 'attendu': '96,60', 'lu': '96,80', 'type': 'chiffre substitué'}]
+d25-tarif          27/28  tarif,scan,courier  ex. [{'ligne': 'Équipe', 'col': 'Offre', 'attendu': 'Équipe', 'lu': 'Equipe', 'type': 'texte'}]
+d21-budget         35/36  budget,arial  ex. [{'ligne': 'Fournitures', 'col': 'Poste', 'attendu': 'Fournitures', 'lu': 'Fourniture', 'type': 'texte'}]
+
+## Temps par tableau (OCR E2B 1120, CPU)
+images 43  s/image moyenne 14.4 médiane 12.9 min 9.0 max 33.8  jetons sortis médiane 284  entrée médiane 1210
+timings serveur (premier) : {'cache_n': 0, 'prompt_n': 1172, 'prompt_ms': 3216.1653619999997, 'prompt_per_token_ms': 2.7441683976109212, 'prompt_per_second': 364.4091233142259, 'predicted_n': 303, 'predicted_ms': 10332.51208, 'predicted_per_token_ms': 34.100699933993404, 'predicted_per_second': 29.32491127559369}
+
+## Réponses de bout en bout (E2B, valeur exacte)
+dense   justes 35/48  (tableaux-images 30/42)  s/question médiane 0.7  entrée médiane 1015.5
+rr      justes 32/48  (tableaux-images 28/42)  s/question médiane 0.7  entrée médiane 1067.5
+oracle  justes 36/48  (tableaux-images 32/42)  s/question médiane 0.4  entrée médiane 396.5
+ref-oracle justes 42/48  (tableaux-images 38/42)  s/question médiane 0.4  entrée médiane 391.5

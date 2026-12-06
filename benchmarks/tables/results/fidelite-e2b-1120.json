@@ -1,0 +1,1359 @@
+{
+ "d01-tarif": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 28,
+   "justes": 28,
+   "nombres": 24,
+   "lignes_inventees": 0,
+   "lignes": 4
+  },
+  "erreurs": [],
+  "tags": [
+   "tarif",
+   "fusion",
+   "arial"
+  ],
+  "tronque": false,
+  "s": 13.57,
+  "n_out": 303,
+  "n_in": 1172
+ },
+ "d02-planning": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 28,
+   "justes": 22,
+   "textes_faux": 6,
+   "nombres": 7,
+   "lignes_inventees": 0,
+   "lignes": 7
+  },
+  "erreurs": [
+   {
+    "ligne": "lundi 3",
+    "col": "Matin (8 h – 13 h)",
+    "attendu": "Karima",
+    "lu": "Karina",
+    "type": "texte"
+   },
+   {
+    "ligne": "mardi 4",
+    "col": "Astreinte de nuit",
+    "attendu": "Karima",
+    "lu": "Karina",
+    "type": "texte"
+   },
+   {
+    "ligne": "mercredi 5",
+    "col": "Matin (8 h – 13 h)",
+    "attendu": "Karima",
+    "lu": "Karina",
+    "type": "texte"
+   },
+   {
+    "ligne": "mercredi 5",
+    "col": "Astreinte de nuit",
+    "attendu": "Karima",
+    "lu": "Karina",
+    "type": "texte"
+   },
+   {
+    "ligne": "dimanche 9",
+    "col": "Matin (8 h – 13 h)",
+    "attendu": "Karima",
+    "lu": "Karina",
+    "type": "texte"
+   },
+   {
+    "ligne": "dimanche 9",
+    "col": "Après-midi (13 h – 19 h)",
+    "attendu": "Karima",
+    "lu": "Karina",
+    "type": "texte"
+   }
+  ],
+  "tags": [
+   "planning",
+   "lignes-seules",
+   "georgia"
+  ],
+  "tronque": false,
+  "s": 8.99,
+  "n_out": 178,
+  "n_in": 1184
+ },
+ "d03-budget": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 36,
+   "justes": 36,
+   "nombres": 30,
+   "lignes_inventees": 0,
+   "lignes": 6
+  },
+  "erreurs": [],
+  "tags": [
+   "budget",
+   "courier"
+  ],
+  "tronque": false,
+  "s": 14.01,
+  "n_out": 325,
+  "n_in": 1184
+ },
+ "d04-resultats": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 30,
+   "justes": 30,
+   "nombres": 24,
+   "lignes_inventees": 0,
+   "lignes": 6
+  },
+  "erreurs": [],
+  "tags": [
+   "resultats",
+   "sans-bordures",
+   "arial"
+  ],
+  "tronque": false,
+  "s": 10.24,
+  "n_out": 209,
+  "n_in": 1226
+ },
+ "d05-dense": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 135,
+   "justes": 135,
+   "nombres": 90,
+   "lignes_inventees": 0,
+   "lignes": 27
+  },
+  "erreurs": [],
+  "tags": [
+   "dense",
+   "lignes-seules",
+   "petite-police",
+   "dense",
+   "narrow"
+  ],
+  "tronque": false,
+  "s": 30.51,
+  "n_out": 796,
+  "n_in": 1224
+ },
+ "d06-fusion": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 36,
+   "justes": 36,
+   "nombres": 18,
+   "lignes_inventees": 0,
+   "lignes": 9
+  },
+  "erreurs": [],
+  "tags": [
+   "fusion",
+   "fusion",
+   "times"
+  ],
+  "tronque": false,
+  "s": 10.86,
+  "n_out": 228,
+  "n_in": 1202
+ },
+ "d07-tarif": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 28,
+   "justes": 28,
+   "nombres": 24,
+   "lignes_inventees": 0,
+   "lignes": 4
+  },
+  "erreurs": [],
+  "tags": [
+   "tarif",
+   "lignes-seules",
+   "petite-police",
+   "narrow"
+  ],
+  "tronque": false,
+  "s": 12.98,
+  "n_out": 284,
+  "n_in": 1226
+ },
+ "d08-planning": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 28,
+   "justes": 28,
+   "nombres": 7,
+   "lignes_inventees": 0,
+   "lignes": 7
+  },
+  "erreurs": [],
+  "tags": [
+   "planning",
+   "times"
+  ],
+  "tronque": false,
+  "s": 9.84,
+  "n_out": 199,
+  "n_in": 1182
+ },
+ "d09-budget": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 36,
+   "justes": 36,
+   "nombres": 30,
+   "lignes_inventees": 0,
+   "lignes": 6
+  },
+  "erreurs": [],
+  "tags": [
+   "budget",
+   "petite-police",
+   "tahoma"
+  ],
+  "tronque": false,
+  "s": 14.36,
+  "n_out": 332,
+  "n_in": 1182
+ },
+ "d10-resultats": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 30,
+   "justes": 30,
+   "nombres": 24,
+   "lignes_inventees": 0,
+   "lignes": 6
+  },
+  "erreurs": [],
+  "tags": [
+   "resultats",
+   "arial"
+  ],
+  "tronque": false,
+  "s": 10.33,
+  "n_out": 209,
+  "n_in": 1226
+ },
+ "d11-dense": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 130,
+   "justes": 130,
+   "nombres": 88,
+   "lignes_inventees": 0,
+   "lignes": 26
+  },
+  "erreurs": [],
+  "tags": [
+   "dense",
+   "lignes-seules",
+   "dense",
+   "georgia"
+  ],
+  "tronque": false,
+  "s": 29.79,
+  "n_out": 772,
+  "n_in": 1211
+ },
+ "d12-fusion": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 36,
+   "justes": 36,
+   "nombres": 18,
+   "lignes_inventees": 1,
+   "lignes": 9
+  },
+  "erreurs": [],
+  "tags": [
+   "fusion",
+   "fusion",
+   "courier"
+  ],
+  "tronque": false,
+  "s": 12.34,
+  "n_out": 242,
+  "n_in": 1180
+ },
+ "d13-tarif": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 28,
+   "justes": 28,
+   "nombres": 24,
+   "lignes_inventees": 0,
+   "lignes": 4
+  },
+  "erreurs": [],
+  "tags": [
+   "tarif",
+   "lignes-seules",
+   "georgia"
+  ],
+  "tronque": false,
+  "s": 13.4,
+  "n_out": 300,
+  "n_in": 1202
+ },
+ "d14-planning": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 28,
+   "justes": 28,
+   "nombres": 7,
+   "lignes_inventees": 0,
+   "lignes": 7
+  },
+  "erreurs": [],
+  "tags": [
+   "planning",
+   "courier"
+  ],
+  "tronque": false,
+  "s": 9.8,
+  "n_out": 191,
+  "n_in": 1202
+ },
+ "d15-budget": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 36,
+   "justes": 36,
+   "nombres": 30,
+   "lignes_inventees": 0,
+   "lignes": 6
+  },
+  "erreurs": [],
+  "tags": [
+   "budget",
+   "sans-bordures",
+   "arial"
+  ],
+  "tronque": false,
+  "s": 14.32,
+  "n_out": 328,
+  "n_in": 1202
+ },
+ "d16-resultats": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 30,
+   "justes": 30,
+   "nombres": 24,
+   "lignes_inventees": 0,
+   "lignes": 6
+  },
+  "erreurs": [],
+  "tags": [
+   "resultats",
+   "lignes-seules",
+   "petite-police",
+   "narrow"
+  ],
+  "tronque": false,
+  "s": 10.3,
+  "n_out": 207,
+  "n_in": 1214
+ },
+ "d17-dense": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 150,
+   "justes": 150,
+   "nombres": 105,
+   "lignes_inventees": 0,
+   "lignes": 30
+  },
+  "erreurs": [],
+  "tags": [
+   "dense",
+   "dense",
+   "times"
+  ],
+  "tronque": false,
+  "s": 33.77,
+  "n_out": 880,
+  "n_in": 1214
+ },
+ "d18-fusion": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 36,
+   "justes": 36,
+   "nombres": 18,
+   "lignes_inventees": 0,
+   "lignes": 9
+  },
+  "erreurs": [],
+  "tags": [
+   "fusion",
+   "fusion",
+   "petite-police",
+   "tahoma"
+  ],
+  "tronque": false,
+  "s": 11.09,
+  "n_out": 237,
+  "n_in": 1188
+ },
+ "d19-tarif": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 28,
+   "justes": 4,
+   "nombres_faux": 24,
+   "n:habillage": 24,
+   "nombres": 24,
+   "lignes_inventees": 0,
+   "lignes": 4
+  },
+  "erreurs": [
+   {
+    "ligne": "Illimité",
+    "col": "2024 HT",
+    "attendu": "126,16",
+    "lu": "HT 126,16",
+    "type": "habillage"
+   },
+   {
+    "ligne": "Illimité",
+    "col": "2024 TTC",
+    "attendu": "151,39",
+    "lu": "TTC 151,39",
+    "type": "habillage"
+   },
+   {
+    "ligne": "Illimité",
+    "col": "2025 HT",
+    "attendu": "128,58",
+    "lu": "HT 128,58",
+    "type": "habillage"
+   },
+   {
+    "ligne": "Illimité",
+    "col": "2025 TTC",
+    "attendu": "154,30",
+    "lu": "TTC 154,30",
+    "type": "habillage"
+   },
+   {
+    "ligne": "Illimité",
+    "col": "2026 HT",
+    "attendu": "133,04",
+    "lu": "HT 133,04",
+    "type": "habillage"
+   },
+   {
+    "ligne": "Illimité",
+    "col": "2026 TTC",
+    "attendu": "159,65",
+    "lu": "TTC 159,65",
+    "type": "habillage"
+   },
+   {
+    "ligne": "Équipe",
+    "col": "2024 HT",
+    "attendu": "164,99",
+    "lu": "HT 164,99",
+    "type": "habillage"
+   },
+   {
+    "ligne": "Équipe",
+    "col": "2024 TTC",
+    "attendu": "197,99",
+    "lu": "TTC 197,99",
+    "type": "habillage"
+   },
+   {
+    "ligne": "Équipe",
+    "col": "2025 HT",
+    "attendu": "169,36",
+    "lu": "HT 169,36",
+    "type": "habillage"
+   },
+   {
+    "ligne": "Équipe",
+    "col": "2025 TTC",
+    "attendu": "203,23",
+    "lu": "TTC 203,23",
+    "type": "habillage"
+   },
+   {
+    "ligne": "Équipe",
+    "col": "2026 HT",
+    "attendu": "175,19",
+    "lu": "HT 175,19",
+    "type": "habillage"
+   },
+   {
+    "ligne": "Équipe",
+    "col": "2026 TTC",
+    "attendu": "210,23",
+    "lu": "TTC 210,23",
+    "type": "habillage"
+   },
+   {
+    "ligne": "Premium",
+    "col": "2024 HT",
+    "attendu": "167,32",
+    "lu": "HT 167,32",
+    "type": "habillage"
+   },
+   {
+    "ligne": "Premium",
+    "col": "2024 TTC",
+    "attendu": "200,78",
+    "lu": "TTC 200,78",
+    "type": "habillage"
+   },
+   {
+    "ligne": "Premium",
+    "col": "2025 HT",
+    "attendu": "173,43",
+    "lu": "HT 173,43",
+    "type": "habillage"
+   },
+   {
+    "ligne": "Premium",
+    "col": "2025 TTC",
+    "attendu": "208,12",
+    "lu": "TTC 208,12",
+    "type": "habillage"
+   },
+   {
+    "ligne": "Premium",
+    "col": "2026 HT",
+    "attendu": "175,25",
+    "lu": "HT 175,25",
+    "type": "habillage"
+   },
+   {
+    "ligne": "Premium",
+    "col": "2026 TTC",
+    "attendu": "210,30",
+    "lu": "TTC 210,30",
+    "type": "habillage"
+   },
+   {
+    "ligne": "Essentiel",
+    "col": "2024 HT",
+    "attendu": "91,07",
+    "lu": "HT 91,07",
+    "type": "habillage"
+   },
+   {
+    "ligne": "Essentiel",
+    "col": "2024 TTC",
+    "attendu": "109,28",
+    "lu": "TTC 109,28",
+    "type": "habillage"
+   },
+   {
+    "ligne": "Essentiel",
+    "col": "2025 HT",
+    "attendu": "93,56",
+    "lu": "HT 93,56",
+    "type": "habillage"
+   },
+   {
+    "ligne": "Essentiel",
+    "col": "2025 TTC",
+    "attendu": "112,27",
+    "lu": "TTC 112,27",
+    "type": "habillage"
+   },
+   {
+    "ligne": "Essentiel",
+    "col": "2026 HT",
+    "attendu": "96,44",
+    "lu": "HT 96,44",
+    "type": "habillage"
+   },
+   {
+    "ligne": "Essentiel",
+    "col": "2026 TTC",
+    "attendu": "115,73",
+    "lu": "TTC 115,73",
+    "type": "habillage"
+   }
+  ],
+  "tags": [
+   "tarif",
+   "fusion",
+   "times"
+  ],
+  "tronque": false,
+  "s": 13.2,
+  "n_out": 297,
+  "n_in": 1203
+ },
+ "d20-planning": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 28,
+   "justes": 28,
+   "nombres": 7,
+   "lignes_inventees": 0,
+   "lignes": 7
+  },
+  "erreurs": [],
+  "tags": [
+   "planning",
+   "petite-police",
+   "tahoma"
+  ],
+  "tronque": false,
+  "s": 9.22,
+  "n_out": 179,
+  "n_in": 1205
+ },
+ "d21-budget": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 36,
+   "justes": 35,
+   "textes_faux": 1,
+   "nombres": 30,
+   "lignes_inventees": 0,
+   "lignes": 6
+  },
+  "erreurs": [
+   {
+    "ligne": "Fournitures",
+    "col": "Poste",
+    "attendu": "Fournitures",
+    "lu": "Fourniture",
+    "type": "texte"
+   }
+  ],
+  "tags": [
+   "budget",
+   "arial"
+  ],
+  "tronque": false,
+  "s": 14.33,
+  "n_out": 328,
+  "n_in": 1214
+ },
+ "d22-resultats": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 30,
+   "justes": 30,
+   "nombres": 24,
+   "lignes_inventees": 0,
+   "lignes": 6
+  },
+  "erreurs": [],
+  "tags": [
+   "resultats",
+   "lignes-seules",
+   "georgia"
+  ],
+  "tronque": false,
+  "s": 10.1,
+  "n_out": 207,
+  "n_in": 1203
+ },
+ "d23-dense": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 125,
+   "justes": 125,
+   "nombres": 87,
+   "lignes_inventees": 0,
+   "lignes": 25
+  },
+  "erreurs": [],
+  "tags": [
+   "dense",
+   "dense",
+   "courier"
+  ],
+  "tronque": false,
+  "s": 30.08,
+  "n_out": 744,
+  "n_in": 1210
+ },
+ "d24-fusion": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 36,
+   "justes": 28,
+   "lignes_perdues": 2,
+   "nombres": 18,
+   "lignes_inventees": 2,
+   "lignes": 9
+  },
+  "erreurs": [
+   {
+    "ligne": "Location",
+    "type": "ligne perdue"
+   },
+   {
+    "ligne": "Transport",
+    "type": "ligne perdue"
+   }
+  ],
+  "tags": [
+   "fusion",
+   "fusion",
+   "sans-bordures",
+   "arial"
+  ],
+  "tronque": false,
+  "s": 11.54,
+  "n_out": 240,
+  "n_in": 1229
+ },
+ "d25-tarif": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 28,
+   "justes": 27,
+   "textes_faux": 1,
+   "nombres": 24,
+   "lignes_inventees": 0,
+   "lignes": 4
+  },
+  "erreurs": [
+   {
+    "ligne": "Équipe",
+    "col": "Offre",
+    "attendu": "Équipe",
+    "lu": "Equipe",
+    "type": "texte"
+   }
+  ],
+  "tags": [
+   "tarif",
+   "scan",
+   "courier"
+  ],
+  "tronque": false,
+  "s": 13.26,
+  "n_out": 294,
+  "n_in": 1214
+ },
+ "d26-planning": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 28,
+   "justes": 28,
+   "nombres": 7,
+   "lignes_inventees": 0,
+   "lignes": 7
+  },
+  "erreurs": [],
+  "tags": [
+   "planning",
+   "sans-bordures",
+   "mauvais",
+   "arial"
+  ],
+  "tronque": false,
+  "s": 9.41,
+  "n_out": 179,
+  "n_in": 1214
+ },
+ "d27-budget": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 36,
+   "textes_faux": 1,
+   "justes": 35,
+   "nombres": 30,
+   "lignes_inventees": 0,
+   "lignes": 6
+  },
+  "erreurs": [
+   {
+    "ligne": "Énergie",
+    "col": "Poste",
+    "attendu": "Énergie",
+    "lu": "Energie",
+    "type": "texte"
+   }
+  ],
+  "tags": [
+   "budget",
+   "lignes-seules",
+   "petite-police",
+   "scan",
+   "narrow"
+  ],
+  "tronque": false,
+  "s": 14.42,
+  "n_out": 328,
+  "n_in": 1214
+ },
+ "d28-resultats": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 30,
+   "justes": 30,
+   "nombres": 24,
+   "lignes_inventees": 0,
+   "lignes": 6
+  },
+  "erreurs": [],
+  "tags": [
+   "resultats",
+   "scan",
+   "times"
+  ],
+  "tronque": false,
+  "s": 10.23,
+  "n_out": 204,
+  "n_in": 1214
+ },
+ "d29-dense": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 115,
+   "justes": 114,
+   "nombres_faux": 1,
+   "n:chiffre substitué": 1,
+   "nombres": 84,
+   "lignes_inventees": 0,
+   "lignes": 23
+  },
+  "erreurs": [
+   {
+    "ligne": "ET-983",
+    "col": "Désignation",
+    "attendu": "Vis Ø 20",
+    "lu": "Vis Ø 39",
+    "type": "chiffre substitué"
+   }
+  ],
+  "tags": [
+   "dense",
+   "petite-police",
+   "dense",
+   "scan",
+   "tahoma"
+  ],
+  "tronque": false,
+  "s": 27.23,
+  "n_out": 690,
+  "n_in": 1214
+ },
+ "d30-fusion": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 36,
+   "justes": 36,
+   "nombres": 18,
+   "lignes_inventees": 0,
+   "lignes": 9
+  },
+  "erreurs": [],
+  "tags": [
+   "fusion",
+   "fusion",
+   "scan",
+   "arial"
+  ],
+  "tronque": false,
+  "s": 11.1,
+  "n_out": 232,
+  "n_in": 1214
+ },
+ "d31-tarif": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 28,
+   "justes": 8,
+   "nombres_faux": 20,
+   "n:décalage de colonne": 20,
+   "nombres": 24,
+   "lignes_inventees": 0,
+   "lignes": 4
+  },
+  "erreurs": [
+   {
+    "ligne": "Découverte",
+    "col": "2024 TTC",
+    "attendu": "165,42",
+    "lu": "137,85",
+    "type": "décalage de colonne"
+   },
+   {
+    "ligne": "Découverte",
+    "col": "2025 HT",
+    "attendu": "140,86",
+    "lu": "165,42",
+    "type": "décalage de colonne"
+   },
+   {
+    "ligne": "Découverte",
+    "col": "2025 TTC",
+    "attendu": "169,03",
+    "lu": "165,42",
+    "type": "décalage de colonne"
+   },
+   {
+    "ligne": "Découverte",
+    "col": "2026 HT",
+    "attendu": "148,97",
+    "lu": "140,86",
+    "type": "décalage de colonne"
+   },
+   {
+    "ligne": "Découverte",
+    "col": "2026 TTC",
+    "attendu": "178,76",
+    "lu": "140,86",
+    "type": "décalage de colonne"
+   },
+   {
+    "ligne": "Start",
+    "col": "2024 TTC",
+    "attendu": "177,10",
+    "lu": "147,58",
+    "type": "décalage de colonne"
+   },
+   {
+    "ligne": "Start",
+    "col": "2025 HT",
+    "attendu": "151,69",
+    "lu": "177,10",
+    "type": "décalage de colonne"
+   },
+   {
+    "ligne": "Start",
+    "col": "2025 TTC",
+    "attendu": "182,03",
+    "lu": "177,10",
+    "type": "décalage de colonne"
+   },
+   {
+    "ligne": "Start",
+    "col": "2026 HT",
+    "attendu": "155,45",
+    "lu": "151,69",
+    "type": "décalage de colonne"
+   },
+   {
+    "ligne": "Start",
+    "col": "2026 TTC",
+    "attendu": "186,54",
+    "lu": "151,69",
+    "type": "décalage de colonne"
+   },
+   {
+    "ligne": "Expert",
+    "col": "2024 TTC",
+    "attendu": "157,52",
+    "lu": "131,27",
+    "type": "décalage de colonne"
+   },
+   {
+    "ligne": "Expert",
+    "col": "2025 HT",
+    "attendu": "135,99",
+    "lu": "157,52",
+    "type": "décalage de colonne"
+   },
+   {
+    "ligne": "Expert",
+    "col": "2025 TTC",
+    "attendu": "163,19",
+    "lu": "157,52",
+    "type": "décalage de colonne"
+   },
+   {
+    "ligne": "Expert",
+    "col": "2026 HT",
+    "attendu": "139,89",
+    "lu": "135,99",
+    "type": "décalage de colonne"
+   },
+   {
+    "ligne": "Expert",
+    "col": "2026 TTC",
+    "attendu": "167,87",
+    "lu": "135,99",
+    "type": "décalage de colonne"
+   },
+   {
+    "ligne": "Équipe",
+    "col": "2024 TTC",
+    "attendu": "87,67",
+    "lu": "73,06",
+    "type": "décalage de colonne"
+   },
+   {
+    "ligne": "Équipe",
+    "col": "2025 HT",
+    "attendu": "75,64",
+    "lu": "87,67",
+    "type": "décalage de colonne"
+   },
+   {
+    "ligne": "Équipe",
+    "col": "2025 TTC",
+    "attendu": "90,77",
+    "lu": "87,67",
+    "type": "décalage de colonne"
+   },
+   {
+    "ligne": "Équipe",
+    "col": "2026 HT",
+    "attendu": "76,89",
+    "lu": "75,64",
+    "type": "décalage de colonne"
+   },
+   {
+    "ligne": "Équipe",
+    "col": "2026 TTC",
+    "attendu": "92,27",
+    "lu": "75,64",
+    "type": "décalage de colonne"
+   }
+  ],
+  "tags": [
+   "tarif",
+   "petite-police",
+   "scan",
+   "tahoma"
+  ],
+  "tronque": false,
+  "s": 12.96,
+  "n_out": 287,
+  "n_in": 1214
+ },
+ "d32-planning": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 28,
+   "justes": 24,
+   "textes_faux": 4,
+   "nombres": 7,
+   "lignes_inventees": 0,
+   "lignes": 7
+  },
+  "erreurs": [
+   {
+    "ligne": "mardi 4",
+    "col": "Astreinte de nuit",
+    "attendu": "Karima",
+    "lu": "Karim",
+    "type": "texte"
+   },
+   {
+    "ligne": "jeudi 6",
+    "col": "Après-midi (13 h – 19 h)",
+    "attendu": "Karima",
+    "lu": "Karim",
+    "type": "texte"
+   },
+   {
+    "ligne": "samedi 8",
+    "col": "Matin (8 h – 13 h)",
+    "attendu": "Karima",
+    "lu": "Karim",
+    "type": "texte"
+   },
+   {
+    "ligne": "samedi 8",
+    "col": "Après-midi (13 h – 19 h)",
+    "attendu": "Karima",
+    "lu": "Karina",
+    "type": "texte"
+   }
+  ],
+  "tags": [
+   "planning",
+   "scan",
+   "arial"
+  ],
+  "tronque": false,
+  "s": 9.19,
+  "n_out": 173,
+  "n_in": 1214
+ },
+ "d33-budget": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 36,
+   "justes": 36,
+   "nombres": 30,
+   "lignes_inventees": 0,
+   "lignes": 6
+  },
+  "erreurs": [],
+  "tags": [
+   "budget",
+   "lignes-seules",
+   "georgia"
+  ],
+  "tronque": false,
+  "s": 14.28,
+  "n_out": 327,
+  "n_in": 1222
+ },
+ "d34-resultats": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 30,
+   "justes": 30,
+   "nombres": 24,
+   "lignes_inventees": 0,
+   "lignes": 6
+  },
+  "erreurs": [],
+  "tags": [
+   "resultats",
+   "courier"
+  ],
+  "tronque": false,
+  "s": 10.58,
+  "n_out": 208,
+  "n_in": 1222
+ },
+ "d35-dense": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 110,
+   "justes": 101,
+   "nombres_faux": 4,
+   "n:lettre altérée": 1,
+   "textes_faux": 5,
+   "n:chiffre substitué": 3,
+   "nombres": 72,
+   "lignes_inventees": 0,
+   "lignes": 22
+  },
+  "erreurs": [
+   {
+    "ligne": "DD-744",
+    "col": "Référence",
+    "attendu": "DD-744",
+    "lu": "DO-744",
+    "type": "lettre altérée"
+   },
+   {
+    "ligne": "BK-400",
+    "col": "Entrepôt",
+    "attendu": "Albi",
+    "lu": "Abi",
+    "type": "texte"
+   },
+   {
+    "ligne": "PT-779",
+    "col": "Prix unitaire HT (€)",
+    "attendu": "96,60",
+    "lu": "96,80",
+    "type": "chiffre substitué"
+   },
+   {
+    "ligne": "PT-779",
+    "col": "Entrepôt",
+    "attendu": "Albi",
+    "lu": "Abi",
+    "type": "texte"
+   },
+   {
+    "ligne": "GH-374",
+    "col": "Entrepôt",
+    "attendu": "Albi",
+    "lu": "Abi",
+    "type": "texte"
+   },
+   {
+    "ligne": "HM-354",
+    "col": "Entrepôt",
+    "attendu": "Albi",
+    "lu": "Abi",
+    "type": "texte"
+   },
+   {
+    "ligne": "RR-268",
+    "col": "Référence",
+    "attendu": "RR-268",
+    "lu": "RR-288",
+    "type": "chiffre substitué"
+   },
+   {
+    "ligne": "MB-711",
+    "col": "Entrepôt",
+    "attendu": "Albi",
+    "lu": "Abi",
+    "type": "texte"
+   },
+   {
+    "ligne": "GA-469",
+    "col": "Référence",
+    "attendu": "GA-469",
+    "lu": "GA-489",
+    "type": "chiffre substitué"
+   }
+  ],
+  "tags": [
+   "dense",
+   "sans-bordures",
+   "dense",
+   "mauvais",
+   "arial"
+  ],
+  "tronque": false,
+  "s": 25.39,
+  "n_out": 643,
+  "n_in": 1210
+ },
+ "d36-fusion": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 36,
+   "justes": 36,
+   "nombres": 18,
+   "lignes_inventees": 0,
+   "lignes": 9
+  },
+  "erreurs": [],
+  "tags": [
+   "fusion",
+   "fusion",
+   "lignes-seules",
+   "photo",
+   "narrow"
+  ],
+  "tronque": false,
+  "s": 11.07,
+  "n_out": 230,
+  "n_in": 1232
+ },
+ "d37-tarif": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 28,
+   "justes": 28,
+   "nombres": 24,
+   "lignes_inventees": 0,
+   "lignes": 4
+  },
+  "erreurs": [],
+  "tags": [
+   "tarif",
+   "fusion",
+   "sans-bordures",
+   "photo",
+   "arial"
+  ],
+  "tronque": false,
+  "s": 12.95,
+  "n_out": 288,
+  "n_in": 1200
+ },
+ "d38-planning": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 28,
+   "justes": 28,
+   "nombres": 7,
+   "lignes_inventees": 0,
+   "lignes": 7
+  },
+  "erreurs": [],
+  "tags": [
+   "planning",
+   "lignes-seules",
+   "narrow"
+  ],
+  "tronque": false,
+  "s": 9.15,
+  "n_out": 180,
+  "n_in": 1193
+ },
+ "d39-budget": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 36,
+   "justes": 36,
+   "nombres": 30,
+   "lignes_inventees": 0,
+   "lignes": 6
+  },
+  "erreurs": [],
+  "tags": [
+   "budget",
+   "times"
+  ],
+  "tronque": false,
+  "s": 14.39,
+  "n_out": 330,
+  "n_in": 1193
+ },
+ "d40-resultats": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 30,
+   "justes": 30,
+   "nombres": 24,
+   "lignes_inventees": 0,
+   "lignes": 6
+  },
+  "erreurs": [],
+  "tags": [
+   "resultats",
+   "petite-police",
+   "tahoma"
+  ],
+  "tronque": false,
+  "s": 10.17,
+  "n_out": 209,
+  "n_in": 1203
+ },
+ "d41-dense": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 120,
+   "justes": 120,
+   "nombres": 86,
+   "lignes_inventees": 0,
+   "lignes": 24
+  },
+  "erreurs": [],
+  "tags": [
+   "dense",
+   "dense",
+   "arial"
+  ],
+  "tronque": false,
+  "s": 33.16,
+  "n_out": 787,
+  "n_in": 2404
+ },
+ "d42-fusion": {
+  "score": {
+   "colonnes_perdues": 0,
+   "cellules": 36,
+   "justes": 36,
+   "nombres": 18,
+   "lignes_inventees": 0,
+   "lignes": 9
+  },
+  "erreurs": [],
+  "tags": [
+   "fusion",
+   "fusion",
+   "lignes-seules",
+   "georgia"
+  ],
+  "tronque": false,
+  "s": 10.85,
+  "n_out": 231,
+  "n_in": 1188
+ }
+}

@@ -1,0 +1,38 @@
+[
+ {
+  "page": "article-31-p1",
+  "kind": "normal",
+  "budget": 560,
+  "s": 3.19,
+  "n_out": 140,
+  "tronque": false,
+  "cer_brut": 0.0214,
+  "cer_norm": 0.0018,
+  "len_ref": 562,
+  "len_hyp": 563
+ },
+ {
+  "page": "dur-tableau-article-29",
+  "kind": "tableau",
+  "budget": 560,
+  "s": 10.54,
+  "n_out": 614,
+  "tronque": false,
+  "cer_brut": 0.1353,
+  "cer_norm": 0.0982,
+  "len_ref": 2443,
+  "len_hyp": 2221
+ },
+ {
+  "page": "dur-manuscrite-article-31",
+  "kind": "manuscrite",
+  "budget": 560,
+  "s": 2.7,
+  "n_out": 139,
+  "tronque": false,
+  "cer_brut": 0.0374,
+  "cer_norm": 0.0053,
+  "len_ref": 562,
+  "len_hyp": 564
+ }
+]

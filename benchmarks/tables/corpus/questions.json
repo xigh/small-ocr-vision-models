@@ -1,0 +1,434 @@
+[
+ {
+  "q": "Quel est le prix TTC mensuel de l'offre Essentiel en 2026 chez Fonderie Gaudin ?",
+  "doc": "d01-tarif",
+  "tid": "d01-tarif",
+  "attendu": "205,76",
+  "type": "nombre",
+  "categorie": "cellule",
+  "id": "q01"
+ },
+ {
+  "q": "Quel est le prix TTC mensuel de l'offre Start en 2024 chez Jasmin Cosmétiques ?",
+  "doc": "d01-tarif",
+  "tid": "d01-tarif-natif",
+  "attendu": "62,08",
+  "type": "nombre",
+  "categorie": "cellule",
+  "id": "q02"
+ },
+ {
+  "q": "Qui est d'astreinte de nuit le mardi 4 au service technique de Rivoli Assurances ?",
+  "doc": "d02-planning",
+  "tid": "d02-planning",
+  "attendu": "Karima",
+  "type": "nom",
+  "categorie": "cellule",
+  "id": "q03"
+ },
+ {
+  "q": "Quel poste a le plus gros budget au T1 2026 chez Quartz Informatique ?",
+  "doc": "d02-planning",
+  "tid": "d02-planning-natif",
+  "attendu": "Énergie",
+  "type": "libelle",
+  "categorie": "calcul",
+  "id": "q04"
+ },
+ {
+  "q": "Quel poste a le plus gros budget au T4 2026 chez Estuaire Santé ?",
+  "doc": "d03-budget",
+  "tid": "d03-budget",
+  "attendu": "Formation",
+  "type": "libelle",
+  "categorie": "calcul",
+  "id": "q05"
+ },
+ {
+  "q": "Quelle est l'évolution du chiffre d'affaires de l'agence de Nantes de Mistral Logistique en 2025 ?",
+  "doc": "d03-budget",
+  "tid": "d03-budget-natif",
+  "attendu": "11,6 %",
+  "type": "nombre",
+  "categorie": "cellule",
+  "id": "q06"
+ },
+ {
+  "q": "Quelle est l'évolution du chiffre d'affaires de l'agence de Metz de Bruyère Miel en 2025 ?",
+  "doc": "d04-resultats",
+  "tid": "d04-resultats",
+  "attendu": "14,3 %",
+  "type": "nombre",
+  "categorie": "cellule",
+  "id": "q07"
+ },
+ {
+  "q": "Quel est le prix unitaire HT de la pièce BA-468 au catalogue de Ursa Robotique ?",
+  "doc": "d05-dense",
+  "tid": "d05-dense",
+  "attendu": "178,16",
+  "type": "nombre",
+  "categorie": "cellule",
+  "id": "q08"
+ },
+ {
+  "q": "Quel est le tarif location en haute saison pour le public étudiant chez Lagune Piscines ?",
+  "doc": "d06-fusion",
+  "tid": "d06-fusion",
+  "attendu": "199,50",
+  "type": "nombre",
+  "categorie": "cellule",
+  "id": "q09"
+ },
+ {
+  "q": "Quel est le prix TTC mensuel de l'offre Essentiel en 2024 chez Écluse Fluvial ?",
+  "doc": "d07-tarif",
+  "tid": "d07-tarif",
+  "attendu": "163,46",
+  "type": "nombre",
+  "categorie": "cellule",
+  "id": "q10"
+ },
+ {
+  "q": "Qui est d'astreinte de nuit le dimanche 19 au service technique de Bocage Laitier ?",
+  "doc": "d08-planning",
+  "tid": "d08-planning",
+  "attendu": "Amandine",
+  "type": "nom",
+  "categorie": "cellule",
+  "id": "q11"
+ },
+ {
+  "q": "Quel poste a le plus gros budget au T1 2026 chez Ressac Surf ?",
+  "doc": "d09-budget",
+  "tid": "d09-budget",
+  "attendu": "Loyers",
+  "type": "libelle",
+  "categorie": "calcul",
+  "id": "q12"
+ },
+ {
+  "q": "Quel est le prix TTC mensuel de l'offre Entreprise en 2025 chez Sablière Matériaux ?",
+  "doc": "d09-budget",
+  "tid": "d09-budget-natif",
+  "attendu": "66,59",
+  "type": "nombre",
+  "categorie": "cellule",
+  "id": "q13"
+ },
+ {
+  "q": "Quelle est l'évolution du chiffre d'affaires de l'agence de Reims de Yonne Céréales en 2025 ?",
+  "doc": "d10-resultats",
+  "tid": "d10-resultats",
+  "attendu": "0,4 %",
+  "type": "nombre",
+  "categorie": "cellule",
+  "id": "q14"
+ },
+ {
+  "q": "Quel poste a le plus gros budget au T2 2026 chez Granit Hôtels ?",
+  "doc": "d10-resultats",
+  "tid": "d10-resultats-natif",
+  "attendu": "Loyers",
+  "type": "libelle",
+  "categorie": "calcul",
+  "id": "q15"
+ },
+ {
+  "q": "Quel est le prix unitaire HT de la pièce FK-110 au catalogue de Orpin Éditions ?",
+  "doc": "d11-dense",
+  "tid": "d11-dense",
+  "attendu": "233,87",
+  "type": "nombre",
+  "categorie": "cellule",
+  "id": "q16"
+ },
+ {
+  "q": "Quelle est l'évolution du chiffre d'affaires de l'agence de Valence de Pavois Marine en 2025 ?",
+  "doc": "d11-dense",
+  "tid": "d11-dense-natif",
+  "attendu": "-9,6 %",
+  "type": "nombre",
+  "categorie": "cellule",
+  "id": "q17"
+ },
+ {
+  "q": "Quel est le tarif location en haute saison pour le public senior chez Carillon Musique ?",
+  "doc": "d12-fusion",
+  "tid": "d12-fusion",
+  "attendu": "149,27",
+  "type": "nombre",
+  "categorie": "cellule",
+  "id": "q18"
+ },
+ {
+  "q": "Quel est le prix TTC mensuel de l'offre Expert en 2025 chez Zénith Audio ?",
+  "doc": "d13-tarif",
+  "tid": "d13-tarif",
+  "attendu": "205,62",
+  "type": "nombre",
+  "categorie": "cellule",
+  "id": "q19"
+ },
+ {
+  "q": "Qui est d'astreinte de nuit le samedi 18 au service technique de Halage Cycles ?",
+  "doc": "d14-planning",
+  "tid": "d14-planning",
+  "attendu": "Valérie",
+  "type": "nom",
+  "categorie": "cellule",
+  "id": "q20"
+ },
+ {
+  "q": "Quel poste a le plus gros budget au T2 2026 chez Corail Voyages ?",
+  "doc": "d15-budget",
+  "tid": "d15-budget",
+  "attendu": "Communication",
+  "type": "libelle",
+  "categorie": "calcul",
+  "id": "q21"
+ },
+ {
+  "q": "Quelle est l'évolution du chiffre d'affaires de l'agence de Lille de Wissant Nautique en 2025 ?",
+  "doc": "d16-resultats",
+  "tid": "d16-resultats",
+  "attendu": "-10,0 %",
+  "type": "nombre",
+  "categorie": "cellule",
+  "id": "q22"
+ },
+ {
+  "q": "Quel est le prix unitaire HT de la pièce DD-511 au catalogue de Gabarre Vins ?",
+  "doc": "d17-dense",
+  "tid": "d17-dense",
+  "attendu": "87,65",
+  "type": "nombre",
+  "categorie": "cellule",
+  "id": "q23"
+ },
+ {
+  "q": "Quel est le tarif transport en haute saison pour le public senior chez Marelle Jouets ?",
+  "doc": "d18-fusion",
+  "tid": "d18-fusion",
+  "attendu": "32,68",
+  "type": "nombre",
+  "categorie": "cellule",
+  "id": "q24"
+ },
+ {
+  "q": "Quel est le prix TTC mensuel de l'offre Essentiel en 2024 chez Kerlann Agro ?",
+  "doc": "d19-tarif",
+  "tid": "d19-tarif",
+  "attendu": "109,28",
+  "type": "nombre",
+  "categorie": "cellule",
+  "id": "q25"
+ },
+ {
+  "q": "Qui est d'astreinte de nuit le vendredi 7 au service technique de Vauban Sécurité ?",
+  "doc": "d20-planning",
+  "tid": "d20-planning",
+  "attendu": "Chloé",
+  "type": "nom",
+  "categorie": "cellule",
+  "id": "q26"
+ },
+ {
+  "q": "Quel poste a le plus gros budget au T4 2026 chez Noria Eaux ?",
+  "doc": "d21-budget",
+  "tid": "d21-budget",
+  "attendu": "Communication",
+  "type": "libelle",
+  "categorie": "calcul",
+  "id": "q27"
+ },
+ {
+  "q": "Quelle est l'évolution du chiffre d'affaires de l'agence de Lille de Iroise Mutuelle en 2025 ?",
+  "doc": "d22-resultats",
+  "tid": "d22-resultats",
+  "attendu": "3,9 %",
+  "type": "nombre",
+  "categorie": "cellule",
+  "id": "q28"
+ },
+ {
+  "q": "Quel est le prix unitaire HT de la pièce BB-420 au catalogue de Opale Médias ?",
+  "doc": "d23-dense",
+  "tid": "d23-dense",
+  "attendu": "3,88",
+  "type": "nombre",
+  "categorie": "cellule",
+  "id": "q29"
+ },
+ {
+  "q": "Quel est le tarif transport en haute saison pour le public groupe chez Jade Télécom ?",
+  "doc": "d24-fusion",
+  "tid": "d24-fusion",
+  "attendu": "124,09",
+  "type": "nombre",
+  "categorie": "cellule",
+  "id": "q30"
+ },
+ {
+  "q": "Quel est le prix TTC mensuel de l'offre Start en 2026 chez Vigie Alarmes ?",
+  "doc": "d25-tarif",
+  "tid": "d25-tarif",
+  "attendu": "145,50",
+  "type": "nombre",
+  "categorie": "cellule",
+  "id": "q31"
+ },
+ {
+  "q": "Qui est d'astreinte de nuit le samedi 22 au service technique de Quille Bowling ?",
+  "doc": "d26-planning",
+  "tid": "d26-planning",
+  "attendu": "Pierre",
+  "type": "nom",
+  "categorie": "cellule",
+  "id": "q32"
+ },
+ {
+  "q": "Quel poste a le plus gros budget au T1 2026 chez Sorgue Textile ?",
+  "doc": "d27-budget",
+  "tid": "d27-budget",
+  "attendu": "Marketing",
+  "type": "libelle",
+  "categorie": "calcul",
+  "id": "q33"
+ },
+ {
+  "q": "Quelle est l'évolution du chiffre d'affaires de l'agence de Dijon de Brenac en 2025 ?",
+  "doc": "d28-resultats",
+  "tid": "d28-resultats",
+  "attendu": "8,5 %",
+  "type": "nombre",
+  "categorie": "cellule",
+  "id": "q34"
+ },
+ {
+  "q": "Quel est le prix unitaire HT de la pièce MF-184 au catalogue de Tilleul Crèches ?",
+  "doc": "d29-dense",
+  "tid": "d29-dense",
+  "attendu": "184,25",
+  "type": "nombre",
+  "categorie": "cellule",
+  "id": "q35"
+ },
+ {
+  "q": "Quel est le tarif location en haute saison pour le public groupe chez Nacre Bijoux ?",
+  "doc": "d30-fusion",
+  "tid": "d30-fusion",
+  "attendu": "18,73",
+  "type": "nombre",
+  "categorie": "cellule",
+  "id": "q36"
+ },
+ {
+  "q": "Quel est le prix TTC mensuel de l'offre Start en 2024 chez Dolmen Énergie ?",
+  "doc": "d31-tarif",
+  "tid": "d31-tarif",
+  "attendu": "177,10",
+  "type": "nombre",
+  "categorie": "cellule",
+  "id": "q37"
+ },
+ {
+  "q": "Qui est d'astreinte de nuit le mardi 4 au service technique de Saule Paysages ?",
+  "doc": "d32-planning",
+  "tid": "d32-planning",
+  "attendu": "Karima",
+  "type": "nom",
+  "categorie": "cellule",
+  "id": "q38"
+ },
+ {
+  "q": "Quel poste a le plus gros budget au T3 2026 chez Tanit Pharma ?",
+  "doc": "d33-budget",
+  "tid": "d33-budget",
+  "attendu": "Formation",
+  "type": "libelle",
+  "categorie": "calcul",
+  "id": "q39"
+ },
+ {
+  "q": "Quelle est l'évolution du chiffre d'affaires de l'agence de Pau de Hélio Transports en 2025 ?",
+  "doc": "d34-resultats",
+  "tid": "d34-resultats",
+  "attendu": "-9,5 %",
+  "type": "nombre",
+  "categorie": "cellule",
+  "id": "q40"
+ },
+ {
+  "q": "Quel est le prix unitaire HT de la pièce MD-794 au catalogue de Fjord Chauffage ?",
+  "doc": "d35-dense",
+  "tid": "d35-dense",
+  "attendu": "29,43",
+  "type": "nombre",
+  "categorie": "cellule",
+  "id": "q41"
+ },
+ {
+  "q": "Quel est le tarif activités en haute saison pour le public étudiant chez Lumen Optique ?",
+  "doc": "d36-fusion",
+  "tid": "d36-fusion",
+  "attendu": "118,19",
+  "type": "nombre",
+  "categorie": "cellule",
+  "id": "q42"
+ },
+ {
+  "q": "Quel est le prix TTC mensuel de l'offre Start en 2025 chez Albâtre Immobilier ?",
+  "doc": "d37-tarif",
+  "tid": "d37-tarif",
+  "attendu": "209,71",
+  "type": "nombre",
+  "categorie": "cellule",
+  "id": "q43"
+ },
+ {
+  "q": "Qui est d'astreinte de nuit le mercredi 12 au service technique de Ivoire Dentaire ?",
+  "doc": "d38-planning",
+  "tid": "d38-planning",
+  "attendu": "Rachida",
+  "type": "nom",
+  "categorie": "cellule",
+  "id": "q44"
+ },
+ {
+  "q": "Quel poste a le plus gros budget au T4 2026 chez Cassini Froid ?",
+  "doc": "d39-budget",
+  "tid": "d39-budget",
+  "attendu": "Sous-traitance",
+  "type": "libelle",
+  "categorie": "calcul",
+  "id": "q45"
+ },
+ {
+  "q": "Quelle est l'évolution du chiffre d'affaires de l'agence de Reims de Pélican Formation en 2025 ?",
+  "doc": "d40-resultats",
+  "tid": "d40-resultats",
+  "attendu": "-5,1 %",
+  "type": "nombre",
+  "categorie": "cellule",
+  "id": "q46"
+ },
+ {
+  "q": "Quel est le prix unitaire HT de la pièce CM-291 au catalogue de Kaolin Céramique ?",
+  "doc": "d41-dense",
+  "tid": "d41-dense",
+  "attendu": "183,97",
+  "type": "nombre",
+  "categorie": "cellule",
+  "id": "q47"
+ },
+ {
+  "q": "Quel est le tarif transport en haute saison pour le public enfant chez Draille Bio ?",
+  "doc": "d42-fusion",
+  "tid": "d42-fusion",
+  "attendu": "118,20",
+  "type": "nombre",
+  "categorie": "cellule",
+  "id": "q48"
+ }
+]

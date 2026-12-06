@@ -1,0 +1,1 @@
+Compte rendu de la réunion d'équipe du service technique de Vauban Sécurité. Pour la semaine suivante, Karima prendra l'astreinte de nuit du lundi au mercredi et Océane celle du jeudi au dimanche. Inès demande à échanger sa permanence du matin. Les créneaux d'après-midi restent inchangés.

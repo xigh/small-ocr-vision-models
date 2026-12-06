@@ -1,0 +1,98 @@
+[
+ {
+  "page": "article-31-p1",
+  "kind": "normal",
+  "budget": "granite-docling",
+  "s": 5.69,
+  "n_out": 220,
+  "tronque": false,
+  "cer_brut": 0.0249,
+  "cer_norm": 0.0,
+  "len_ref": 562,
+  "len_hyp": 562
+ },
+ {
+  "page": "article-14-p1",
+  "kind": "normal",
+  "budget": "granite-docling",
+  "s": 7.15,
+  "n_out": 295,
+  "tronque": false,
+  "cer_brut": 0.0332,
+  "cer_norm": 0.0047,
+  "len_ref": 633,
+  "len_hyp": 631
+ },
+ {
+  "page": "article-10-p1",
+  "kind": "normal",
+  "budget": "granite-docling",
+  "s": 2.83,
+  "n_out": 85,
+  "tronque": false,
+  "cer_brut": 0.0225,
+  "cer_norm": 0.0,
+  "len_ref": 178,
+  "len_hyp": 178
+ },
+ {
+  "page": "article-29-p1",
+  "kind": "normal",
+  "budget": "granite-docling",
+  "s": 24.32,
+  "n_out": 1117,
+  "tronque": false,
+  "cer_brut": 0.0288,
+  "cer_norm": 0.0099,
+  "len_ref": 2432,
+  "len_hyp": 2422
+ },
+ {
+  "page": "article-60-p1",
+  "kind": "normal",
+  "budget": "granite-docling",
+  "s": 10.23,
+  "n_out": 444,
+  "tronque": false,
+  "cer_brut": 0.0162,
+  "cer_norm": 0.0016,
+  "len_ref": 1237,
+  "len_hyp": 1235
+ },
+ {
+  "page": "article-2-p1",
+  "kind": "normal",
+  "budget": "granite-docling",
+  "s": 16.17,
+  "n_out": 730,
+  "tronque": false,
+  "cer_brut": 0.0212,
+  "cer_norm": 0.0066,
+  "len_ref": 1982,
+  "len_hyp": 1974
+ },
+ {
+  "page": "dur-tableau-article-29",
+  "kind": "tableau",
+  "budget": "granite-docling",
+  "s": 21.25,
+  "n_out": 971,
+  "tronque": false,
+  "cer_brut": 0.3398,
+  "cer_norm": 0.0143,
+  "len_ref": 2443,
+  "len_hyp": 2430
+ },
+ {
+  "page": "dur-manuscrite-article-31",
+  "kind": "manuscrite",
+  "budget": "granite-docling",
+  "s": 5.6,
+  "n_out": 221,
+  "tronque": false,
+  "cer_brut": 0.0338,
+  "cer_norm": 0.0,
+  "len_ref": 562,
+  "len_hyp": 562
+ }
+]

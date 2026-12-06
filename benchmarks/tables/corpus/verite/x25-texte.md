@@ -1,0 +1,1 @@
+Compte rendu de la réunion d'équipe du service technique de Rivoli Assurances. Pour la semaine suivante, Julien prendra l'astreinte de nuit du lundi au mercredi et Gaëlle celle du jeudi au dimanche. Ulysse demande à échanger sa permanence du matin. Les créneaux d'après-midi restent inchangés.

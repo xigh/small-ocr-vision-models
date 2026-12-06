@@ -1,0 +1,98 @@
+[
+ {
+  "page": "article-31-p1",
+  "kind": "normal",
+  "budget": "herbert",
+  "s": 10.11,
+  "n_out": 105,
+  "tronque": false,
+  "cer_brut": 0.4573,
+  "cer_norm": 0.4484,
+  "len_ref": 562,
+  "len_hyp": 381
+ },
+ {
+  "page": "article-14-p1",
+  "kind": "normal",
+  "budget": "herbert",
+  "s": 5.81,
+  "n_out": 89,
+  "tronque": false,
+  "cer_brut": 0.4834,
+  "cer_norm": 0.4755,
+  "len_ref": 633,
+  "len_hyp": 369
+ },
+ {
+  "page": "article-10-p1",
+  "kind": "normal",
+  "budget": "herbert",
+  "s": 1.63,
+  "n_out": 27,
+  "tronque": false,
+  "cer_brut": 0.3202,
+  "cer_norm": 0.3146,
+  "len_ref": 178,
+  "len_hyp": 122
+ },
+ {
+  "page": "article-29-p1",
+  "kind": "normal",
+  "budget": "herbert",
+  "s": 15.02,
+  "n_out": 559,
+  "tronque": false,
+  "cer_brut": 0.6098,
+  "cer_norm": 0.5962,
+  "len_ref": 2432,
+  "len_hyp": 2077
+ },
+ {
+  "page": "article-60-p1",
+  "kind": "normal",
+  "budget": "herbert",
+  "s": 5.02,
+  "n_out": 166,
+  "tronque": false,
+  "cer_brut": 0.4252,
+  "cer_norm": 0.4155,
+  "len_ref": 1237,
+  "len_hyp": 758
+ },
+ {
+  "page": "article-2-p1",
+  "kind": "normal",
+  "budget": "herbert",
+  "s": 14.82,
+  "n_out": 550,
+  "tronque": false,
+  "cer_brut": 0.8471,
+  "cer_norm": 0.8441,
+  "len_ref": 1982,
+  "len_hyp": 2530
+ },
+ {
+  "page": "dur-tableau-article-29",
+  "kind": "tableau",
+  "budget": "herbert",
+  "s": 14.48,
+  "n_out": 538,
+  "tronque": false,
+  "cer_brut": 0.6237,
+  "cer_norm": 0.6128,
+  "len_ref": 2443,
+  "len_hyp": 1915
+ },
+ {
+  "page": "dur-manuscrite-article-31",
+  "kind": "manuscrite",
+  "budget": "herbert",
+  "s": 3.03,
+  "n_out": 85,
+  "tronque": false,
+  "cer_brut": 0.484,
+  "cer_norm": 0.468,
+  "len_ref": 562,
+  "len_hyp": 328
+ }
+]

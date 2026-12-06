@@ -1,0 +1,1 @@
+Arbitrages budgétaires Estuaire Santé pour 2027. Le poste Formation passerait de 254 368 € à 242 172 € sur l'année ; le poste Maintenance est gelé. Le troisième trimestre 2027 concentrerait 144 044 € de dépenses d'investissement.

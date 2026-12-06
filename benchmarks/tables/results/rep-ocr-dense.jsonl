@@ -1,0 +1,48 @@
+{"id": "q01", "docs": ["d01-tarif", "x06-texte", "d09-budget"], "reponse": "205,76", "s": 1.18, "n_in": 1403, "n_out": 7}
+{"id": "q02", "docs": ["d01-tarif", "d25-tarif", "x04-texte"], "reponse": "62,08", "s": 0.46, "n_in": 1076, "n_out": 6}
+{"id": "q03", "docs": ["d02-planning", "x25-texte", "d38-planning"], "reponse": "Thomas", "s": 0.67, "n_in": 865, "n_out": 2}
+{"id": "q04", "docs": ["d02-planning", "d27-budget", "d21-budget"], "reponse": "Informatique", "s": 0.52, "n_in": 1266, "n_out": 3}
+{"id": "q05", "docs": ["d03-budget", "x08-texte", "d21-budget"], "reponse": "Maintenance", "s": 0.65, "n_in": 1046, "n_out": 2}
+{"id": "q06", "docs": ["d03-budget", "d34-resultats", "x14-texte"], "reponse": "11,6 %", "s": 0.54, "n_in": 923, "n_out": 6}
+{"id": "q07", "docs": ["d04-resultats", "x19-texte", "d03-budget"], "reponse": "14,3 %", "s": 0.72, "n_in": 926, "n_out": 6}
+{"id": "q08", "docs": ["d05-dense", "d35-dense", "d41-dense"], "reponse": "178,16", "s": 1.75, "n_in": 2329, "n_out": 7}
+{"id": "q09", "docs": ["d06-fusion", "d30-fusion", "d18-fusion"], "reponse": "199,50", "s": 0.69, "n_in": 798, "n_out": 7}
+{"id": "q10", "docs": ["d07-tarif", "x12-texte", "d01-tarif"], "reponse": "163,46", "s": 0.84, "n_in": 1070, "n_out": 7}
+{"id": "q11", "docs": ["d08-planning", "d26-planning", "d14-planning"], "reponse": "Amandine", "s": 0.54, "n_in": 675, "n_out": 4}
+{"id": "q12", "docs": ["d09-budget", "d21-budget", "d03-budget"], "reponse": "Sous-traitance", "s": 1.1, "n_in": 1583, "n_out": 5}
+{"id": "q13", "docs": ["d09-budget", "d37-tarif", "d01-tarif"], "reponse": "66,59", "s": 0.78, "n_in": 1596, "n_out": 6}
+{"id": "q14", "docs": ["d10-resultats", "d28-resultats", "x22-texte"], "reponse": "0,4 %", "s": 0.71, "n_in": 919, "n_out": 5}
+{"id": "q15", "docs": ["d10-resultats", "d02-planning", "d33-budget"], "reponse": "Loyers", "s": 0.65, "n_in": 1476, "n_out": 3}
+{"id": "q16", "docs": ["x01-texte", "d11-dense", "d05-dense"], "reponse": "233,87", "s": 1.57, "n_in": 1959, "n_out": 7}
+{"id": "q17", "docs": ["d11-dense", "d16-resultats", "x14-texte"], "reponse": "-9,6 %", "s": 1.02, "n_in": 1365, "n_out": 6}
+{"id": "q18", "docs": ["d12-fusion", "x26-texte", "d30-fusion"], "reponse": "134,18", "s": 0.58, "n_in": 623, "n_out": 7}
+{"id": "q19", "docs": ["d13-tarif", "x11-texte", "d01-tarif"], "reponse": "205,62", "s": 0.85, "n_in": 1083, "n_out": 7}
+{"id": "q20", "docs": ["d14-planning", "x16-texte", "d26-planning"], "reponse": "Valérie", "s": 0.37, "n_in": 544, "n_out": 3}
+{"id": "q21", "docs": ["d15-budget", "d10-resultats", "d21-budget"], "reponse": "Communication", "s": 0.83, "n_in": 1297, "n_out": 2}
+{"id": "q22", "docs": ["d16-resultats", "x14-texte", "d11-dense"], "reponse": "-10,0 %", "s": 1.05, "n_in": 1366, "n_out": 7}
+{"id": "q23", "docs": ["d17-dense", "x01-texte", "x06-texte"], "reponse": "87,65", "s": 0.91, "n_in": 1161, "n_out": 6}
+{"id": "q24", "docs": ["d18-fusion", "x17-texte", "d42-fusion"], "reponse": "180,55", "s": 0.57, "n_in": 618, "n_out": 7}
+{"id": "q25", "docs": ["d19-tarif", "d01-tarif", "d37-tarif"], "reponse": "109,28", "s": 0.98, "n_in": 1276, "n_out": 7}
+{"id": "q26", "docs": ["d20-planning", "x09-texte", "d26-planning"], "reponse": "Chloé", "s": 0.4, "n_in": 534, "n_out": 3}
+{"id": "q27", "docs": ["d21-budget", "d33-budget", "d09-budget"], "reponse": "Maintenance", "s": 0.88, "n_in": 1375, "n_out": 2}
+{"id": "q28", "docs": ["d22-resultats", "d04-resultats", "d28-resultats"], "reponse": "3,9 %", "s": 0.56, "n_in": 731, "n_out": 5}
+{"id": "q29", "docs": ["d23-dense", "x18-texte", "x01-texte"], "reponse": "3,88", "s": 0.73, "n_in": 1011, "n_out": 5}
+{"id": "q30", "docs": ["d24-fusion", "x02-texte", "d42-fusion"], "reponse": "124,09", "s": 0.62, "n_in": 620, "n_out": 7}
+{"id": "q31", "docs": ["d25-tarif", "x24-texte", "x04-texte"], "reponse": "145,50", "s": 0.59, "n_in": 590, "n_out": 7}
+{"id": "q32", "docs": ["d26-planning", "x25-texte", "d32-planning"], "reponse": "Pierre", "s": 0.33, "n_in": 528, "n_out": 2}
+{"id": "q33", "docs": ["d27-budget", "d09-budget", "d21-budget"], "reponse": "Energie", "s": 0.88, "n_in": 1375, "n_out": 2}
+{"id": "q34", "docs": ["d28-resultats", "x22-texte", "d34-resultats"], "reponse": "8,5 %", "s": 0.48, "n_in": 586, "n_out": 5}
+{"id": "q35", "docs": ["d29-dense", "x07-texte", "d35-dense"], "reponse": "184,25", "s": 1.14, "n_in": 1524, "n_out": 7}
+{"id": "q36", "docs": ["d30-fusion", "x03-texte", "d18-fusion"], "reponse": "14,60", "s": 0.53, "n_in": 620, "n_out": 6}
+{"id": "q37", "docs": ["d31-tarif", "d37-tarif", "x04-texte"], "reponse": "147,58", "s": 0.65, "n_in": 776, "n_out": 7}
+{"id": "q38", "docs": ["d32-planning", "x15-texte", "d26-planning"], "reponse": "Karim", "s": 0.36, "n_in": 525, "n_out": 3}
+{"id": "q39", "docs": ["d33-budget", "d02-planning", "d03-budget"], "reponse": "Formation", "s": 0.93, "n_in": 1473, "n_out": 2}
+{"id": "q40", "docs": ["d34-resultats", "d03-budget", "d11-dense"], "reponse": "-9,5 %", "s": 1.31, "n_in": 1836, "n_out": 6}
+{"id": "q41", "docs": ["x10-texte", "d35-dense", "d29-dense"], "reponse": "29,43", "s": 1.11, "n_in": 1522, "n_out": 6}
+{"id": "q42", "docs": ["d36-fusion", "x21-texte", "d06-fusion"], "reponse": "118,19", "s": 0.56, "n_in": 605, "n_out": 7}
+{"id": "q43", "docs": ["x04-texte", "d37-tarif", "d25-tarif"], "reponse": "209,71", "s": 0.66, "n_in": 783, "n_out": 7}
+{"id": "q44", "docs": ["d38-planning", "x23-texte", "d26-planning"], "reponse": "Rachida", "s": 0.4, "n_in": 535, "n_out": 4}
+{"id": "q45", "docs": ["d39-budget", "x20-texte", "d02-planning"], "reponse": "Loyers", "s": 0.67, "n_in": 1020, "n_out": 3}
+{"id": "q46", "docs": ["d40-resultats", "x05-texte", "d28-resultats"], "reponse": "-5,1 %", "s": 0.52, "n_in": 592, "n_out": 6}
+{"id": "q47", "docs": ["x13-texte", "d41-dense", "d17-dense"], "reponse": "183,97", "s": 1.36, "n_in": 1853, "n_out": 7}
+{"id": "q48", "docs": ["d42-fusion", "d18-fusion", "d12-fusion"], "reponse": "158,68", "s": 0.67, "n_in": 810, "n_out": 7}

@@ -1,0 +1,1 @@
+Note commerciale Zénith Audio, projet de grille 2027 (non validé). Le comité propose de relever l'offre Expert à 180,54 € HT par mois et d'aligner l'offre Premium sur 155,69 € HT. Les tarifs TTC suivront la TVA à 20 %. Aucune modification n'est prévue pour 2026 en cours d'année.

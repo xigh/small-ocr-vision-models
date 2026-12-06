@@ -1,0 +1,1 @@
+Compte rendu de la réunion d'équipe du service technique de Saule Paysages. Pour la semaine suivante, Valérie prendra l'astreinte de nuit du lundi au mercredi et Hugo celle du jeudi au dimanche. Nicolas demande à échanger sa permanence du matin. Les créneaux d'après-midi restent inchangés.

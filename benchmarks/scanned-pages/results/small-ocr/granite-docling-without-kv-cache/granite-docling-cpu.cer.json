@@ -1,0 +1,14 @@
+[
+ {
+  "page": "article-31-p1",
+  "kind": "normal",
+  "budget": "granite-docling",
+  "s": 191.91,
+  "n_out": 220,
+  "tronque": false,
+  "cer_brut": 0.0249,
+  "cer_norm": 0.0,
+  "len_ref": 562,
+  "len_hyp": 562
+ }
+]

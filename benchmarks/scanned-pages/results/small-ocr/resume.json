@@ -1,0 +1,306 @@
+{
+ "e2b-1120": {
+  "pages": 103,
+  "cer_moy": 0.007110115178760322,
+  "cer_med": 0.0008278145695364238,
+  "cer_max": 0.27641379310344827,
+  "dures": {
+   "tableau": 0.018419975440032748,
+   "deux-colonnes": 0.27641379310344827,
+   "manuscrite": 0.005338078291814947
+  },
+  "tronquees": 0,
+  "s_moy": 5.402912621359223,
+  "s_med": 4.45,
+  "mps_max": 0,
+  "rss_max": 0,
+  "n_img": 1092,
+  "device": "mps",
+  "dtype": "bf16"
+ },
+ "e2b-280": {
+  "pages": 103,
+  "cer_moy": 0.0481194885717135,
+  "cer_med": 0.019230769230769232,
+  "cer_max": 1.6998620689655173,
+  "dures": {
+   "tableau": 0.1956610724519034,
+   "deux-colonnes": 1.6998620689655173,
+   "manuscrite": 0.0017793594306049821
+  },
+  "tronquees": 1,
+  "s_moy": 4.828155339805825,
+  "s_med": 3.7,
+  "mps_max": 0,
+  "rss_max": 0,
+  "n_img": 266,
+  "device": "mps",
+  "dtype": "bf16"
+ },
+ "granite-docling-editeur": {
+  "pages": 103,
+  "cer_moy": 0.014239063319651085,
+  "cer_med": 0.004026354319180088,
+  "cer_max": 0.8211920529801324,
+  "dures": {
+   "tableau": 0.013507981989357348,
+   "deux-colonnes": 0.006620689655172414,
+   "manuscrite": 0.0
+  },
+  "tronquees": 1,
+  "s_moy": 2.636601941747573,
+  "s_med": 2.06,
+  "mps_max": 1539047424,
+  "rss_max": 1100136448,
+  "n_img": 832,
+  "device": "mps",
+  "dtype": "torch.bfloat16"
+ },
+ "granite-docling-editeur-sanscache": {
+  "pages": 103,
+  "cer_moy": 0.008580110686851031,
+  "cer_med": 0.00432152117545376,
+  "cer_max": 0.15080213903743314,
+  "dures": {
+   "tableau": 0.014735980352026197,
+   "deux-colonnes": 0.006068965517241379,
+   "manuscrite": 0.0
+  },
+  "tronquees": 0,
+  "s_moy": 19.795631067961164,
+  "s_med": 13.01,
+  "mps_max": 1362886656,
+  "rss_max": 983351296,
+  "n_img": 832,
+  "device": "mps",
+  "dtype": "bf16"
+ },
+ "granite-docling-litteral-partiel": {
+  "pages": 36,
+  "cer_moy": 1.1756104965384149,
+  "cer_med": 1.0,
+  "cer_max": 17.40143369175627,
+  "dures": {
+   "tableau": null,
+   "deux-colonnes": null,
+   "manuscrite": null
+  },
+  "tronquees": 4,
+  "s_moy": 22.740277777777777,
+  "s_med": 0.895,
+  "mps_max": 1362886656,
+  "rss_max": 825606144,
+  "n_img": 832,
+  "device": "mps",
+  "dtype": "bf16"
+ },
+ "granite-docling-cpu": {
+  "pages": 8,
+  "cer_moy": 0.004638781408277892,
+  "cer_med": 0.0031780756837939215,
+  "cer_max": 0.014326647564469915,
+  "dures": {
+   "tableau": 0.014326647564469915,
+   "deux-colonnes": null,
+   "manuscrite": 0.0
+  },
+  "tronquees": 0,
+  "s_moy": 11.655000000000001,
+  "s_med": 8.690000000000001,
+  "mps_max": 0,
+  "rss_max": 2844508160,
+  "n_img": 832,
+  "device": "cpu",
+  "dtype": "torch.float32"
+ },
+ "lightonocr3-editeur": {
+  "pages": 103,
+  "cer_moy": 8.271106358894928e-05,
+  "cer_med": 0.0,
+  "cer_max": 0.0014992503748125937,
+  "dures": {
+   "tableau": 0.0,
+   "deux-colonnes": 0.0,
+   "manuscrite": 0.0
+  },
+  "tronquees": 0,
+  "s_moy": 7.513300970873787,
+  "s_med": 6.94,
+  "mps_max": 3535634432,
+  "rss_max": 1141047296,
+  "n_img": 3796,
+  "device": "mps",
+  "dtype": "torch.bfloat16"
+ },
+ "lightonocr3-litteral": {
+  "pages": 103,
+  "cer_moy": 8.24196472681341e-05,
+  "cer_med": 0.0,
+  "cer_max": 0.0020161290322580645,
+  "dures": {
+   "tableau": 0.0,
+   "deux-colonnes": 0.0,
+   "manuscrite": 0.0
+  },
+  "tronquees": 0,
+  "s_moy": 7.603009708737864,
+  "s_med": 6.92,
+  "mps_max": 3535634432,
+  "rss_max": 1138491392,
+  "n_img": 3796,
+  "device": "mps",
+  "dtype": "torch.bfloat16"
+ },
+ "xiaomi-ocr0-editeur": {
+  "pages": 103,
+  "cer_moy": 0.00047299558500326993,
+  "cer_med": 0.0,
+  "cer_max": 0.012987012987012988,
+  "dures": {
+   "tableau": 0.00040933278755628325,
+   "deux-colonnes": 0.0,
+   "manuscrite": 0.0035587188612099642
+  },
+  "tronquees": 0,
+  "s_moy": 7.993592233009709,
+  "s_med": 7.34,
+  "mps_max": 3535634432,
+  "rss_max": 2775465984,
+  "n_img": 3796,
+  "device": "mps",
+  "dtype": "torch.bfloat16"
+ },
+ "xiaomi-ocr0-litteral": {
+  "pages": 103,
+  "cer_moy": 0.00018471727186306655,
+  "cer_med": 0.0,
+  "cer_max": 0.005338078291814947,
+  "dures": {
+   "tableau": 0.00040933278755628325,
+   "deux-colonnes": 0.0,
+   "manuscrite": 0.005338078291814947
+  },
+  "tronquees": 0,
+  "s_moy": 7.9723300970873785,
+  "s_med": 7.28,
+  "mps_max": 3535634432,
+  "rss_max": 1141784576,
+  "n_img": 3796,
+  "device": "mps",
+  "dtype": "torch.bfloat16"
+ },
+ "ovisocr3-editeur": {
+  "pages": 103,
+  "cer_moy": 0.00010296207661712681,
+  "cer_med": 0.0,
+  "cer_max": 0.001890359168241966,
+  "dures": {
+   "tableau": 0.0,
+   "deux-colonnes": 0.0,
+   "manuscrite": 0.0
+  },
+  "tronquees": 0,
+  "s_moy": 7.553883495145631,
+  "s_med": 7.02,
+  "mps_max": 3535634432,
+  "rss_max": 2643853312,
+  "n_img": 3796,
+  "device": "mps",
+  "dtype": "torch.bfloat16"
+ },
+ "ovisocr3-litteral": {
+  "pages": 103,
+  "cer_moy": 0.00012915022463801072,
+  "cer_med": 0.0,
+  "cer_max": 0.004511278195488722,
+  "dures": {
+   "tableau": 0.0,
+   "deux-colonnes": 0.0,
+   "manuscrite": 0.0
+  },
+  "tronquees": 0,
+  "s_moy": 7.542038834951456,
+  "s_med": 6.98,
+  "mps_max": 3535634432,
+  "rss_max": 1010499584,
+  "n_img": 3796,
+  "device": "mps",
+  "dtype": "torch.bfloat16"
+ },
+ "paddleocr-vl-editeur": {
+  "pages": 103,
+  "cer_moy": 0.0009720574705808971,
+  "cer_med": 0.0,
+  "cer_max": 0.014336917562724014,
+  "dures": {
+   "tableau": 0.00040933278755628325,
+   "deux-colonnes": 0.00027586206896551725,
+   "manuscrite": 0.0
+  },
+  "tronquees": 0,
+  "s_moy": 1.9302912621359223,
+  "s_med": 1.64,
+  "mps_max": 3174858752,
+  "rss_max": 2662105088,
+  "n_img": 1260,
+  "device": "mps",
+  "dtype": "torch.bfloat16"
+ },
+ "paddleocr-vl-litteral": {
+  "pages": 103,
+  "cer_moy": 0.0021685411567153334,
+  "cer_med": 0.0,
+  "cer_max": 0.06392106392106392,
+  "dures": {
+   "tableau": 0.008186655751125664,
+   "deux-colonnes": 0.002206896551724138,
+   "manuscrite": 0.005338078291814947
+  },
+  "tronquees": 0,
+  "s_moy": 1.9093203883495145,
+  "s_med": 1.64,
+  "mps_max": 3174858752,
+  "rss_max": 758956032,
+  "n_img": 1260,
+  "device": "mps",
+  "dtype": "torch.bfloat16"
+ },
+ "lightonocr2-editeur": {
+  "pages": 103,
+  "cer_moy": 5.408828641457546e-05,
+  "cer_med": 0.0,
+  "cer_max": 0.0014992503748125937,
+  "dures": {
+   "tableau": 0.0,
+   "deux-colonnes": 0.0,
+   "manuscrite": 0.0
+  },
+  "tronquees": 0,
+  "s_moy": 3.7962135922330096,
+  "s_med": 3.16,
+  "mps_max": 4239130624,
+  "rss_max": 814923776,
+  "n_img": 2145,
+  "device": "mps",
+  "dtype": "torch.bfloat16"
+ },
+ "lightonocr2-litteral": {
+  "pages": 103,
+  "cer_moy": 0.0005099576703508891,
+  "cer_med": 0.0,
+  "cer_max": 0.04523026315789474,
+  "dures": {
+   "tableau": 0.0,
+   "deux-colonnes": 0.0,
+   "manuscrite": 0.0
+  },
+  "tronquees": 0,
+  "s_moy": 3.8172815533980584,
+  "s_med": 3.18,
+  "mps_max": 3165388800,
+  "rss_max": 813973504,
+  "n_img": 2145,
+  "device": "mps",
+  "dtype": "torch.bfloat16"
+ }
+}

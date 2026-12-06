@@ -1,0 +1,1 @@
+Lettre aux actionnaires de Wissant Nautique : l'exercice 2024 avait vu l'agence de Dijon réaliser 375,2 k€ de chiffre d'affaires, et celle de Nantes 130,8 k€. La satisfaction moyenne était de 7,5 sur 10.
